@@ -1,3 +1,20 @@
+# Unix, Linux, Mac OS X
+
+Most astronomical software is run from some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  On Windows, it's probably best to install a Linux emulator.
+
+### bash
+
+The bash shell (your default command line environment on many systems) is in itself a pretty powerful programming language.  A description is found here:  
+http://www.tldp.org/LDP/abs/html/
+
+### awk and sed
+
+https://www.gnu.org/software/gawk/manual/gawk.pdf
+
+http://www.grymoire.com/Unix/Sed.html
+
+***
+
 ### StarAlt
 
 Web tool to help plan observations.  
