@@ -4,7 +4,8 @@
 ## Selecting your targets
 
 1) Download the catalog of transiting exoplanets from  
-[http://exoplanet.eu/catalog/all_fields/?f=%22transit%22+IN+detection](http://exoplanet.eu/catalog/all_fields/?f=%22transit%22+IN+detection)
+[http://exoplanet.eu/catalog/all_fields/?f=%22transit%22+IN+detection](http://exoplanet.eu/catalog/all_fields/?f=%22transit%22+IN+detection)  
+Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Astro-Software) page) is a nice tool for viewing the table.
 
 2) The catalog does not tell you the dimming in magnitude, nor the duration of one transit.  You can calculate both from the table, as well as use it to predict transit times (for the duration, it's ok to calculate an upper limit).
 
