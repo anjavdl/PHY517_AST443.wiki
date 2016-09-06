@@ -1,6 +1,10 @@
 # Unix, Linux, Mac OS X
 
-Most astronomical software is run from some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  On Windows, it's probably best to install a Linux emulator.
+Most astronomical software is run on some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  On Windows, it's probably best to install a Linux emulator.
+
+If your laptop is not running Linux or Mac OS X, you can use the SB Math Sinc computers:  
+https://it.stonybrook.edu/services/sinc-sites/math-physics-sinc-site-cola  
+Your log-in is your NetID.
 
 ### bash
 
@@ -9,26 +13,14 @@ http://www.tldp.org/LDP/abs/html/
 
 ### awk and sed
 
-https://www.gnu.org/software/gawk/manual/gawk.pdf
-
+Your Unix / Linux / Mac comes with ```awk```, another built-in programming language:  
+https://www.gnu.org/software/gawk/manual/gawk.pdf  
+as well as ```sed```, a stream editor:  
 http://www.grymoire.com/Unix/Sed.html
 
 ***
 
-### StarAlt
-
-Web tool to help plan observations.  
-http://catserver.ing.iac.es/staralt/index.php
-
-### ds9
-
-Versatile tool for viewing fits files (images).  
-http://ds9.si.edu/site/Home.html
-
-### topcat
-
-Helpful for interactive viewing of large catalogs, including in fits or VOTable format.  Can interface with ds9 via the samp protocol.  
-http://www.star.bris.ac.uk/~mbt/topcat/
+# Programming
 
 ### python
 
@@ -39,7 +31,7 @@ After anaconda installation, you can install some of the astro packages via
     conda install numpy
     conda install astropy
     conda install pyraf
-    conda install pyfits
+    conda install -c pkgw pyraf=2.1.10
 
 A helpful feature of python is that a lot of documentation is available on the web.
 
@@ -47,3 +39,55 @@ A helpful feature of python is that a lot of documentation is available on the w
 
 github is a platform for code repositories, which makes it easy for multiple people to work on one piece of software, while keeping track of changes and version.  In addition, it comes with wiki pages for documentation, and "issues" for discussion threads.  Code can be accessed via command-line, in the browser, or apps.  
 https://github.com/
+
+***
+
+# Astro Software
+
+### ds9
+
+Versatile tool for viewing fits files (images).  
+http://ds9.si.edu/site/Home.html
+
+### Source Extractor
+
+Source Extractor is used to extract object catalogs from astronomical images.  
+http://www.astromatic.net/software/sextractor  
+http://astroa.physics.metu.edu.tr/MANUALS/sextractor/Guide2source_extractor.pdf  
+The website http://www.astromatic.net/ also hosts many other useful astronomy software packages.
+
+### topcat
+
+Helpful for interactive viewing of large catalogs, including in fits or VOTable format.  Can interface with ds9 via the samp protocol.  
+http://www.star.bris.ac.uk/~mbt/topcat/
+
+### IRAF
+
+Iraf used to be THE software package for astronomy.  It has lots of features, but is quite cumbersome to work with.  
+http://iraf.noao.edu/  
+Most (all?) iraf packages have been ported to python via ```pyraf```.
+
+### IDL
+
+IDL used to be the other standard software package in astronomy.  Quite powerful, but also quite expensive.
+http://www.idlcoyote.com/  
+The Math SINC site has IDL licenses that can be used for this lab.
+
+***
+
+# (Web-based) helpful tools
+
+### StarAlt
+
+Web tool to help plan observations.  
+http://catserver.ing.iac.es/staralt/index.php
+
+### Heavens Above
+
+Has lots of useful information beyond satellite information, such as twilight times, and a full sky viewer.  
+http://www.heavens-above.com/  
+
+### AAVSO Finding Charts
+
+The American Association of Variable Star Observers has a nice finding chart tool:  
+https://www.aavso.org/apps/vsp/
