@@ -38,7 +38,11 @@ A helpful feature of python is that a lot of documentation is available on the w
 ### github
 
 github is a platform for code repositories, which makes it easy for multiple people to work on one piece of software, while keeping track of changes and version.  In addition, it comes with wiki pages for documentation, and "issues" for discussion threads.  Code can be accessed via command-line, in the browser, or apps.  
-https://github.com/
+https://github.com/  
+Here is a starter tutorial video:  
+https://www.youtube.com/watch?v=2g9lsbJBPEs  
+along with a "Getting Started" repository:  
+https://github.com/drphilmarshall/GettingStarted
 
 ***
 
@@ -86,6 +90,16 @@ http://catserver.ing.iac.es/staralt/index.php
 
 Has lots of useful information beyond satellite information, such as twilight times, and a full sky viewer.  
 http://www.heavens-above.com/  
+
+### Simbad
+
+Astronomical database:  
+http://simbad.u-strasbg.fr/simbad/
+
+### NED
+
+Database for extragalactic objects:  
+https://ned.ipac.caltech.edu/
 
 ### AAVSO Finding Charts
 
