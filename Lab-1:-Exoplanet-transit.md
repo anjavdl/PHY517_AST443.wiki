@@ -1,5 +1,7 @@
 ## Official experiment description
-[http://www.astro.sunysb.edu/anja/PHY517_AST443/transit_planet_lab.pdf](http://www.astro.sunysb.edu/anja/PHY517_AST443/transit_planet_lab.pdf)
+[https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/exoplanet/transit_planet_lab.pdf]
+(https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/exoplanet/transit_planet_lab.pdf)  
+(Last update:  2016-09-11)
 
 ## Selecting your targets
 
