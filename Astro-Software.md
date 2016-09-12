@@ -30,9 +30,9 @@ After anaconda installation, you can install some of the astro packages via
 
     conda install numpy
     conda install astropy
-    conda install pyraf
     conda install -c pkgw pyraf=2.1.10
 
+(Note that pyraf requires a working iraf installation, see below.)  
 A helpful feature of python is that a lot of documentation is available on the web.
 
 ### github
