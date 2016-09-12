@@ -6,6 +6,8 @@ If your laptop is not running Linux or Mac OS X, you can use the SB Math Sinc co
 https://it.stonybrook.edu/services/sinc-sites/math-physics-sinc-site-cola  
 Your log-in is your NetID.
 
+We are also installing a number of these software packages on a machine in the Astro Student Computing Lab.  Let me know if you are interested in using this.
+
 ### bash
 
 The bash shell (your default command line environment on many systems) is in itself a pretty powerful programming language.  A description is found here:  
