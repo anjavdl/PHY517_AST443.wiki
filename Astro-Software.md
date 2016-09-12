@@ -81,6 +81,11 @@ The Math SINC site has IDL licenses that can be used for this lab.
 
 # (Web-based) helpful tools
 
+### astrometry.net  
+
+Input an image of the sky, and astrometry.net will tell you exactly what part of the sky it is showing.  If given an input FITS image, it will return a FITS image with the correct astrometric header, so that pixel coordinates are mapped to (R.A., Dec.) coordinates.  astrometry.net can also be installed locally on your computer.  
+http://astrometry.net/  
+
 ### StarAlt
 
 Web tool to help plan observations.  
