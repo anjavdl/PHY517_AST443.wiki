@@ -31,6 +31,17 @@ Making changes is easy: open `your_file_name.sex` in your favorite text editor a
 
 **FILTER_NAME**     again, if default.conv is not in your current directory, move it there or change the value to `/path/to/default.conv`
 
-**GAIN**		conversion factor from electrons to ADU. you need to set this so your uncertainties are correct. (why?)
+**GAIN** conversion factor from electrons to ADU. you need to set this so your uncertainties are correct. (why?)
 
 **STARNNW_NAME**	set value to `/path/to/default.nnw`
+
+##Keywords on the Command Line
+You may specify any of the configuration file keywords on the command line as in the following example:
+```
+sex image_04.fits -c your_config_file.sex -CATALOG_NAME image_04.cat -CATALOG_TYPE ascii
+```
+If a keyword appears both on the command line and in the configuration file, SExtractor will use the command line value.  
+
+##The Parameter File
+
+To create a parameter file containing all possible parameters, type `sex -dp > some_filename.param`. Open the .param file in a text editor and remove the comments `#` preceeding the parameters you want your catalog to contain.  Make sure that you set the keyword **PARAMETERS_NAME** to the path of your new .param file. 
