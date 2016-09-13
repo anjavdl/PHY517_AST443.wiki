@@ -23,14 +23,14 @@ KEYWORD    value          #comment
 ```
 Making changes is easy: open `your_file_name.sex` in your favorite text editor and adjust `value` next to the relevant keywords. Check the documentation for a full list of SExtractor keywords. Below are some keywords you should change to get started:
 
-CATALOG_NAME   the default is `test.cat`. Change this to something meaningful (make sure you have a naming convention so you don't drown in a sea of mystery files later on)
+**CATALOG_NAME**   the default is `test.cat`. Change this to something meaningful (make sure you have a naming convention so you don't drown in a sea of mystery files later on)
 
-CATALOG_TYPE   set to `ascii`
+**CATALOG_TYPE**   set to `ascii`
 
-PARAMETERS_NAME this file tells SExtractor what to put into the catalog. If default.param is not in your current directory, you will have to either move it there or change the value to `/path/to/default.param` . See below for more information on the parameter file
+**PARAMETERS_NAME** this file tells SExtractor what to put into the catalog. If default.param is not in your current directory, you will have to either move it there or change the value to `/path/to/default.param` . See below for more information on the parameter file
 
-FILTER_NAME     again, if default.conv is not in your current directory, move it there or change the value to `/path/to/default.conv`
+**FILTER_NAME**     again, if default.conv is not in your current directory, move it there or change the value to `/path/to/default.conv`
 
-GAIN		conversion factor from electrons to ADU. you need to set this so your uncertainties are correct. (why?)
+**GAIN**		conversion factor from electrons to ADU. you need to set this so your uncertainties are correct. (why?)
 
-STARNNW_NAME	set value to `/path/to/default.nnw`
+**STARNNW_NAME**	set value to `/path/to/default.nnw`
