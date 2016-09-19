@@ -30,3 +30,11 @@ git commit -m "Useful description of the changes you made" [filename]
 ```
 The part behind ``-m`` is for the comment that accompanies your commit.  If no ``-m`` argument is given, ``git`` will launch your favorite text editor to prompt you for a description.  Good descriptions of your edits are an important part of good coding practices!  
 Note that you can specify to commit only individual files through the last argument.  By default, all files that have been modified (and that are version-controlled through git) will be committed. 
+
+## Committing changes to the repository _without_ review
+
+In general, code changes should be made through pull requests, and should involve somebody checking your code.  However, there may be instances where it's ok to directly commit your changes to the repository.  This is done with
+```
+git push [filename]
+```
+Note that you need to have ``committed`` your changes locally first!
