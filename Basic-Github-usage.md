@@ -38,3 +38,8 @@ In general, code changes should be made through pull requests, and should involv
 git push [filename]
 ```
 Note that you need to have ``committed`` your changes locally first!
+
+## Branches and Pull Requests
+
+One of git's most useful features are "pull requests".  Imagine that you have added a new feature to somebody's coding project, and you think it is now ready to become part of the main code - this is when you "request" that they "pull" the code from your repository into the main project.  Pull requests give you the opportunity to have somebody review the code before merging, and to discuss the changes.  
+Pull requests are made from one ``branch`` of a repository to another one.
