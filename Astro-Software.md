@@ -1,6 +1,6 @@
 # Unix, Linux, Mac OS X
 
-Most astronomical software is run on some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  On Windows, it's probably best to install a Linux emulator.
+Most astronomical software is run on some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  
 
 If your laptop is not running Linux or Mac OS X, you can use the SB Math Sinc computers:  
 https://it.stonybrook.edu/services/sinc-sites/math-physics-sinc-site-cola  
@@ -19,6 +19,9 @@ Your Unix / Linux / Mac comes with ```awk```, another built-in programming langu
 https://www.gnu.org/software/gawk/manual/gawk.pdf  
 as well as ```sed```, a stream editor:  
 http://www.grymoire.com/Unix/Sed.html
+
+# Windows
+Trying to install most astronomy software on a Windows machine can be a huge pain. Luckily, there is a relatively simple workaround: install a Linux emulator. [CosmoBox](http://cosmologist.info/CosmoBox/) is a user friendly choice because it comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
 
 ***
 
