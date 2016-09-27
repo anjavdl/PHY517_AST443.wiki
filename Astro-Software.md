@@ -28,6 +28,9 @@ To remotely login to the astro computers, you will first need to obtain a comput
 * Download and install PuTTY: click on "putty.exe" [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * Download and install Xming: [here](https://sourceforge.net/projects/xming/files/Xming/6.9.0.31/Xming-6-9-0-31-setup.exe/download) 
 
+To start your first session, launch Xming and configure PuTTY as follows:
+ * 
+
 ***
 
 # Programming
