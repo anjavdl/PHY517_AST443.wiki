@@ -27,6 +27,16 @@ Be sure to check the opening of the Math SINC Lab before heading there.
 Trying to install most astronomy software on a Windows machine can be a huge pain. Luckily, there is a relatively simple workaround: install a Linux emulator. [CosmoBox](http://cosmologist.info/CosmoBox/) is a user friendly choice because it comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
 
 ### Remote login to astro computers from Windows
-To log into uhura from a Windows machine, do the following:
+To setup an SSH connection to uhura from a Windows machine, do the following:
+
 * Download and install PuTTY: click on "putty.exe" [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * Download and install Xming: [here](https://sourceforge.net/projects/xming/files/Xming/6.9.0.31/Xming-6-9-0-31-setup.exe/download) 
+* Launch Xming and open PuTTY. Under "host" type _uhura.astro.sunysb.edu_. Under "Category:" on the left hand side, click the "+" sign next to SSH. Then under X11, click the box next to "enable X11 forwarding"
+* go back to "Session," type a session name under "Saved Sessions" and click "Save." 
+* click "Open" at the bottom of the screen to start your session.  Enter your username and password as directed.
+* check that everything is working by typing _ds9_ into the command line.  A new window should appear.
+
+Once your session information is saved in PuTTY, you can login using the following steps:
+* Launch Xming and PuTTY
+* in PuTTY, click on the name of your saved session and then "Load"
+* Click "Open" and enter your username and password
