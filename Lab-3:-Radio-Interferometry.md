@@ -13,3 +13,7 @@ Michelson interferometry is a technique with broad applications in both physics 
 [Locus of geosynchronous satellite positions seen from Stony Brook](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/documents/geosynchronous_satellites_locus_SBU.pdf)
 
 [Solar Positions from US Naval Observatory](http://aa.usno.navy.mil/data/docs/AltAz.php)
+
+### Scheduling
+
+Although radio astronomy can be done when it's cloudy, it needs to be clear enough (at the beginning of the lab) that you can see the shadow of the Sun.  You therefore need to choose one primary observing data, as well as two back-up days.  The lab can take long; you should start setting up at 8am.
