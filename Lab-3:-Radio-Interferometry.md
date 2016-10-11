@@ -9,3 +9,7 @@ Michelson interferometry is a technique with broad applications in both physics 
 
 [Journal Paper]
 (http://adsabs.harvard.edu/abs/2016AmJPh..84..249K)
+
+[Locus of geosynchronous satellite positions seen from Stony Brook](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/documents/geosynchronous_satellites_locus_SBU.pdf)
+
+[Solar Positions from US Naval Observatory](http://aa.usno.navy.mil/data/docs/AltAz.php)
