@@ -5,6 +5,7 @@ Labs and Write-Ups
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Observing-Equipment)
 * [Observing Calendar](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Observing-Calendar)
 * [Lab 1: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Lab-1:-Exoplanet-transit)
+* [Lab 3: Radio Interferometry](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Lab-3:-Radio-Interferometry)
 
 Computing
 * [Computing Resources](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Computing-Resources)
