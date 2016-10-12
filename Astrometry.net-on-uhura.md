@@ -7,7 +7,7 @@ The executable for astrometry.net is called ``solve-field`` and is currently not
 
 You can include the path to it into your start-up scripts by adding the line
 ```
-export PATH ${PATH}:/usr/local/astrometry/bin
+export PATH=${PATH}:/usr/local/astrometry/bin
 ```
 to your ``.bash_profile`` file.
 
