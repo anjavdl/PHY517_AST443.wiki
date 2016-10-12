@@ -42,7 +42,7 @@ Once your session information is saved in PuTTY, you can login using the followi
 * Click "Open" and enter your username and password
 
 
-### Downloading VMware via Stony Brook onthehub
+### Downloading VMware via Stony Brook onthehub  (instructions courtesy Logan Becker)
 
 1. Go to: [https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0](https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0)
 2. Click on option VMware on the top
@@ -61,4 +61,4 @@ Once your session information is saved in PuTTY, you can login using the followi
 11. Follow instructions and when it asks for what you want to boot it on, select the downloaded ubuntu file
 12. Then just follow rest of instruction and you should be good! 
 
-13. IF you get an error about not being able to start a Virtual machine, then go to BIOS (I can show people this step) and find something that talks about Virtual Machine and enable it. 
+13. IF you get an error about not being able to start a Virtual machine, then go to BIOS and find something that talks about Virtual Machine and enable it. 
