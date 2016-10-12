@@ -40,3 +40,25 @@ Once your session information is saved in PuTTY, you can login using the followi
 * Launch Xming and PuTTY
 * in PuTTY, click on the name of your saved session and then "Load"
 * Click "Open" and enter your username and password
+
+
+### Downloading VMware via Stony Brook onthehub
+
+1. Go to: [https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0](https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0)
+2. Click on option VMware on the top
+3. Click on first image (blue box)
+4. Add item to cart (it is free, you may have to sign in using SB info)
+5. Go to cart and purchase (again it is free)
+6. Download it, you will also need the product key which is found by
+  * Being signed in to onthehub (place you just downloaded it from)
+  * go to Your Accounts
+  * Click on VMware
+  * View Details and boom
+7. Now go to http://www.ubuntu.com/download/desktop
+8. Download ubuntu and save it somewhere you can get easily remember
+9. Go to downloaded VMware and follow installation instructions 
+10. On VMware, hit Create New Virtual Machine
+11. Follow instructions and when it asks for what you want to boot it on, select the downloaded ubuntu file
+12. Then just follow rest of instruction and you should be good! 
+
+13. IF you get an error about not being able to start a Virtual machine, then go to BIOS (I can show people this step) and find something that talks about Virtual Machine and enable it. 
