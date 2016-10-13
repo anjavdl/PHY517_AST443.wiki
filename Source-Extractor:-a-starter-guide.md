@@ -48,6 +48,19 @@ If a keyword appears both on the command line and in the configuration file, SEx
 The parameter file specifies which object attributes SExtractor returns for every detected object.  The default file above is only a small subset of the available keywords; you can see a full list by typing `sex -dp`. Note that `#` at the beginning of a line means the parameter is commented out and is not returned.  
 If you write your own parameter file, make sure that you set the keyword **PARAMETERS_NAME** to the path of your new .param file. 
 
+## Vector parameters
+
+Some parameters can return multiple values.  For example, we may want to measure aperture fluxes in more than aperture radius.  In ``default.se``, we have specified to measure aperture fluxes within 4, 8, and 16 pixels diameters:
+```
+PHOT_APERTURES   4,8,16          # MAG_APER aperture diameter(s) in pixels
+```
+We then also need to tell the parameters file ``default.param`` that there are 3 values for this parameters:
+```
+FLUX_APER(3)             # Flux vector within fixed circular aperture(s)             [count]
+FLUXERR_APER(3)          # RMS error vector for aperture flux(es)                    [count]
+```
+In the output catalog, FLUX_APER and FLUXERR_APER then have 3 columns (each).
+
 ## More information
 
 SExtractor's webpage at Astromatic (includes the official manual):  
