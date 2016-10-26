@@ -29,13 +29,13 @@ filename = $1
 
 while read filename
 do
-   solve-field --ra [arguments] ${file}  # complete this line with your call to solve-field
+   solve-field [arguments] ${file}  # complete this line with your call to solve-field
 done < filelist
 ```
 Copy these lines into a text file that will be your script, e.g.  ``wcs_script.sh``, and edit it accordingly (you need to replace ``[arguments]`` with your call to ``solve-field``).  Make the script executable by running 
 ```chmod 755 wcs_script.sh```
 Run the script as
 ```
-.wcs_script.sh [filename]
+./wcs_script.sh [filename]
 ```
 where ``[filename]`` needs to be replaced with the name of a text file that lists the image you would like to solve.
