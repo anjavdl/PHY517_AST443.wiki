@@ -27,10 +27,10 @@ To solve the astrometry of multiple images, you can loop over them with a simple
 
 filename = $1
 
-while read filename
+while read file
 do
    solve-field [arguments] ${file}  # complete this line with your call to solve-field
-done < filelist
+done < filename
 ```
 Copy these lines into a text file that will be your script, e.g.  ``wcs_script.sh``, and edit it accordingly (you need to replace ``[arguments]`` with your call to ``solve-field``).  Make the script executable by running 
 ```chmod 755 wcs_script.sh```
