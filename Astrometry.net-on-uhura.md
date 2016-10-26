@@ -30,7 +30,7 @@ filename = $1
 while read file
 do
    solve-field [arguments] ${file}  # complete this line with your call to solve-field
-done < filename
+done < ${filename}
 ```
 Copy these lines into a text file that will be your script, e.g.  ``wcs_script.sh``, and edit it accordingly (you need to replace ``[arguments]`` with your call to ``solve-field``).  Make the script executable by running 
 ```chmod 755 wcs_script.sh```
