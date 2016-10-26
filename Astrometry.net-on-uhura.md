@@ -25,7 +25,7 @@ To solve the astrometry of multiple images, you can loop over them with a simple
 ```
 #! /bin/bash -u
 
-filename = $1
+filename=$1
 
 while read file
 do
