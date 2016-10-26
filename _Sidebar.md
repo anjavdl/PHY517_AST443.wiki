@@ -5,7 +5,7 @@ Labs and Write-Ups
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Observing-Equipment)
 * [Observing Calendar](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Observing-Calendar)
 * [Lab 1: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Lab-1:-Exoplanet-transit)
-* [Lab 2: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Lab-3:-Diffuse-Nebula-Spectroscopy)
+* [Lab 2: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Lab-2:-Diffuse-Nebula-Spectroscopy)
 * [Lab 3: Radio Interferometry](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Lab-3:-Radio-Interferometry)
 
 Computing
