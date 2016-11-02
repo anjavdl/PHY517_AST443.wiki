@@ -11,6 +11,7 @@ Labs and Write-Ups
 Computing
 * [Computing Resources](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Computing-Resources)
 * [Astro Software Overview](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Astro-Software)
+* [Python](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/documents/python_primer.pdf)
 * [GitHub](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Basic-Github-usage)
 * [SExtractor](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Source-Extractor:-a-starter-guide)
 * [Astrometry.net on uhura](https://github.com/anjavdl/PHY517_AST443_Fall2016/wiki/Astrometry.net-on-uhura)
