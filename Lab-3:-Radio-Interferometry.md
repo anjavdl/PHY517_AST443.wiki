@@ -17,3 +17,7 @@ Michelson interferometry is a technique with broad applications in both physics 
 ### Scheduling
 
 Although radio astronomy can be done when it's cloudy, it needs to be clear enough (at the beginning of the lab) that you can see the shadow of the Sun.  You therefore need to choose one primary observing data, as well as two back-up days.  The lab can take long; you should start setting up at 8am.
+
+### Data Analysis
+
+[Python script that simulates the observation of a uniform disk with a Gaussian PSF](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/radio_lab/gauss_tophat.py)
