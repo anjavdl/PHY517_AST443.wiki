@@ -6,6 +6,6 @@
 * Everybody submits 1 proposal.  Within a team, you can only submit one proposal for each type of experiment (imaging, spectroscopy, radio).  The PI of the respective lab report cannot be the PI of the type of proposal.
 
 ### NOAO proposal template:  
-[LaTeX template file](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/proposals/proposal_template.tex)  
-[LaTeX style file](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/proposals/nprop30.sty)  
-[PDF of template](https://github.com/anjavdl/PHY517_AST443_Fall2016/blob/master/proposals/proposal_template.pdf)
+[LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.tex)  
+[LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
+[PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.pdf)
