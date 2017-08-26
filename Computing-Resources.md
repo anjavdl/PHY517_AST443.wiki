@@ -1,10 +1,8 @@
-## Your own laptop
-
-All of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
-
 ## The Astro Student Computing Lab
 
-One of the computers, "uhura", in the Astro Computing Lab has been set up with the required software.  You have received an envelope with you username and password to uhura, which allows you to log into it remotely, e.g. from your laptop.  On Linux, or from a terminal in Mac OS X, type
+Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with you username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.  
+
+Currently only one of the computers, "uhura", in the Astro Computing Lab has been set up with all of the required software.  You can work on uhura by logging into it remotely, e.g. from one of the other computers in the lab, or your own laptop. On Linux, or from a terminal in Mac OS X, type
 ```
 ssh username@uhura.astro.sunysb.edu -X
 ```
@@ -12,7 +10,13 @@ replacing _username_ with your personal username.  The "-X" should allow window 
 ```
 ds9 &
 ```
-If this does not work, try "-Y" instead of "-X".
+If this does not work, try "-Y" instead of "-X".  For instructions on how to set up ssh with window formatting on Windows, see below.
+
+
+## Your own laptop
+
+You can use your own laptop to log into uhura, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
+
 
 ## The Math SINC site
 
@@ -23,8 +27,6 @@ https://it.stonybrook.edu/services/mysbfiles
 Be sure to check the opening of the Math SINC Lab before heading there.
 
 ## _Help! I'm on Windows..._
-
-Trying to install most astronomy software on a Windows machine can be a huge pain. Luckily, there is a relatively simple workaround: install a Linux emulator. [CosmoBox](http://cosmologist.info/CosmoBox/) is a user friendly choice because it comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
 
 ### Remote login to astro computers from Windows
 To setup an SSH connection to uhura from a Windows machine, do the following:
@@ -41,8 +43,16 @@ Once your session information is saved in PuTTY, you can login using the followi
 * in PuTTY, click on the name of your saved session and then "Load"
 * Click "Open" and enter your username and password
 
+### Installing astro software on a Windows machine
 
-### Downloading VMware via Stony Brook onthehub  (instructions courtesy Logan Becker)
+The cleanest solution is to partition your hard drive and install Linux in parallel with Windows.  Alternatively, you can try an emulator:
+
+#### CosmoBox
+
+Trying to install most astronomy software on a Windows machine can be a huge pain. Luckily, there is a relatively simple workaround: install a Linux emulator. [CosmoBox](http://cosmologist.info/CosmoBox/) is a user friendly choice because it comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
+
+#### Downloading VMware via Stony Brook onthehub  
+_(instructions courtesy Logan Becker)_
 
 1. Go to: [https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0](https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0)
 2. Click on option VMware on the top
