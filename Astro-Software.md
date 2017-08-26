@@ -1,12 +1,6 @@
 # Unix, Linux, Mac OS X
 
-Most astronomical software is run on some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  
-
-If your laptop is not running Linux or Mac OS X, you can use the SB Math Sinc computers:  
-https://it.stonybrook.edu/services/sinc-sites/math-physics-sinc-site-cola  
-Your log-in is your NetID.
-
-We are also installing a number of these software packages on a machine in the Astro Student Computing Lab.  Let me know if you are interested in using this.
+Most astronomical software is run on some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  Any Unix/Linux system comes with powerful command line tools.
 
 ### bash
 
@@ -19,17 +13,6 @@ Your Unix / Linux / Mac comes with ```awk```, another built-in programming langu
 https://www.gnu.org/software/gawk/manual/gawk.pdf  
 as well as ```sed```, a stream editor:  
 http://www.grymoire.com/Unix/Sed.html
-
-# Windows
-Trying to install most astronomy software on a Windows machine can be a huge pain. Luckily, there is a relatively simple workaround: install a Linux emulator. [CosmoBox](http://cosmologist.info/CosmoBox/) is a user friendly choice because it comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
-
-### Remote login to astro computers
-To remotely login to the astro computers, you will first need to obtain a computer account. Once you are given a username and password, do the following:
-* Download and install PuTTY: click on "putty.exe" [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
-* Download and install Xming: [here](https://sourceforge.net/projects/xming/files/Xming/6.9.0.31/Xming-6-9-0-31-setup.exe/download) 
-
-To start your first session, launch Xming and configure PuTTY as follows:
- * Under "Host Name" typ
 
 ***
 
@@ -83,6 +66,10 @@ http://www.star.bris.ac.uk/~mbt/topcat/
 Iraf used to be THE software package for astronomy.  It has lots of features, but is quite cumbersome to work with.  
 http://iraf.noao.edu/  
 Most (all?) iraf packages have been ported to python via ```pyraf```.
+
+### HEASoft and FTOOLS
+
+NASA's High Energy Astrophysics Science Archive Research Center ([HEASARC](https://heasarc.gsfc.nasa.gov/)) maintains many tools and packages for working with FITS files.  We will work with the [FTOOLS](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/) suite, and in particular the [ftpixcalc](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftpixcalc.html)ftpixcalc task.
 
 ### IDL
 
