@@ -15,3 +15,42 @@ export PATH=${PATH}:/usr/local/heasoft621/ftools/x86_64-unknown-linux-gnu-libc2.
 export TEXINPUTS=.:/usr/local/latex/aastex_v611/:$TEXINPUTS
 ```
 After you have done this, type ``. ${HOME}/.bashrc`` for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
+
+### Writing and running a bash script
+
+Bash is very well suited to write programs which mainly call command-line tasks. To do so, write the tasks into a text file where the first line is ``#! /bin/bash -u``.  Save this file, let's say it's called ``script.sh``, and make it executable:
+```
+chmod 755 script.sh
+```
+You can now execute the script by typing
+```
+./script.sh
+```
+Simple script examples can be found [here](https://www.linux.com/LEARN/writing-simple-bash-script).
+
+### Loops in bash
+
+Bash makes it easy to execute the same operation on many files.  For example, let's assume you have a text file ``images.dat`` which lists all the images on which you want to astrometry.net on.  The following script will do precisely that:
+```
+#! /bin/bash -u
+
+filename=$1
+
+while read file
+do
+   solve-field [arguments] ${file}  # complete this line with your call to solve-field
+done < ${filename}
+```
+Note that this script takes an argument, in this case the name of your input file.  I.e. you would call it as
+```
+./script.sh images.dat
+```
+If the files you want to operate on have a distinctive name, for example image_1.fits, image_2.fits, ... , you can let bash find them for you:
+```
+#! /bin/bash -u
+
+for file in $(ls image_*.fits)
+do
+   solve-field [arguments] ${file}  # complete this line with your call to solve-field
+done
+```
