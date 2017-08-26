@@ -1,0 +1,16 @@
+### Path
+
+Make sure your path variable is correctly set:
+https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops
+
+### Running ``solve-field''
+
+The executable for astrometry.net is called ``solve-field``.  Full instructions are available at [http://astrometry.net/doc/readme.html](http://astrometry.net/doc/readme.html).  To solve the astrometry of a field with approximate knowledge of the center coordinates, run
+```
+solve-field --ra [raguess] --dec [decguess] --radius [searchrad] [filename]
+```
+and replacing ``[raguess]`` etc. with your estimates of the center position.  The search radius is specified in degrees.
+
+### Looping over many files
+
+Also see https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops .
