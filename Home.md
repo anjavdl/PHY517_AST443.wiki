@@ -7,7 +7,8 @@ Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453
 Office hours: TBD 
 
 TAs:  
-- TBD 
+- Sydney Andrews (Sydney.Andrews 'at' stonybrook.edu)
+- Cheng Zhen (Cheng.Zhen 'at' stonybrook.edu)
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
