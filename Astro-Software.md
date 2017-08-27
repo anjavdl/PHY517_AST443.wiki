@@ -5,7 +5,8 @@ Most astronomical software is run on some variant of Unix.  On a Mac, you can ac
 ### bash
 
 The bash shell (your default command line environment on many systems) is in itself a pretty powerful programming language.  A description is found here:  
-http://www.tldp.org/LDP/abs/html/
+http://www.tldp.org/LDP/abs/html/ .   
+Instructions for how to set up bash on uhura, and useful examples for the class, are found [here](https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops).
 
 ### awk and sed
 
