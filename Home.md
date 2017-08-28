@@ -8,7 +8,7 @@ Office hours: TBD
 
 TAs:  
 - Sydney Andrews (Sydney.Andrews 'at' stonybrook.edu)
-- Cheng Zhen (Cheng.Zhen 'at' stonybrook.edu)
+- TBD
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
