@@ -10,7 +10,9 @@ You need to tell your bash environment where the various executables (and other 
 export PATH=${PATH}:/usr/local/bin
 export PATH=${PATH}:/usr/local/astrometry/bin
 export PATH=${PATH}:/usr/local/stscl_iraf/bin
-export PATH=${PATH}:/usr/local/heasoft621/ftools/x86_64-unknown-linux-gnu-libc2.17/bin
+
+export HEADAS=/usr/local/heasoft622/x86_64-unknown-linux-gnu-libc2.17
+. $HEADAS/headas-init.sh
 
 export TEXINPUTS=.:/usr/local/latex/aastex_v611/:$TEXINPUTS
 ```
@@ -49,7 +51,7 @@ If the files you want to operate on have a distinctive name, for example image_1
 ```
 #! /bin/bash -u
 
-for file in $(ls image_*.fits)
+for file in $(ls -1 image_*.fits)
 do
    solve-field [arguments] ${file}  # complete this line with your call to solve-field
 done
