@@ -3,7 +3,7 @@
 [Lectures and Homeworks](https://github.com/anjavdl/PHY517_AST443/wiki/Lectures-and-Homeworks)
 
 Labs and Write-Ups
-* [Guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Labs-and-Write-ups)
+* [Guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Guidelines:-Labs-and-Write-ups)
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)
 * [Observing Calendar](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Calendar)
 * Lab 0: coming soon!
