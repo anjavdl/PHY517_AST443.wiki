@@ -38,3 +38,4 @@ where the ``[0]`` specifies to take the first image extension in that file.  You
 ```
 fappend @filenames out.fits
 ```
+(It's good to verify at this point that ``out.fits`` has the number of extensions that you expect!)
