@@ -8,3 +8,15 @@ HEASARC provides a lot of utilities for manipulating FITS images and tables:
 https://heasarc.gsfc.nasa.gov/ftools/ftools_menu.html
 https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/heatools.html
 Here we will mainly use [ftpixcalc](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftpixcalc.html) and [ftstat](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftstat.html).
+
+You can use ``ftpixcalc`` for image arithmetic right on the command line, e.g.
+```
+ftpixcalc out.fits (a-b) a=img1.fits b=img2.fits 
+```
+takes the difference between ``img1.fits`` and ``img2.fits``, and writes the result to ``out.fits``.
+
+An easy way to take the average of a number of images is through a line like this:
+```
+ftpixcalc out.fits (a+b+c+d)/4 a=img1.fits b=img2.fits c=img3.fits d=img4.fits
+```
+For more complicated operations, such as taking the median of a set of images, the images first have to be combined into a multi-extension fits file.  From this point the "vector operations" in [``calc_express``](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/calc_express.html) become available.
