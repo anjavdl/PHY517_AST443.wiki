@@ -1,5 +1,7 @@
 [General Information](https://github.com/anjavdl/PHY517_AST443/wiki)
 
+[Lectures and Homeworks](https://github.com/anjavdl/PHY517_AST443/wiki/Lectures-and-Homeworks)
+
 Labs and Write-Ups
 * [Guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Labs-and-Write-ups)
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)
