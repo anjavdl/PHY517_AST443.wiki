@@ -19,4 +19,22 @@ An easy way to take the average of a number of images is through a line like thi
 ```
 ftpixcalc out.fits (a+b+c+d)/4 a=img1.fits b=img2.fits c=img3.fits d=img4.fits
 ```
-For more complicated operations, such as taking the median of a set of images, the images first have to be combined into a multi-extension fits file.  From this point the "vector operations" in [``calc_express``](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/calc_express.html) become available.
+For more complicated operations, such as taking the median of a set of images, the images first have to be combined into a multi-extension fits file.  From this point the "vector operations" in [``calc_express``](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/calc_express.html) become available.  For example, suppose you want to take the median of a set of images ``img1.fits``, ``img2.fits``, ... ``img9.fits``.  You would start by copying the first image into the output image:
+```
+cp img1.fits out.fits
+```
+Then, you would make a text file, let's call it ``filenames`` of the remaining files:
+```
+img2.fits[0]
+img3.fits[0]
+img4.fits[0]
+img5.fits[0]
+img6.fits[0]
+img7.fits[0]
+img8.fits[0]
+img9.fits[0]
+```
+where the ``[0]`` specifies to take the first image extension in that file.  You can then make a multi-extension FITS file via
+```
+fappend @filenames out.fits
+```
