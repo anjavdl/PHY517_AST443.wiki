@@ -13,7 +13,7 @@ Suppose we want to know which objects are brighter than 10th magnitude; the comm
 ```
 awk '{if($4<10) print $0}' objects.dat
 ```
-will print every row where the number in the fourth column is smaller than 0.  To save the output to a new file, simply pipe it into that file:
+will print every row where the number in the fourth column is smaller than 10.  To save the output to a new file, simply pipe it into that file:
 ```
 awk '{if($4<10) print $0}' objects.dat > bright.dat
 ```
