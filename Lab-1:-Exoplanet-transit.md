@@ -21,3 +21,5 @@ To use the script, prepare a text file with all your candidate events (each row 
 4) Choose 3 transits, staggering them out in the timeframe Sept. 6 - Oct. 6.  The latter two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems.  Note that the transits can be for different stars / planets.
 
 5) Send me your choice of dates - first come, first serve.  Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip.  When should you arrive at the telescope?
+
+6) Coordinate with the TAs to schedule Lab 0 **before** your first transit date.  Lab 0 can be done during the day-time, weather-independent.  Acquiring the data should take you less than 3 hours.
