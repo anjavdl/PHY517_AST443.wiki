@@ -2,5 +2,18 @@
 
 We will use style files provided by the American Astronomical Society (AAS), available at:
 http://journals.aas.org/authors/aastex.html
+These are installed on data processing computers in the Astro Computing Lab.
 
-An example LaTeX document .
+An example LaTeX document is [example.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/example.tex) in this repository, along with [references.bib](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/references.bib) as example references file.  You will also need [sofi_composite_2_crop.jpg](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sofi_composite_2_crop.jpg) to compile without errors.  To compile this document, execute the following from the command line:
+```
+pdflatex example.tex
+bibtex example
+pdflatex example.tex
+pdflatex example.tex
+```
+Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of.
+
+A fairly extensive example file specifically for the AASTeX package is [sample61.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sample61.tex).
+
+These are only example files to get you started; there is a lot of information on LaTeX on the web, e.g.
+https://www.latex-project.org/
