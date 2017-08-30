@@ -11,7 +11,7 @@ bibtex example
 pdflatex example.tex
 pdflatex example.tex
 ```
-Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of.
+Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of.  On uhura, you can view the resulting pdf file using ``evince`` or ``okular``.
 
 A fairly extensive example file specifically for the AASTeX package is [sample61.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sample61.tex).
 
