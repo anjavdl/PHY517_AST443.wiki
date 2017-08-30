@@ -8,7 +8,7 @@ Office hours: TBD
 
 TAs:  
 - Sydney Andrews (Sydney.Andrews 'at' stonybrook.edu)
-- TBD
+- Lucie Baumont (Lucie.Baumont 'at' stonybrook.edu)
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
