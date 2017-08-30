@@ -14,6 +14,7 @@ Labs and Write-Ups
 Computing
 * [Computing Resources](https://github.com/anjavdl/PHY517_AST443/wiki/Computing-Resources)
 * [Astro Software Overview](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software)
+* [LaTeX](https://github.com/anjavdl/PHY517_AST443/wiki/LaTeX)
 * [Bash](https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops)
 * [Python](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf)
 * [GitHub](https://github.com/anjavdl/PHY517_AST443/wiki/Basic-Github-usage)
