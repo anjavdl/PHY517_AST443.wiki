@@ -25,3 +25,12 @@ awk '{if($1=="#" || $4<10) print $0}' objects.dat
 More information about awk can be found here:  
 https://www.gnu.org/software/gawk/manual/gawk.html   
 http://www.grymoire.com/Unix/Awk.html
+
+### sed
+
+sed is a stream-editor, i.e. it works solely on standard output (not on files, though that's easy to work around using ``cat``).  It uses regular expressions for search-and-replace. For example, to change ``Object`` in the example file to ``O``, you would type
+```
+cat objects.dat | sed 's/Object/O/g'
+```
+The sed manual can be found here:
+https://www.gnu.org/software/sed/manual/sed.html
