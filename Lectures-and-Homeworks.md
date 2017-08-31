@@ -1,3 +1,0 @@
-| Date        | Topics                      | Slides | Notebooks | Homework |
-| ----------- | --------------------------- | ------ | --------- | -------- |
-| Aug 28      | Intro + Coordinate Systems  | [Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Aug 31](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
