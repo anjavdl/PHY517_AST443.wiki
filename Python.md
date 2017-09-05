@@ -1,3 +1,11 @@
+### Introduction
+
+Python is an interpreted, object oriented, high-level programming language. An interpreted programming
+language is dierent from a compiled language in a number of ways, but in practice it means that you need to
+dene all of the classes and functions at the top of the code, before you use them. In compiled languages some
+things can appear out of order, because the compiler reads through the whole source code before making the
+compiled program. Interpreted languages are read line by line by the interpreter, so things cannot be out of
+order in the code.
 
 [Python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
 Data for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/test_data.txt) , 
@@ -8,6 +16,6 @@ Images: [00000025.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master
 
 [Python primer](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf)
 
-### Installing python
+### Installing python on your laptop
 
 Python is available for all common operating systems.  The easiest way to install it is through [anaconda](https://docs.continuum.io/anaconda/).  Anaconda includes all the packages needed for this lab, in particular numpy and astropy.  Anaconda does take up significant disk space, so instead you could install miniconda along with the packages you need.
