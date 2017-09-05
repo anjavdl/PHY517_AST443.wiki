@@ -54,4 +54,7 @@ Python is available for all common operating systems.  The easiest way to instal
 ### Python on uhura
 By default, ``python`` on uhura starts ``python2.7``.  To get a ``python3.5`` shell, first issue
 ```scl enable rh-python35 bash```
-Once this is done the command ``python`` will bring up python 3.5.   Kill the shell with ``ctrl-d`` to get back to python 2.7.5
+Once this is done the command ``python`` will bring up python 3.5.   Kill the shell with ``ctrl-d`` to get back to python 2.7.5 .
+
+### Other python resources
+Excellent tutorials and resources are available on the webpage for [Prof. Zingale's python class](http://bender.astro.sunysb.edu/classes/python-science/).
