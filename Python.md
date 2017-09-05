@@ -27,7 +27,7 @@ python rdj2aau.py in.txt out.txt
 ```
 
 #### Jupyter notebooks
-[Jupyter notebooks](https://jupyter.org/) are a great way to keep code organized and documented.  Notebooks have individual cells, which can be in the kernel language (in this case, python), or in markdown (the language also used by github).  A single cell can be run by hitting command-enter or shift-enter (the latter automatically advances to the next cell).  Markdown cells support LaTeX equations.  To start jupyter, type
+[Jupyter notebooks](https://jupyter.org/) are a great way to keep code organized and documented.  Notebooks have individual cells, which can be in the kernel language (in this case, python), or in markdown (the language also used by github).  A single cell can be run by hitting command-enter or shift-enter (the latter automatically advances to the next cell).  A cheat-sheet for Markdown syntax can be found [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Note that markdown cells support LaTeX equations.  To start jupyter, type
 ```
 jupyter notebook
 ```
