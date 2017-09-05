@@ -35,6 +35,8 @@ on your command line.  This will open a browser window, from which you can navig
 ```
 jupyter notebook --browser="google-chrome"
 ```
+To exit jupyter, hit ``ctrl-c`` twice in the terminal from which you started it.  Not doing so will slow down the computer you're running on.
+
 ### Python tutorials for this class
 [General python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
 Data for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/test_data.txt) , 
@@ -48,3 +50,8 @@ Images: [00000025.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master
 ### Installing python on your laptop
 
 Python is available for all common operating systems.  The easiest way to install it is through [anaconda](https://docs.continuum.io/anaconda/).  Anaconda includes all the packages needed for this lab, in particular numpy and astropy.  Anaconda does take up significant disk space, so instead you could install miniconda along with the packages you need.
+
+### Python on uhura
+By default, ``python`` on uhura starts ``python2.7``.  To get a ``python3.5`` shell, first issue
+```scl enable rh-python35 bash```
+Once this is done the command ``python`` will bring up python 3.5.   Kill the shell with ``ctrl-d`` to get back to python 2.7.5
