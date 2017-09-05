@@ -1,8 +1,8 @@
 ### Introduction
 
 Python is an interpreted, object oriented, high-level programming language. An interpreted programming
-language is dierent from a compiled language in a number of ways, but in practice it means that you need to
-dene all of the classes and functions at the top of the code, before you use them. In compiled languages some
+language is different from a compiled language in a number of ways, but in practice it means that you need to
+define all of the classes and functions at the top of the code, before you use them. In compiled languages some
 things can appear out of order, because the compiler reads through the whole source code before making the
 compiled program. Interpreted languages are read line by line by the interpreter, so things cannot be out of
 order in the code.
@@ -18,8 +18,25 @@ In shell mode, you simply type the command ``python`` into a terminal, which wil
 will show ``>>>``, which means you can now type in python commands and the interpreter will execute those commands.
 
 #### Python programs / script
+The second way to use python is in script mode. You write a text file containing all of the python
+commands you want python to execute, in the order that you want them done. After you save this file,
+which is called a script, you type python into a terminal with your script filename as the first argument,
+and the python interpreter reads the script and executes it line by line.  An example is the [rdj2aau.py](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/rdj2aau.py) script that you can use to convert a list of RA, Dec, JD to azimuth, altitude, and UT date.  In this case it takes two additional filenames for the input and output files:
+```
+python rdj2aau.py in.txt out.txt
+```
 
-[Python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
+#### Jupyter notebooks
+[Jupyter notebooks](https://jupyter.org/) are a great way to keep code organized and documented.  Notebooks have individual cells, which can be in the kernel language (in this case, python), or in markdown (the language also used by github).  A single cell can be run by hitting command-enter or shift-enter (the latter automatically advances to the next cell).  Markdown cells support LaTeX equations.  To start jupyter, type
+```
+jupyter notebook
+```
+on your command line.  This will open a browser window, from which you can navigate to the notebook of choice.  On uhura, jupyter only works with chrome, so you need to start it with
+```
+jupyter notebook --browser="google-chrome"
+```
+### Python tutorials for this class
+[General python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
 Data for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/test_data.txt) , 
 [spec-4561-55614-0126.fits](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/spec-4561-55614-0126.fits)
 
