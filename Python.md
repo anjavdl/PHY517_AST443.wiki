@@ -3,4 +3,6 @@
 Data for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/test_data.txt) , 
 [spec-4561-55614-0126.fits](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/spec-4561-55614-0126.fits)
 
+[Python notebook](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) on reading FITS files, numpy, plotting histograms.  [00000025.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000026.BIAS.FIT)
+
 [Python primer](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf)
