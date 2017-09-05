@@ -7,6 +7,16 @@ things can appear out of order, because the compiler reads through the whole sou
 compiled program. Interpreted languages are read line by line by the interpreter, so things cannot be out of
 order in the code.
 
+### Calling python
+There are 3 main ways of working with python:
+1. interactively on the command line (shell mode)
+2. with python programs / scripts
+3. through jupyter notebooks
+
+#### Shell mode
+In shell mode, you simply type the command ``python`` into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal
+will show ``>>>``, which means you can now type in python commands and the interpreter will execute those commands.
+
 [Python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
 Data for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/test_data.txt) , 
 [spec-4561-55614-0126.fits](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/spec-4561-55614-0126.fits)
