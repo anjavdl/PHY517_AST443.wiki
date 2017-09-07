@@ -20,7 +20,7 @@ Computing
 * [Python](https://github.com/anjavdl/PHY517_AST443/wiki/Python)
 * [GitHub](https://github.com/anjavdl/PHY517_AST443/wiki/Basic-Github-usage)
 * [SExtractor](https://github.com/anjavdl/PHY517_AST443/wiki/Source-Extractor:-a-starter-guide)
-* [Astrometry.net on uhura](https://github.com/anjavdl/PHY517_AST443/wiki/Astrometry.net-on-uhura)
+* [Astrometry.net](https://github.com/anjavdl/PHY517_AST443/wiki/Astrometry.net)
 
 Proposals
 * [Proposal Writing](https://github.com/anjavdl/PHY517_AST443/wiki/Proposals)
