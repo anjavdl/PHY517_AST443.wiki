@@ -6,7 +6,7 @@ Labs and Write-Ups
 * [Guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Guidelines:-Labs-and-Write-ups)
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)
 * [Observing Calendar](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Calendar)
-* Lab 0: coming soon!
+* [Lab 0: CCDs](https://github.com/anjavdl/PHY517_AST443/blob/master/ccd_lab/lab0_intro.pdf)
 * [Lab 1: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-1:-Exoplanet-transit)
 * [Lab 2: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-2:-Diffuse-Nebula-Spectroscopy)
 * [Lab 3: Radio Interferometry](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-3:-Radio-Interferometry)
