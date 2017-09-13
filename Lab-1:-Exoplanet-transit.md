@@ -1,6 +1,6 @@
-## Official experiment description
+## Experiment description
 [https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf)  
-(Last update:  2016-09-11)
+(Last update:  2017-09-12)
 
 ## Selecting your targets
 
