@@ -1,10 +1,20 @@
+### Current conditions:
+
+Radar + clouds animation from weather.com:  https://weather.com/weather/radar/interactive/l/USNY1412:1:US?layer=radarclouds&animation=true&zoom=7
+
+Webcam: http://wx.somassbu.org/DATA/HSC/WX-HSC.php
+
+### Forecasts:
+
+Calsky: https://www.calsky.com/cs.cgi?obs=72599379422991&Meteo=
+
 Clear Dark Sky for Mt. Stony Brook:
 http://www.cleardarksky.com/c/MtStnyBrkObNYkey.html?1
 
 Windy:
-https://www.windy.com/40.926/-73.141?clouds,40.451,-73.141,7,m:eNnad7g 
+https://www.windy.com/40.926/-73.141?clouds,40.451,-73.141,7,m:eNnad7g   
 4 models: ECMWF, GFS, NEMS, NAM
 
 Ventuksy:
-https://www.ventusky.com/?p=40.92;-73.15;6&l=clouds 
+https://www.ventusky.com/?p=40.92;-73.15;6&l=clouds   
 4 models: GFS, ICON, GEM, HRRR
