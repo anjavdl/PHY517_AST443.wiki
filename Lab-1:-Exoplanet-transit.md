@@ -12,7 +12,7 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 
 3) Select suitable stars / transits:
 - Use the RA and Dec coordinates to select stars that are observable from Stony Brook in September.  
-- Select stars that are bright (the guideline suggests V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008 mag). 
+- Select stars that are bright (V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008 mag). 
 -  What is a simple way to select only night-time transits from their Julian Date?
 
 In this process, you can choose very stringent cuts that yield lists of only a few transits, which you can check manually on StarAlt (http://catserver.ing.iac.es/staralt/index.php).  Alternatively, you can choose looser cuts to see more candidate transits.  It then is helpful to convert (Ra, Dec, JD) to (azimuth, altitude, UTC), for which you can use [this python script](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/rdj2aau.py).
