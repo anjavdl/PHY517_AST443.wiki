@@ -11,3 +11,8 @@ The main ds9 window displays a part of an image, or several images.  Two smaller
 Typical fits images are 16-bit or 32-bit; most monitors only support 8-bits per channel (R/G/B) - it is not possible to truthfully display a FITS image on a standard monitor.  Various settings can be used to change the appearance of the image:
 * min/max: the lowest count value is set to black, the highest to white
 * zscale: sets black and white according to the IRAF zscale algorithm _(This is one of the most useful ds9 buttons!)_
+* linear: linear color scale
+* log: logarithmic color scale
+
+### Color
+Changes the colorbar used to display pixel values.  Try them out - some are quite funky!  Includes _"Invert Colormap"_.
