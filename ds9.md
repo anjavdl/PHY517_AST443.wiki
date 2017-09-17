@@ -1,0 +1,13 @@
+## Introduction and download
+
+[ds9](http://ds9.si.edu/site/Home.html), developed and maintained by the Smithsonian Astrophysical Observatory, is one of the most common image viewer for fits files.  It can be [installed](http://ds9.si.edu/site/Download.html) on Linux/Unix, Mac, and Windows.  ds9 has numerous menus to customize image visualization, and aid analysis steps.
+
+## Lay-out
+The main ds9 window displays a part of an image, or several images.  Two smaller windows to the top right show a zoom-on and a full-frame overview of the currently selected image.  Information about the image, and the current cursor position (position, flux at that pixel) are displayed to the left of these windows.  All features can be accessed through the top menu.  Selected features can be accessed through the menu bars separating the large image window from the top.
+
+## Key features
+
+### Scale
+Typical fits images are 16-bit or 32-bit; most monitors only support 8-bits per channel (R/G/B) - it is not possible to truthfully display a FITS image on a standard monitor.  Various settings can be used to change the appearance of the image:
+* min/max: the lowest count value is set to black, the highest to white
+* zscale: sets black and white according to the IRAF zscale algorithm _(This is one of the most useful ds9 buttons!)_
