@@ -19,9 +19,11 @@ Changes the colorbar used to display pixel values.  Try them out - some are quit
 
 ### Edit
 This menu controls what action clicking the mouse button performs.  The default is "none".  Very useful actions include:
-* Region: place or select a region
+* Region: place or select a region.  Double-clicking a region opens an information window about it.
 * Pan: move the window center to the mouse position
 * Cat: when a catalog has been loaded, clicking on a highlighted object in the image selects it in the table
 
 ### Region
-"Regions" are geometrical shapes that can be used to help certain image analyses.
+"Regions" are geometrical shapes that can be used to help certain image analyses.  The shape can be selected under the "shape" sub-menu.  For example:
+* Circle: circular region (default).  Double-clicking reveals its radius, among other things.
+* Projection: lets you draw a line across the image, and opens a plot of pixel value vs. position along line. After you have placed the line, the middle point can be used to widen the line.  This region is very useful for spectroscopy.
