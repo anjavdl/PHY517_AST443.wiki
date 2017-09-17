@@ -20,6 +20,7 @@ Computing
 * [awk and sed](https://github.com/anjavdl/PHY517_AST443/wiki/awk-and-sed)
 * [Python](https://github.com/anjavdl/PHY517_AST443/wiki/Python)
 * [GitHub](https://github.com/anjavdl/PHY517_AST443/wiki/Basic-Github-usage)
+* [ds9](https://github.com/anjavdl/PHY517_AST443/wiki/ds9)
 * [SExtractor](https://github.com/anjavdl/PHY517_AST443/wiki/Source-Extractor:-a-starter-guide)
 * [Astrometry.net](https://github.com/anjavdl/PHY517_AST443/wiki/Astrometry.net)
 
