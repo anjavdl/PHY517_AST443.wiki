@@ -16,3 +16,12 @@ Typical fits images are 16-bit or 32-bit; most monitors only support 8-bits per 
 
 ### Color
 Changes the colorbar used to display pixel values.  Try them out - some are quite funky!  Includes _"Invert Colormap"_.
+
+### Edit
+This menu controls what action clicking the mouse button performs.  The default is "none".  Very useful actions include:
+* Region: place or select a region
+* Pan: move the window center to the mouse position
+* Cat: when a catalog has been loaded, clicking on a highlighted object in the image selects it in the table
+
+### Region
+"Regions" are geometrical shapes that can be used to help certain image analyses.
