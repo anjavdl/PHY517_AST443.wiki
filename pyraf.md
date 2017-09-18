@@ -42,7 +42,7 @@ imarith @filelist * 1.2 @outlist
 Note: image lists can be easily made in bash, e.g.:
 ```
 ls -1 image?.fits > filelist
-ls -1 image?.fits > outlist
+ls -1 image?.fits | sed 's/fits/out.fits/g' > outlist
 ```
 
 ## IMPORTANT
