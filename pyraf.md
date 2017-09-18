@@ -27,7 +27,7 @@ help task
 (Replace _task_ with the name of the task you want to look up, e.g. ``imarith``).
 
 ## Image arithmetic
-The task ``imarith`` (images.imutil.imarith) provides an intuitive image calculator.  Adding two images is as simple as:
+The task ``imarith`` [images.imutil.imarith](http://stsdas.stsci.edu/cgi-bin/gethelp.cgi?imarith) provides an intuitive image calculator.  Adding two images is as simple as:
 ```
 imarith image1.fits + image2.fits out.fit
 ```
@@ -43,6 +43,13 @@ Note: image lists can be easily made in bash, e.g.:
 ```
 ls -1 image?.fits > filelist
 ls -1 image?.fits | sed 's/fits/out.fits/g' > outlist
+```
+
+## Combining images
+
+The task ``imcombine'' ([images.imutil.imcombine](http://stsdas.stsci.edu/cgi-bin/gethelp.cgi?imcombine)) can be used to combine lists of images, with a variety of output statistics, such as the mean of the median.  For example, to take the median of all images with "dark" in their name:
+```
+imcombine *dark* median_dark.fits combine=median
 ```
 
 ## IMPORTANT
