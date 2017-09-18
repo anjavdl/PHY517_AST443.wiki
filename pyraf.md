@@ -24,10 +24,10 @@ Every task comes with an extensive help file, which can be accessed through
 ```
 help task
 ```
-(Replace _task_ with the name of the task you want to look up, e.g. ``imarith``).
+(Replace _task_ with the name of the task you want to look up, e.g. ``imarith``).  The help files are also accessible on the web; a few are linked below.
 
 ## Image arithmetic
-The task ``imarith`` [images.imutil.imarith](http://stsdas.stsci.edu/cgi-bin/gethelp.cgi?imarith) provides an intuitive image calculator.  Adding two images is as simple as:
+The task ``imarith`` ([images.imutil.imarith](http://stsdas.stsci.edu/cgi-bin/gethelp.cgi?imarith)) provides an intuitive image calculator.  Adding two images is as simple as:
 ```
 imarith image1.fits + image2.fits out.fit
 ```
