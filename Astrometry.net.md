@@ -9,7 +9,7 @@ The executable for astrometry.net is called ``solve-field``.  Full instructions 
 ```
 solve-field --ra [raguess] --dec [decguess] --radius [searchrad] [filename]
 ```
-and replacing ``[raguess]`` etc. with your estimates of the center position.  The search radius is specified in degrees.
+and replacing ``[raguess]`` etc. with your estimates of the center position (in decimal degrees).  The search radius is specified in degrees.
 
 ### Looping over many files
 
