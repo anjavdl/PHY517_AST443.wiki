@@ -25,6 +25,7 @@ Computing
 * [SExtractor](https://github.com/anjavdl/PHY517_AST443/wiki/Source-Extractor:-a-starter-guide)
 * [Astrometry.net](https://github.com/anjavdl/PHY517_AST443/wiki/Astrometry.net)
 * [dfits and fitsort](https://github.com/anjavdl/PHY517_AST443/wiki/dfits-and-fitsort)
+* [Image arithmetic (+ftools)](https://github.com/anjavdl/PHY517_AST443/wiki/Image-arithmetic)
 
 Proposals
 * [Proposal Writing](https://github.com/anjavdl/PHY517_AST443/wiki/Proposals)
