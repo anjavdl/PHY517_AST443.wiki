@@ -12,3 +12,20 @@ cd iraf
 mkiraf
 ```
 Confirm terminal type ``xgterm``. You can now start pyraf from any directory. On first start-up, it will create the directory ${HOME}/iraf/pyraf for its cache.
+
+## Usage
+
+Similar to python, you need to load the packages you want to use.  Iraf's packages are organized into a directory-like structure; type ``?`` to see a list of the sub-packages under the current package.  You can load a package (but not the sub-packages) by typing its name.  For example, to load the package ``images`` and then the sub-package ``imutil``, you would type:
+```
+images
+imutil
+```
+
+## IMPORTANT
+
+* Pyraf expects all images to have the extension ".fits".  Rename your images if necessary.
+* You can still execute bash commands from within pyraf, just prepend them with "!".  For example:
+```
+!ds9 &
+```
+will bring up a ds9 window
