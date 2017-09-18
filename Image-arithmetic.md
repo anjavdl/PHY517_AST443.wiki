@@ -27,7 +27,7 @@ An easy way to take the average of a number of images is through a line like thi
 ```
 ftpixcalc out.fits (a+b+c+d)/4 a=img1.fits b=img2.fits c=img3.fits d=img4.fits
 ```
-Unfortunately, it is not straightforward to do non-linear image combinations (such as median coaddition) in ftools.  
+Unfortunately, it is not straightforward to do non-linear image combinations (such as median coaddition) in ftools.  Pyraf has similarly simple syntax, and this capability, though,
 
 ``ftstat`` prints out statistics about an object:
 ```
@@ -37,3 +37,9 @@ It can even do sigma-clipping on the fly:
 ```
 ftstat img1.fits clip=YES sigma=5.0
 ```
+
+The description for ftools tasks can be viewed through ``fthelp``, e.g.
+```
+fthelp ftstat
+```
+or on the web (see links above).
