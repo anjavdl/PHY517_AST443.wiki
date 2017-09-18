@@ -1,12 +1,20 @@
 Processing astronomical images requires a number of arithmetic steps such as subtracting one image from another, taking the mean (or the median) of a series of images, determining the mean pixel count value, etc.  In operations on more than one image, the operation is usually defined on a per-pixel basis, i.e. taking the difference between two images means to return the difference in counts for every pixel.
 
-Many software packages exist for these kind of tasks.  We here introduce two methods: the first, based on the HEASARC ftools package, allows you to perform these operations from a Linux command line.  For the second method, we show you how to read an image into a python array; from there, you can use numpy for all the image operations.
+Many software packages exist for these kind of tasks.  We introduce three methods in the course: python, pyraf, and ftools.  Python is the most versatile, since it relies on reading the image data into numpy arrays, but requires the most programming of the three.  Pyraf and ftools are conceptually simpler, but limited to certain operations.  However, they are much easier to call e.g. for large numbers of images.  In particular, ftools can be called directly from a Linux / Unix command line.
+
+### Python
+
+See the [FITS files in python](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) tutorial.
+
+### Pyraf
+
+See the [pyraf](https://github.com/anjavdl/PHY517_AST443/wiki/pyraf) page.
 
 ### FTOOLS
 
-HEASARC provides a lot of utilities for manipulating FITS images and tables:
-https://heasarc.gsfc.nasa.gov/ftools/ftools_menu.html
-https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/heatools.html
+HEASARC provides a lot of utilities for manipulating FITS images and tables:  
+https://heasarc.gsfc.nasa.gov/ftools/ftools_menu.html  
+https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/heatools.html  
 Here we will mainly use [ftpixcalc](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftpixcalc.html) and [ftstat](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftstat.html).
 
 You can use ``ftpixcalc`` for image arithmetic right on the command line, e.g.
@@ -19,23 +27,13 @@ An easy way to take the average of a number of images is through a line like thi
 ```
 ftpixcalc out.fits (a+b+c+d)/4 a=img1.fits b=img2.fits c=img3.fits d=img4.fits
 ```
-For more complicated operations, such as taking the median of a set of images, the images first have to be combined into a multi-extension fits file.  From this point the "vector operations" in [``calc_express``](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/calc_express.html) become available.  For example, suppose you want to take the median of a set of images ``img1.fits``, ``img2.fits``, ... ``img9.fits``.  You would start by copying the first image into the output image:
+Unfortunately, it is not straightforward to do non-linear image combinations (such as median coaddition) in ftools.  
+
+``ftstat`` prints out statistics about an object:
 ```
-cp img1.fits out.fits
+ftstat img1.fits
 ```
-Then, you would make a text file, let's call it ``filenames`` of the remaining files:
+It can even do sigma-clipping on the fly:
 ```
-img2.fits[0]
-img3.fits[0]
-img4.fits[0]
-img5.fits[0]
-img6.fits[0]
-img7.fits[0]
-img8.fits[0]
-img9.fits[0]
+ftstat img1.fits clip=YES sigma=5.0
 ```
-where the ``[0]`` specifies to take the first image extension in that file.  You can then make a multi-extension FITS file via
-```
-fappend @filenames out.fits
-```
-(It's good to verify at this point that ``out.fits`` has the number of extensions that you expect!)
