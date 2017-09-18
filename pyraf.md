@@ -20,12 +20,32 @@ Similar to python, you need to load the packages you want to use.  Iraf's packag
 images
 imutil
 ```
+Every task comes with an extensive help file, which can be accessed through
+```
+help task
+```
+(Replace _task_ with the name of the task you want to look up, e.g. ``imarith``).
+
+## Image arithmetic
+The task ``imarith`` (images.imutil.imarith) provides an intuitive image calculator.  Adding two images is as simple as:
+```
+imarith image1.fits + image2.fits out.fit
+```
+Imarith is one of the many iraf tasks that can work with filelists.  This can be done by passing a comma-separated list, e.g. the following multiplies ``image1.fits`` and ``image2.fits`` by 1.2, and writes the results into ``image1.out.fits`` and ``image2.out.fits``:
+```
+imarith image1.fits,image2.fits * 1.2 image1.out.fits,image2.out.fits
+```
+or by writing the image list into a text file, and passing the name of the text file (as well as a corresponding text file with the names of the target images) to pyraf:
+```
+imarith @filelist * 1.2 @outlist
+```
+Note: image lists can be easily made in bash, e.g.:
+```
+ls -1 image?.fits > filelist
+ls -1 image?.fits > outlist
+```
 
 ## IMPORTANT
 
 * Pyraf expects all images to have the extension ".fits".  Rename your images if necessary.
-* You can still execute bash commands from within pyraf, just prepend them with "!".  For example:
-```
-!ds9 &
-```
-will bring up a ds9 window
+* You can still execute bash commands from within pyraf, just prepend them with "!".  For example: ``!ds9 &`` will bring up a ds9 window
