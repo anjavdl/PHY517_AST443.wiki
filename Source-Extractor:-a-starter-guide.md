@@ -53,11 +53,11 @@ If you write your own parameter file, make sure that you set the keyword **PARAM
 
 ## Vector parameters
 
-Some parameters can return multiple values.  For example, we may want to measure aperture fluxes in more than aperture radius.  In ``default.se``, we have specified to measure aperture fluxes within 4, 8, and 16 pixels diameters:
+Some parameters can return multiple values.  For example, we may want to measure aperture fluxes in more than aperture radius.  In ``default.se``, you could specify to measure aperture fluxes within 4, 8, and 16 pixels diameters:
 ```
 PHOT_APERTURES   4,8,16          # MAG_APER aperture diameter(s) in pixels
 ```
-We then also need to tell the parameters file ``default.param`` that there are 3 values for this parameters:
+We would then also need to tell the parameters file ``default.param`` that there are 3 values for this parameters:
 ```
 FLUX_APER(3)             # Flux vector within fixed circular aperture(s)             [count]
 FLUXERR_APER(3)          # RMS error vector for aperture flux(es)                    [count]
