@@ -25,7 +25,7 @@ https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.param
 These are your default configuration and default parameter files, respectively.  Also copy . 
 https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.conv
 https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/default.nnw 
-These files relate to optimizing the object detection, but we will not modify them in the labs.
+These files relate to optimizing the object detection, but we will not modify them in the labs.  Other version of these files can be found in ``/usr/share/sextractor/``.
 
 ##The Configuration File
 
