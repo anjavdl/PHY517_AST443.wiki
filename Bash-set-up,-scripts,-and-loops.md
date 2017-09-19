@@ -16,7 +16,7 @@ export HEADAS=/usr/local/heasoft622/x86_64-unknown-linux-gnu-libc2.17
 
 export TEXINPUTS=.:/usr/local/latex/aastex_v611/:$TEXINPUTS
 ```
-After you have done this, type ``. ${HOME}/.bashrc`` for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
+After you have done this, type ``. ${HOME}/.bashrc`` (on the command line) for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
 
 ### Writing and running a bash script
 
