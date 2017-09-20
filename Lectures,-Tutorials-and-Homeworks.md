@@ -5,7 +5,7 @@
 | Sep 6       | CCDs, FITS files, spectroscopy | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb), [Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) | |
 | Sep 11      | Statistics | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) || [HW3, due Sep 19](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf)
 | Sep 13      | no class ||||
-| Sep 18      | Astro Software tutorial|| [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf)
+| Sep 18      | Astro Software tutorial|| [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW4, due Sept. 25](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf)
 | Sep 20 | no class ||||
 | Sep 25 | no class ||||
 | Sep 27 | Radio Astronomy ||||
