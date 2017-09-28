@@ -8,4 +8,4 @@
 | Sep 18      | Astro Software tutorial|| [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW4, due Sept. 25](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf)
 | Sep 20 | no class ||||
 | Sep 25 | no class ||||
-| Sep 27 | Radio Astronomy ||||
+| Sep 27 | Radio Astronomy | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) || [HW5, due Oct. 4](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework5.pdf)|
