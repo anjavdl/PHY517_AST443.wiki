@@ -11,7 +11,6 @@ export PATH=/usr/local/iraf/bin:$PATH
 export PATH=/usr/local/ds9/sa0ds9/bin:$PATH
 export PATH=/usr/local/topcat/bin:$PATH
 export PATH=/usr/local/astrometry/bin:$PATH
-export PATH=/usr/local/sextractor/bin:$PATH
 export PATH=/usr/local/dfits/bin:$PATH
 export PATH=/usr/local/conda27/conda27/bin:$PATH
 
