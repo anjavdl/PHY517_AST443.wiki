@@ -18,7 +18,7 @@ https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/spectra_re
 [NIST Atomic Database](https://www.nist.gov/pml/atomic-spectra-database)
 
 ### Resources on planetary nebulae:
-https://www.cloudynights.com/index.php?app=core&module=attach&section=attach&attach_id=289672  
-https://www.cloudynights.com/index.php?app=core&module=attach&section=attach&attach_id=350124  
-http://www.webbdeepsky.com/downloads/The%20brightest%20planetary%20nebulae%20(white)%202nd%20ed.pdf  
-http://users.skynet.be/fc219947/top40pn/index.html
+[100 brightest PN - from cloudynights.com](https://www.cloudynights.com/index.php?app=core&module=attach&section=attach&attach_id=289672)  
+[46 "best" PN - from cloudynights.com](https://www.cloudynights.com/index.php?app=core&module=attach&section=attach&attach_id=350124)  
+[PN Observing Atlas - by the Webb Deep-Sky Society](http://www.webbdeepsky.com/downloads/The%20brightest%20planetary%20nebulae%20(white)%202nd%20ed.pdf)  
+[Top 40 PN - by Coldfield Observatory](http://users.skynet.be/fc219947/top40pn/index.html)
