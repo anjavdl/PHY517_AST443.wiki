@@ -16,3 +16,9 @@ https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/spectra_re
 [Neon](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/neon_spectrum_5800-7500A.gif)  
 [Mercury](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/Hg_arc_lines.jpg)  
 [NIST Atomic Database](https://www.nist.gov/pml/atomic-spectra-database)
+
+### Resources on planetary nebulae:
+https://www.cloudynights.com/index.php?app=core&module=attach&section=attach&attach_id=289672  
+https://www.cloudynights.com/index.php?app=core&module=attach&section=attach&attach_id=350124  
+http://www.webbdeepsky.com/downloads/The%20brightest%20planetary%20nebulae%20(white)%202nd%20ed.pdf  
+http://users.skynet.be/fc219947/top40pn/index.html
