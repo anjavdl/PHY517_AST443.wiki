@@ -3,18 +3,22 @@
 The bash shell (your default command line environment on many systems) is in itself a pretty powerful programming language.  A description is found here:  
 http://www.tldp.org/LDP/abs/html/
 
-### Setting up your bash shell on uhura
+### Setting up your bash shell on the new uhura
 
 You need to tell your bash environment where the various executables (and other files) are located on uhura.  To do so, copy the following into your ``.bashrc`` file:
 ```
-export PATH=${PATH}:/usr/local/bin
-export PATH=${PATH}:/usr/local/astrometry/bin
-export PATH=${PATH}:/usr/local/stscl_iraf/bin
+export PATH=/usr/local/iraf/bin:$PATH
+export PATH=/usr/local/ds9/sa0ds9/bin:$PATH
+export PATH=/usr/local/topcat/bin:$PATH
+export PATH=/usr/local/astrometry/bin:$PATH
+export PATH=/usr/local/sextractor/bin:$PATH
+export PATH=/usr/local/dfits/bin:$PATH
+export PATH=/usr/local/conda27/conda27/bin:$PATH
 
-export HEADAS=/usr/local/heasoft622/x86_64-unknown-linux-gnu-libc2.17
+export HEADAS=/usr/local/heasarc/heasoft-6.22/x86_64-unknown-linux-gnu-libc2.17
 . $HEADAS/headas-init.sh
 
-export TEXINPUTS=.:/usr/local/latex/aastex_v611/:$TEXINPUTS
+export TEXINPUTS=.:/usr/local/latex/aastex_611/:$TEXINPUTS
 ```
 After you have done this, type ``. ${HOME}/.bashrc`` (on the command line) for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
 
@@ -55,4 +59,19 @@ for file in $(ls -1 image_*.fits)
 do
    solve-field [arguments] ${file}  # complete this line with your call to solve-field
 done
+```
+
+
+***
+
+Outdated:  setting up .bashrc on the old mccoy system:
+```
+export PATH=${PATH}:/usr/local/bin
+export PATH=${PATH}:/usr/local/astrometry/bin
+export PATH=${PATH}:/usr/local/stscl_iraf/bin
+
+export HEADAS=/usr/local/heasoft622/x86_64-unknown-linux-gnu-libc2.17
+. $HEADAS/headas-init.sh
+
+export TEXINPUTS=.:/usr/local/latex/aastex_v611/:$TEXINPUTS
 ```
