@@ -8,7 +8,7 @@ http://www.tldp.org/LDP/abs/html/
 You need to tell your bash environment where the various executables (and other files) are located on uhura.  To do so, copy the following into your ``.bashrc`` file:
 ```
 export PATH=/usr/local/iraf/bin:$PATH
-export PATH=/usr/local/ds9/sa0ds9/bin:$PATH
+export PATH=/usr/local/ds9/saods9/bin:$PATH
 export PATH=/usr/local/topcat/bin:$PATH
 export PATH=/usr/local/astrometry/bin:$PATH
 export PATH=/usr/local/dfits/bin:$PATH
