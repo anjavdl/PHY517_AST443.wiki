@@ -14,6 +14,9 @@ export PATH=/usr/local/astrometry/bin:$PATH
 export PATH=/usr/local/dfits/bin:$PATH
 export PATH=/usr/local/conda27/conda27/bin:$PATH
 
+export iraf=/usr/local/iraf
+export IRAFARCH=linux64
+
 export HEADAS=/usr/local/heasarc/heasoft-6.22/x86_64-unknown-linux-gnu-libc2.17
 . $HEADAS/headas-init.sh
 
