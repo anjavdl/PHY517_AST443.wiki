@@ -9,3 +9,6 @@
 | Sep 20 | no class ||||
 | Sep 25 | no class ||||
 | Sep 27 | Radio Astronomy | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) || [HW5, due Oct. 4](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework5.pdf)|
+||||||
+| Dec 4 | Final presentations ||||
+| Dec 6 | Final presentations ||||
