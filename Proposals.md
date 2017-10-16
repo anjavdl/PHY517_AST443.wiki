@@ -8,4 +8,6 @@
 ### NOAO proposal template:  
 [LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.tex)  
 [LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
+[Reference file for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_refs.bib)  
+[Figure for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/figure1a.eps)  
 [PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.pdf)
