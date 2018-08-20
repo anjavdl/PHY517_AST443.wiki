@@ -7,8 +7,8 @@ Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453
 Office hours: TBD 
 
 TAs:  
-- Sydney Andrews (Sydney.Andrews 'at' stonybrook.edu)
-- Lucie Baumont (Lucie.Baumont 'at' stonybrook.edu)
+- Shuang Liang (Shuang.Liang 'at' stonybrook.edu)
+- Will Tyndall (William.Tyndall 'at' stonybrook.edu)
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
@@ -19,7 +19,7 @@ Prerequisites: AST 203 ; some programming experience (at least PHY 277) is highl
 
 ***
 
-Class times are Mondays and Wednesdays, 6-9pm (TBC), in ESS 450, and will be scheduled either as lectures, tutorials, or computing lab time, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the observing labs need to be scheduled with the TAs and/or instructor; expect to schedule 2-6 night-time observing sessions, and 1-3 day-time sessions. You need to be flexible for the weather!
+Class times are Mondays and Wednesdays, 6-9pm, in ESS 450, and will be scheduled either as lectures, tutorials, or computing lab time, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the observing labs need to be scheduled with the TAs and/or instructor; expect to schedule 2-6 night-time observing sessions, and 1-3 day-time sessions. You need to be flexible for the weather!
 
 ***
 
