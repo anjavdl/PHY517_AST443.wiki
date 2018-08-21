@@ -1,6 +1,7 @@
 [General Information](https://github.com/anjavdl/PHY517_AST443/wiki)
-
-[Lectures, Tutorials and Homeworks](https://github.com/anjavdl/PHY517_AST443/wiki/Lectures,-Tutorials-and-Homeworks)
+* [Schedule](https://github.com/anjavdl/PHY517_AST443/wiki/Lectures,-Tutorials-and-Homeworks)
+* [Grading](https://github.com/anjavdl/PHY517_AST443/wiki/Grading)
+* [Academic Policies](https://github.com/anjavdl/PHY517_AST443/wiki/Academic-Policies)
 
 Labs and Write-Ups
 * [Guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Guidelines:-Labs-and-Write-ups)
