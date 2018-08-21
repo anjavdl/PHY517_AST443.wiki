@@ -12,12 +12,18 @@ Lab reports, homeworks, proposals and final presentations contribute to the fina
 | Project proposal + evaluation of peer proposal     | 10% |
 | Final presentation     | 10% |
 
-### Lab report grades and late penalties
-As can be seen above, the lab reports make up the majority of the grade.  Each report is graded in sub-categories (abstract + introduction, data reduction, ...) appropriate for the specific lab.  
-Each lab comes with deadlines by which certain work must be completed; generally, there is one deadline per week and the report has to be handed in by four weeks after the observations. For each day that the work / report is late, the grade will be multiplied by 
+### Late penalties
+
+Each lab comes with weekly deadlines following the date of the observations. The report has to be handed in by four weeks after the observations (three weeks for Lab 0). For each day that the work / report is late, the grade will be multiplied by a factor of 0.95.  
+
+_Example: Observations are taken on the night of Friday, Sept 7. The analysis deadlines are Sept 14, 21, and 28; the report is due Oct. 5 before midnight.  If the first analysis check-in is Sept. 17 (three days late), and the report is sent in on Oct. 8 (also three days late), the final grade will be multiplied by (0.95)^6=0.86._  
+
+Exceptions to the late penalties are "delay days". Everybody starts out with 7 "delay days", and can use these to avoid late penalties. For analysis check-ins, they have to be used with the group, i.e. every member is charged (if one member has no more delay days, the late penalties apply instead).  For lab reports, delay days are used on an individual basis.
+
+The deadlines for proposals and final presentations are strict; no credit will be given for work handed in after the deadline.
 
 ### Plagiarism
-Any incidence of plagiarism will automatically result in a grade "Q" (academic dishonesty).  Examples of plagiarism specific for this class are:
+Any incidence of plagiarism will automatically result in a grade "Q" (academic dishonesty).  Examples of plagiarism specific to this class are:
 * Copying parts of somebody else's lab report verbatim
 * Copying parts of somebody else's lab report, slightly modifying each sentence
 * Copying somebody else's observing proposal
