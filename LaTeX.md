@@ -1,4 +1,4 @@
-[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is the standard tool for writing papers, and pretty much all other documents, in astronomy as well as most mathematical and physical science fields.  You have to submit your lab reports in LaTeX, as well as select homeworks.
+[LaTeX](https://en.wikipedia.org/wiki/LaTeX) is the standard tool for writing papers, and pretty much all other documents, in astronomy as well as most mathematical and physical science fields.  You have to submit your lab reports in LaTeX, as well as selected homeworks.
 
 We will use style files provided by the American Astronomical Society (AAS), available at:
 http://journals.aas.org/authors/aastex.html
@@ -17,3 +17,7 @@ A fairly extensive example file specifically for the AASTeX package is [sample61
 
 These are only example files to get you started; there is a lot of information on LaTeX on the web, e.g.
 https://www.latex-project.org/
+
+### Online LaTeX editors
+
+[Overleaf](https://www.overleaf.com/) and [sharelatex](https://www.sharelatex.com/) provide convenient web-based LaTeX editors.  Most astronomical style sheets (including the ones we use here) are available.
