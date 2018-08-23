@@ -3,9 +3,9 @@
 The bash shell (your default command line environment on many systems) is in itself a pretty powerful programming language.  A description is found here:  
 http://www.tldp.org/LDP/abs/html/
 
-### Setting up your bash shell on the new uhura
+### Setting up your bash shell on uhura/vulcan
 
-You need to tell your bash environment where the various executables (and other files) are located on uhura.  To do so, copy the following into your ``.bashrc`` file:
+You need to tell your bash environment where the various executables (and other files) are located.  To do so, copy the following into your ``.bashrc`` file:
 ```
 export PATH=/usr/local/conda27/conda27/bin:$PATH
 export PATH=$PATH:/usr/local/iraf/bin
@@ -65,19 +65,4 @@ for file in $(ls -1 image_*.fits)
 do
    solve-field [arguments] ${file}  # complete this line with your call to solve-field
 done
-```
-
-
-***
-
-Outdated:  setting up .bashrc on the old mccoy system:
-```
-export PATH=${PATH}:/usr/local/bin
-export PATH=${PATH}:/usr/local/astrometry/bin
-export PATH=${PATH}:/usr/local/stscl_iraf/bin
-
-export HEADAS=/usr/local/heasoft622/x86_64-unknown-linux-gnu-libc2.17
-. $HEADAS/headas-init.sh
-
-export TEXINPUTS=.:/usr/local/latex/aastex_v611/:$TEXINPUTS
 ```
