@@ -2,7 +2,7 @@
 
 Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with you username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.  
 
-Currently only one of the computers, "uhura", in the Astro Computing Lab has been set up with all of the required software.  You can work on uhura by logging into it remotely, e.g. from one of the other computers in the lab, or your own laptop. On Linux, or from a terminal in Mac OS X, type
+The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulcan``, have been set up with all of the required software.  You can work on them by logging into it remotely, e.g. from one of the other computers in the lab, or your own laptop. On Linux, or from a terminal in Mac OS X, type
 ```
 ssh username@uhura.astro.sunysb.edu -X
 ```
@@ -12,6 +12,16 @@ ds9 &
 ```
 If this does not work, try "-Y" instead of "-X".  For instructions on how to set up ssh with window formatting on Windows, see below.
 
+### Where to put your data
+
+We have a large disk to contain your data, which is separate from your ``home`` directory.  The disk space allocated to
+is mounted under
+```
+/astrolab/username
+```
+where again you have to replace _username_ with your personal username.  The ``astrolab`` disk is visible from both ``uhura`` and ``vulcan``.
+
+**Also make sure to back-up your data, and your scripts(!), somewhere else, e.g. your google drive!**
 
 ## Your own laptop
 
