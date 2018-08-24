@@ -15,7 +15,7 @@ Suggested texts:
 - Data Reduction and Error Analysis for the Physical Sciences, P.R. Bevington & D. K. Robinson (McGraw-Hill Higher Education, 2003)  
 - Practical Statistics for Astronomers, J.V. Wall & C.R. Jenkins (Cambridge University Press, 2008)  
 
-Prerequisites: AST203 (Astronomy); PHY277 (Computation for Physics and Astronomy); WRT102 (Intermediate Writing Workshop)
+Prerequisites: AST203 (Astronomy). Highly encouraged: PHY277 (Computation for Physics and Astronomy), WRT102 (Intermediate Writing Workshop)
 
 ***
 
