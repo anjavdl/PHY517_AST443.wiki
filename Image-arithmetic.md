@@ -19,13 +19,13 @@ Here we will mainly use [ftpixcalc](https://heasarc.gsfc.nasa.gov/lheasoft/ftool
 
 You can use ``ftpixcalc`` for image arithmetic right on the command line, e.g.
 ```
-ftpixcalc out.fits (a-b) a=img1.fits b=img2.fits 
+ftpixcalc out.fits "(a-b)" a=img1.fits b=img2.fits 
 ```
 takes the difference between ``img1.fits`` and ``img2.fits``, and writes the result to ``out.fits``.
 
 An easy way to take the average of a number of images is through a line like this:
 ```
-ftpixcalc out.fits (a+b+c+d)/4 a=img1.fits b=img2.fits c=img3.fits d=img4.fits
+ftpixcalc out.fits "(a+b+c+d)/4" a=img1.fits b=img2.fits c=img3.fits d=img4.fits
 ```
 Unfortunately, it is not straightforward to do non-linear image combinations (such as median coaddition) in ftools.  Pyraf has similarly simple syntax, and this capability, though,
 
