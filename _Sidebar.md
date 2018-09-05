@@ -1,5 +1,5 @@
 [General Information](https://github.com/anjavdl/PHY517_AST443/wiki)
-* [Schedule](https://github.com/anjavdl/PHY517_AST443/wiki/Lectures,-Tutorials-and-Homeworks)
+* [Schedule](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule)
 * [Grading](https://github.com/anjavdl/PHY517_AST443/wiki/Grading)
 * [Academic Policies](https://github.com/anjavdl/PHY517_AST443/wiki/Academic-Policies)
 
