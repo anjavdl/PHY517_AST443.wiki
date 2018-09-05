@@ -28,6 +28,14 @@ export TEXINPUTS=.:/usr/local/latex/aastex_611/:$TEXINPUTS
 ```
 After you have done this, type ``. ${HOME}/.bashrc`` (on the command line) for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
 
+### On the other machines
+
+Temporarily, things are a bit different on the other machines.  Add the following to your ``.bashrc`` file:
+```
+export PATH=$PATH:/usr/local/jupyter/jupyter-virtualenv/bin/
+export PYTHONPATH=$PYTHONPATH:/usr/local/astropy/install/lib/python2.7/site-packages
+```
+
 ### Writing and running a bash script
 
 Bash is very well suited to write programs which mainly call command-line tasks. To do so, write the tasks into a text file where the first line is ``#! /bin/bash -u``.  Save this file, let's say it's called ``script.sh``, and make it executable:
