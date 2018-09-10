@@ -3,15 +3,17 @@
 | Aug 27      | Intro, Coordinate Systems, Time  | [Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Aug 29](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
 | Aug 29      | Magnitudes, Atmosphere, Telescopes | [Lecture 2](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture2.pdf) | [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf)| [HW2, due Sept. 5](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
 | Sep 5       | CCDs, FITS files, spectroscopy | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb), [Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) | |
-| Sep 10      | Statistics 1 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) || [HW3, due Sep 19](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf)
+| Sep 10      | Statistics 1 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) || 
 | Sep 12      | Statistics 2 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) |||
-| Sep 17      | Astro Software tutorial|| [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW4, due Sept. 25](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf)
+| Sep 17      | Astro Software tutorial|| [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) |  
 ||||||
 | Nov 14 | [proposal deadline, 5pm](https://github.com/anjavdl/PHY517_AST443/wiki/Proposals) ||||
 | Nov 26 | Time Allocation Committee ||||
 | Dec 3 | Final presentations ||||
 | Dec 5 | Final presentations ||||
 
+<!--[HW3, due Sep 19](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf)-->
+<!--[HW4, due Sept. 25](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf)-->
 <!--
 | Sep 20 | no class ||||
 | Sep 25 | no class ||||
