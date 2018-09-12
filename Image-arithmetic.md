@@ -21,7 +21,7 @@ You can use ``ftpixcalc`` for image arithmetic right on the command line, e.g.
 ```
 ftpixcalc out.fits "(a-b)" a=img1.fits b=img2.fits 
 ```
-takes the difference between ``img1.fits`` and ``img2.fits``, and writes the result to ``out.fits``.
+takes the difference between ``img1.fits`` and ``img2.fits``, and writes the result to ``out.fits``.  Note that you can use any letter as identifier except for "f" and "t".
 
 An easy way to take the average of a number of images is through a line like this:
 ```
