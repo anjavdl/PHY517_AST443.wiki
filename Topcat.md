@@ -10,6 +10,13 @@
 
 Various plotting tools can be accessed from the main window, under "Graphics".  Various options (setting the axis ranges, using logarithmic axes, inverse axes, etc.) are available.
 
+### Catalog subsets
+
+Subsets can be defined in several ways:
+1. With a mathematical expression: from the main window, select "Views" -> "Row Subsets" -> "New subset" .
+2. Using a plot window: "Subsets" -> "New subset from visible" will select all objects currently visible in the plot.
+3. Using a plot window: "Subsets" -> "Draw subset region" will let you draw on the plot to define the subsample.
+
 ### Topcat and ds9
 
 Topcat can interact with ds9.  Given a catalog of objects with sky coordinates (or pixel positions x,y), you can "send" your table (or a subset that you selected) to be overlaid onto ds9.
