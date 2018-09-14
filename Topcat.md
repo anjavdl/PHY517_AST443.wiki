@@ -1,3 +1,7 @@
+[Topcat](http://www.star.bris.ac.uk/~mbt/topcat/) is "an interactive graphical viewer and editor for tabular data". It is specifically designed to work well with astronomical data tables, including working with sky coordinates, and data formats used in astronomy, namely fits files and catalogs in the Virtual Observatory format (VOTables).  The full manual can be found [here](http://www.star.bris.ac.uk/~mbt/topcat/).  One feature to point out is that topcat can interact with ds9, i.e. you can make selections on a catalog, and then identify the selected objects in an image (see below for details on how to do this).
+
+### Topcat and ds9
+
 Topcat can interact with ds9.  Given a catalog of objects with sky coordinates (or pixel positions x,y), you can "send" your table (or a subset that you selected) to be overlaid onto ds9.
 
 1. Open your image in ds9.
