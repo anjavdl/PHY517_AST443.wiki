@@ -3,9 +3,12 @@
 ### Column calculations
 
 1. Select "Views" -> "Column Info" from the main Topcat window.  This will bring up a second window, showing a list of columns in the table.  (Note that you can use this list to determine which columns are shown.)
-2. In the new window, select "Columns" -> "New Synthetic Column".
+2. In the new window, select "Columns" -> "New Synthetic Column".  This causes a third window to come up.
+3. In the third window, specify your new column.  Consult the function help menu, if necessary.
 
+### Plotting
 
+Various plotting tools can be accessed from the main window, under "Graphics".  Various options (setting the axis ranges, using logarithmic axes, inverse axes, etc.) are available.
 
 ### Topcat and ds9
 
