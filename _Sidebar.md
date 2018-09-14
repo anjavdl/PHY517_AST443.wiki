@@ -25,6 +25,7 @@ Computing
 * [ds9](https://github.com/anjavdl/PHY517_AST443/wiki/ds9)
 * [pyraf](https://github.com/anjavdl/PHY517_AST443/wiki/pyraf)
 * [SExtractor](https://github.com/anjavdl/PHY517_AST443/wiki/Source-Extractor:-a-starter-guide)
+* [Topcat](https://github.com/anjavdl/PHY517_AST443/wiki/Topcat)
 * [Astrometry.net](https://github.com/anjavdl/PHY517_AST443/wiki/Astrometry.net)
 * [dfits and fitsort](https://github.com/anjavdl/PHY517_AST443/wiki/dfits-and-fitsort)
 * [Image arithmetic (+ftools)](https://github.com/anjavdl/PHY517_AST443/wiki/Image-arithmetic)
