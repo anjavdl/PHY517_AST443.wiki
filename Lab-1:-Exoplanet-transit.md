@@ -1,6 +1,6 @@
 ## Experiment description
 [https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf)  
-(Last update:  2017-09-12)
+(Last update:  2018-09-09)
 
 ## Selecting your targets
 
@@ -23,3 +23,8 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 8) Choose 3 transits, staggering them out in the timeframe Sept. 4 - Oct. 5. The later two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems. Note that the transits can be for different stars / planets.  Also note that you need to avoid days ±3 days around Full Moon.  If the Moon is bright, make sure your target is 40&deg; away from it ([StarAlt](http://catserver.ing.iac.es/staralt/index.php) will tell you the distance in degrees).
 
 9) Send me your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip, as well as the [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit. When should you arrive at the telescope?
+
+## Preparing your observations
+
+Make sure that you have read the [lab manual](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf), and understand the steps for taking and analyzing your data.  Make sure that you are familiar with [operating the CCD camera](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
+and the [telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf).
