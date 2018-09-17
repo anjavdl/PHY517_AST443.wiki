@@ -27,4 +27,8 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 ## Preparing your observations
 
 Make sure that you have read the [lab manual](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf), and understand the steps for taking and analyzing your data.  Make sure that you are familiar with [operating the CCD camera](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
-and the [telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf).
+and the [telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf).  Bring copies of these manuals.
+
+You need to bring:
+* The [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot of your target, with the ingress, mid-point, and egress marked.  Also mark when you should start observing, and until you need to be observing.
+* A finder chart (N up, E left) of your target field, matched to the FOV of the camera (you can calculate the latter from the focal length of the telescope and the physical size of the pixels).
