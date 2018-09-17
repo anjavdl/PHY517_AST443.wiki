@@ -26,9 +26,14 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 
 ## Preparing your observations
 
+Agree with the instructor and the TA on when to meet.  Remember that you need to start observing approximately an hour before the beginning of the transit, and will need about 2 hours to get set up and take calibration data.
+
 Make sure that you have read the [lab manual](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf), and understand the steps for taking and analyzing your data.  Make sure that you are familiar with [operating the CCD camera](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
 and the [telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf).  Bring copies of these manuals.
 
+Look up the spectral type of your star, e.g. on [simbad](http://simbad.u-strasbg.fr/simbad/).  Also consider how much moonlight and/or twilight there will be.  What filter should you choose for your observations?
+
 You need to bring:
 * The [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot of your target, with the ingress, mid-point, and egress marked.  Also mark when you should start observing, and until you need to be observing.
-* A finder chart (N up, E left) of your target field, matched to the FOV of the camera (you can calculate the latter from the focal length of the telescope and the physical size of the pixels).
+* A [finder chart](https://www.aavso.org/apps/vsp/) (N up, E left) of your target field, matched to the FOV of the camera (you can calculate the latter from the focal length of the telescope and the physical size of the pixels).
+* A finder chart (N up, W left) of your target field, matched to the FOV of the finderscope (~5&deg;).
