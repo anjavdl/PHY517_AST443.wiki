@@ -13,6 +13,7 @@ Labs and Write-Ups
 * [Lab 2: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-2:-Diffuse-Nebula-Spectroscopy)
 * [Lab 3: Radio Interferometry](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-3:-Radio-Interferometry)
 * [Weather](https://github.com/anjavdl/PHY517_AST443/wiki/Weather)
+* [End-of-night report](https://goo.gl/forms/Ee1AXDOdLFPq8aWx1)
 
 Computing
 * [Computing Resources](https://github.com/anjavdl/PHY517_AST443/wiki/Computing-Resources)
