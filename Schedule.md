@@ -7,6 +7,7 @@
 | Sep 12      | Statistics 2 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW3, due Sep 19](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf)| 
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
 | Sep 24 | | [announcements](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/announce_2018-09-24.pdf) |||
+| Sep 26 | Radio Astronomy | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) || [HW4, due Oct. 5](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf) |
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
 | Nov 14 | [proposal deadline, 5pm](https://github.com/anjavdl/PHY517_AST443/wiki/Proposals) ||||
 | Nov 26 | Time Allocation Committee ||||
