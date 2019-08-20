@@ -11,7 +11,7 @@ Labs and Write-Ups
 * [Lab 0: CCDs](https://github.com/anjavdl/PHY517_AST443/blob/master/ccd_lab/lab0_intro.pdf)
 * [Lab 1: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-1:-Exoplanet-transit)
 * [Lab 2: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-2:-Diffuse-Nebula-Spectroscopy)
-* [Lab 3: Radio Interferometry](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-3:-Radio-Interferometry)
+* [_Discontinued:_ Radio Interferometry](https://github.com/anjavdl/PHY517_AST443/wiki/%5BDiscontinued%5D-Radio-Interferometry)
 * [Weather](https://github.com/anjavdl/PHY517_AST443/wiki/Weather)
 * [End-of-night report](https://github.com/anjavdl/PHY517_AST443/wiki/End-of-night-report)
 
