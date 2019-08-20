@@ -22,8 +22,16 @@ Exceptions to the late penalties are "delay days". Everybody starts out with 7 "
 
 The deadlines for proposals and final presentations are strict; no credit will be given for work handed in after the deadline.
 
+### Absences
+
+Class attendance is mandatory.  For every lecture or data analysis class missed, one point (on a scale of 100) will be subtracted from your final score.  You can miss 2 non-consecutive data analysis sessions without penalty.  Missing the time allocation or presentation classes will result in 0 points for the participation score (up to 5 points on a scale of 100).
+
+In observational astronomy, the most valuable resource is telescope time.  If you miss (or are exceedingly late to) an observing session that you scheduled, you will be given a 50% penalty on your lab report.
+
 ### Plagiarism
 Any incidence of plagiarism will automatically result in a grade "Q" (academic dishonesty).  Examples of plagiarism specific to this class are:
 * Copying parts of somebody else's lab report verbatim
 * Copying parts of somebody else's lab report, slightly modifying each sentence
-* Copying somebody else's observing proposal
+* Copying somebody else's observing proposal  
+
+The consequences of the "Q" grade are discussed [here](https://www.stonybrook.edu/commcms/academic_integrity/policies_procedures/index.php) and [here](https://www.stonybrook.edu/commcms/academic_integrity/students/faq.php).
