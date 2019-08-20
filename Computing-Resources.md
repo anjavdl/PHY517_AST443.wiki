@@ -1,8 +1,14 @@
 ## The Astro Student Computing Lab
 
-Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with you username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.  
+Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.  
 
-The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulcan``, have been set up with all of the required software.  You can work on them by logging into it remotely, e.g. from one of the other computers in the lab, or your own laptop. On Linux, or from a terminal in Mac OS X, type
+### Set-up, home and data directories
+
+The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` (visible from all machines), or ``/astrolab/<username>`` (see below).
+
+### Data computers
+
+The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulcan``, have been set up with all of the required software.  You can work on them by logging in remotely, e.g. from one of the other computers in the lab, or your own laptop. On Linux, or from a terminal in Mac OS X, type
 ```
 ssh username@uhura.astro.sunysb.edu -X
 ```
@@ -25,7 +31,7 @@ where again you have to replace _username_ with your personal username.  The ``a
 
 ## Your own laptop
 
-You can use your own laptop to log into uhura, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
+You can use your own laptop to log into ``uhura`` and ``vulcan``, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
 
 
 ## The Math SINC site
