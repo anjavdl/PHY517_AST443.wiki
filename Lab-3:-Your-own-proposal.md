@@ -13,9 +13,21 @@ Your proposal has to be distinct from your lab-mates, so be sure to check with t
 Figure out the technical aspects of your project.  When is your target observable? What filter or grating do you need?  What should the exposure times be?  Use your experience from Labs 1 and 2, and the manuals of the instruments as guides.
 
 Use the latex template provided below to write your proposal. Note that at most 1 page can be used for the scientific justification. The other pages may be used for figures, tables, and object list. You have to use an 11-pt font, 1-inch margins, and single spacing, otherwise your proposal will be disqualified!  Make sure to submit your proposal by the deadline, **TBD** - late submissions cannot be accepted!
+
+The proposal review will be blinded - for the PI and CoIs, list only your SBU IDs, no names!
  
 [LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.tex)  
 [LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
 [Reference file for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_refs.bib)  
 [Figure for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/figure1a.eps)  
 [PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.pdf)
+
+### Time Allocation Committee
+
+For the Time Allocation Committee (TAC), you will be asked to read and evaluate all other proposals.  You will be primary referee for one proposal, and secondary referee for another.  The primary and secondary referee will lead the discussion of each proposal; we will then assign final scores by secret ballot.
+
+The TAC will take place on **TBD**.
+
+### Lab 3
+
+From the final ranking of proposals, your group will conduct the proposal that was ranked highest.  E.g. if your proposal ranked 5th, and your lab-mates ranked 2nd and 7th, you all will do the project that was ranked 2nd.
