@@ -4,11 +4,11 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 
 Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453)  
 
-Office hours: Tu 2-3pm, We 2-3pm 
+Office hours: TBD 
 
 TAs:  
 - Shuang Liang (Shuang.Liang 'at' stonybrook.edu)
-- Will Tyndall (William.Tyndall 'at' stonybrook.edu)
+- Radhakrishnan Srinivasan (Radhakrishnan.Srinivasan 'at' stonybrook.edu)
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
@@ -25,11 +25,11 @@ Class times are Mondays and Wednesdays, 6-9pm, in ESS 450, and will be scheduled
 
 # Description
 
-Astronomers explore the universe by detecting and analyzing light from all over the elecromagnetic spectrum. We concentrate on a subset of techniques for detection of photons at visible and at radio wavelengths.
+Astronomers explore the universe by detecting and analyzing light from all over the elecromagnetic spectrum. We concentrate on a subset of techniques for detection of photons at visible wavelengths.
 
-This is a lab course, focused on obtaining and analyzing astronomical data with optical and radio telescopes. Three distinct observational experiments, plus one introductory lab, will be conducted, focussing on optical photometry/time-series analysis, optical spectroscopy, and radio interferometry. The students will be responsible for setting up and calibrating the telescope equipment, obtaining their own data, analyzing the data, and reporting their work in lab reports written in the style of scientific papers.  These lab reports form the majority (70%) of the points to be earned in this course. 
+This is a lab course, focused on obtaining and analyzing astronomical data with optical telescopes. Three distinct observational experiments, plus one introductory lab, will be conducted, focussing on optical photometry/time-series analysis, optical imaging, and optical spectroscopy. The students will be responsible for setting up and calibrating the telescope equipment, obtaining their own data, analyzing the data, and reporting their work in lab reports written in the style of scientific papers.  These lab reports form the majority (70%) of the points to be earned in this course. 
 
-The lecture component is intimately intertwined with the experimental aspects of the course. The students will learn the basics of practical observational astronomy, such as determining the observability of select targets, telescope and detector technology, the use of photometric, spectroscopic, and interferometric techniques, and methods of error, statistical, and time-series analysis.  A limited number of homework sets will be assigned to facilitate comprehension of the lecture material.
+The lecture component is intimately intertwined with the experimental aspects of the course. The students will learn the basics of practical observational astronomy, such as determining the observability of select targets, telescope and detector technology, the use of photometric and spectroscopic techniques, and methods of error, statistical, and time-series analysis.  A limited number of homework sets will be assigned to facilitate comprehension of the lecture material.
 
 Data analysis will be performed using standard astronomy software packages.  In addition, students will need to familiarize themselves with standard Linux tools (such as bash scripting), as well as one general-purpose programming language such as python.  Tutorials will be provided during class-time and/or as homework.
 
