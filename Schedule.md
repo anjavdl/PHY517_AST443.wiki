@@ -1,5 +1,18 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
+| Aug 26      | Intro, Coordinate Systems, Time  ||||
+| Aug 28      | Magnitudes, Atmosphere, Telescopes ||||
+| Sep 4       | CCDs, FITS files, spectroscopy ||||
+| Sep 9       | Statistics 1 ||||
+| Sep 11      | Statistics 2 |
+| ... | Data Analysis Help Sessions | unless | announced | otherwise |
+| Oct 9       | Proposal deadline, 5pm ||||
+| Oct 16      | Time Allocation Committee ||||
+| ... | Data Analysis Help Sessions | unless | announced | otherwise |
+| Dec 4 | Final presentations ||||
+| Dec 9 | Final presentations ||||
+
+<!--
 | Aug 27      | Intro, Coordinate Systems, Time  | [Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Aug 29](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
 | Aug 29      | Magnitudes, Atmosphere, Telescopes | [Lecture 2](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture2.pdf) | [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf)| [HW2, due Sept. 5](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
 | Sep 5       | CCDs, FITS files, spectroscopy | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb), [Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) | |
