@@ -2,6 +2,10 @@
 
 Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.  
 
+### Your log-in
+
+You will receive a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  To change your password, you have to log into ``kirk`` and use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.
+
 ### Set-up, home and data directories
 
 The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` (visible from all machines), or ``/astrolab/<username>`` (see below).
