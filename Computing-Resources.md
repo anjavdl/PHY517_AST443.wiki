@@ -4,7 +4,9 @@ Data analysis sessions and tutorials will take place in the Astro Computing Lab 
 
 ### Your log-in
 
-You will receive a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  To change your password, you have to log into ``kirk`` and use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.
+You will receive a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  To change your password, you have to log into ``kirk`` and use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.  
+**Please make sure to log out when you are done!**  Do not just leave the computer with the screen locked.  
+**Do not restart the computer!**
 
 ### Set-up, home and data directories
 
