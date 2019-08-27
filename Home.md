@@ -7,7 +7,7 @@ Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453
 Office hours: Wednesdays 2-4pm 
 
 TAs:  
-- Shuang Liang (Shuang.Liang 'at' stonybrook.edu)
+- Shuang Liang (Shuang.Liang 'at' stonybrook.edu), office hours Tuesdays 2-4pm or by appointment
 - Radhakrishnan Srinivasan (Radhakrishnan.Srinivasan 'at' stonybrook.edu)
  
 Suggested texts:  
