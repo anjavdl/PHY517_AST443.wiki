@@ -4,9 +4,8 @@
 
 ## Selecting your targets
 
-1) Download the catalog of transiting exoplanets from  
-[http://exoplanet.eu/catalog/all_fields/?f=%22transit%22+IN+detection](http://exoplanet.eu/catalog/all_fields/?f=%22transit%22+IN+detection)  
-Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a nice tool for viewing the table.
+1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).  Filter the catalog to include only exoplanets detected as "primary transits" and download it.  
+Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.
 
 2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in September.
 
