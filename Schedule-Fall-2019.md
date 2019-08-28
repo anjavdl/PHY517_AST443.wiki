@@ -1,7 +1,7 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
 | Aug 26      | Intro, Coordinate Systems, Time  |[Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Aug 28](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
-| Aug 28      | Magnitudes, Atmosphere, Telescopes || [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf)| [HW2, due Sept. 4](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
+| Aug 28      | Magnitudes, Atmosphere, Telescopes | [Lecture 2](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture2.pdf) | [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf)| [HW2, due Sept. 4](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
 | Sep 4       | CCDs, FITS files, spectroscopy ||||
 | Sep 9       | Statistics 1 ||||
 | Sep 11      | Statistics 2 |
