@@ -1,5 +1,5 @@
 [General Information](https://github.com/anjavdl/PHY517_AST443/wiki)
-* [Schedule](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule)
+* [Schedule](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule-Fall-2019)
 * [Grading](https://github.com/anjavdl/PHY517_AST443/wiki/Grading)
 * [Academic Policies](https://github.com/anjavdl/PHY517_AST443/wiki/Academic-Policies)
 
