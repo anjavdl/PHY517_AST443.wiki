@@ -6,7 +6,8 @@ Data analysis sessions and tutorials will take place in the Astro Computing Lab 
 
 You will receive a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  To change your password, you have to log into ``kirk`` and use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.  
 **Please make sure to log out when you are done!**  Do not just leave the computer with the screen locked.  
-**Do not restart the computer!**
+**Do not restart the computer!**  
+Note that the fastest desktop manager on our systems is ``MATE``.  To select it, click on the settings wheel on the screen where you enter your password.
 
 ### Set-up, home and data directories
 
