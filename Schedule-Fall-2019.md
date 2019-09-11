@@ -6,8 +6,8 @@
 | Sep 9       | Statistics 1 ||||
 | Sep 11      | Statistics 2 |
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
-| Oct 9       | Proposal deadline, 5pm ||||
-| Oct 16      | Time Allocation Committee ||||
+| Oct 15       | Proposal deadline, 5pm ||||
+| Oct 21      | Time Allocation Committee ||||
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
 | Dec 4 | Final presentations ||||
 | Dec 9 | Final presentations ||||
