@@ -35,7 +35,7 @@ ftstat img1.fits
 ```
 It can even do sigma-clipping on the fly:
 ```
-ftstat img1.fits clip=YES sigma=5.0
+ftstat img1.fits centroid=NO clip=YES sigma=5.0
 ```
 
 The description for ftools tasks can be viewed through ``fthelp``, e.g.
