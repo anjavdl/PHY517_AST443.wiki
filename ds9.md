@@ -29,7 +29,7 @@ This menu controls what action clicking the mouse button performs.  The default 
 * Projection: lets you draw a line across the image, and opens a plot of pixel value vs. position along line. After you have placed the line, the middle point can be used to widen the line.  This region is very useful for spectroscopy.
 
 ### Catalog Tool
-Found under "Analysis".  Lets you load up an object catalog generated e.g. by Source Extractor.  The catalog has to be in ascii format, and loaded as "Tab-Separated Value".  You have to specify the correct columns that contain (x,y) or (RA,Dec) coordinates.
+Found under "Analysis".  Lets you load up an object catalog generated e.g. by Source Extractor.  The catalog has to be in ascii format, and imported as "Tab-Separated Value".  You have to specify the correct columns that contain (x,y) or (RA,Dec) coordinates.
 
 ### Frame
 Manages how to display multiple images.  A particularly useful feature is "Lock->Frame", which you can use to match up two images according to their world coordinate system (WCS).
