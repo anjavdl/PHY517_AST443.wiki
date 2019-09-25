@@ -6,6 +6,8 @@
 | Sep 9       | Statistics 1 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) |||
 | Sep 11      | Statistics 2 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW3, due Sep 18](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
+| Sep 25 | Proposals, TAC | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf) |
+| ... | Data Analysis Help Sessions | unless | announced | otherwise |
 | Oct 15       | Proposal deadline, 5pm ||||
 | Oct 21      | Time Allocation Committee ||||
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
