@@ -20,6 +20,7 @@ Imaging observations with the 14-inch telescope will be taken with the SBIG STL-
 We have two DADOS spectrographs; one has the low-resolution grating (200 l/mm) installed, the other the high-resolution grating (900 l/mm).  
 [Step-by-step instructions](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
 [Spectrograph manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/dados_spectrograph_manual.pdf)  
+[Tutorial by B. Koch](https://www.unitronitalia.com/schede/Baader-Dados-tutorial.pdf)
 
 ### CCD camera and AutoGuider for spectroscopy
 
