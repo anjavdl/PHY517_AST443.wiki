@@ -26,7 +26,7 @@ The proposal review will be blinded - for the PI and CoIs, list only your SBU ID
 
 For the Time Allocation Committee (TAC), you will be asked to read and evaluate all other proposals.  You will be primary referee for one proposal, and secondary referee for another.  The primary and secondary referee will lead the discussion of each proposal; we will then assign final scores by secret ballot.
 
-The TAC will take place on **TBD**.
+The TAC will take place on **Oct. 21**.
 
 ### Lab 3
 
