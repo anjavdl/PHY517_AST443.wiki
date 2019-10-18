@@ -8,7 +8,7 @@ Office hours: Wednesdays 2-4pm
 
 TAs:  
 - Shuang Liang (Shuang.Liang 'at' stonybrook.edu), office hours Tuesdays 2-4pm or by appointment
-- Radhakrishnan Srinivasan (Radhakrishnan.Srinivasan 'at' stonybrook.edu)
+- Radhakrishnan Srinivasan (Radhakrishnan.Srinivasan 'at' stonybrook.edu), office hours Fridays 2-4pm or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
