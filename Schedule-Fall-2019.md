@@ -11,6 +11,8 @@
 | Oct 15       | Proposal deadline, 5pm ||||
 | Oct 21      | Time Allocation Committee ||||
 | ... | Data Analysis Help Sessions | unless | announced | otherwise |
+| Nov 13 | Presentation instructions | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |
+| ... | Data Analysis Help Sessions | unless | announced | otherwise |
 | Dec 4 | Final presentations ||||
 | Dec 9 | Final presentations ||||
 | Dec 13 | Last day to hand in lab reports ||||
