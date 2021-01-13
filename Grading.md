@@ -4,17 +4,16 @@ Lab reports, homeworks, proposals and final presentations contribute to the fina
 
 | Assignment | Weight |
 | --- | --- |
-| Lab 1 Analysis + Report      | 20% |
+| Lab 1 Analysis + Report      | 15% |
 | Lab 2 Analysis + Report      | 20% |
 | Lab 3 Analysis + Report      | 20% |
-| Lab 0 Analysis + Report      | 10% |
-| Homeworks + Participation in discussions      | 10% |
-| Project proposal + evaluation of peer proposal     | 10% |
-| Final presentation     | 10% |
+| Homeworks + Participation in discussions      | 15% |
+| Project proposal + evaluation of peer proposal     | 15% |
+| Final presentation     | 15% |
 
 ### Late penalties
 
-Each lab comes with weekly deadlines following the date of the observations. The report has to be handed in by four weeks after the observations (three weeks for Lab 0). For each day that the work / report is late, the grade will be multiplied by a factor of 0.95.  
+Each lab comes with weekly deadlines following the date of the observations. The report has to be handed in by four weeks after the observations. For each day that the work / report is late, the grade will be multiplied by a factor of 0.95.  
 
 _Example: Observations are taken on the night of Friday, Sept 7. The analysis deadlines are Sept 14, 21, and 28; the report is due Oct. 5 before midnight.  If the first analysis check-in is Sept. 17 (three days late), and the report is sent in on Oct. 8 (also three days late), the final grade will be multiplied by (0.95)^6=0.86._  
 
