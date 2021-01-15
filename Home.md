@@ -19,7 +19,7 @@ Prerequisites: AST203 (Astronomy), PHY277 (Computation for Physics and Astronomy
 
 ***
 
-Class times are Mondays and Wednesdays, 4:25-7:25pm (on zoom) and will be scheduled either as lectures, tutorials, or computing lab time, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the labs need to be scheduled with the TAs. Lab 1 is to be completed during day-time, independent of the weather.  For Lab 2, expect to schedule 3 night-time observing sessions - you need to be flexible for the weather!
+Class times are Mondays and Wednesdays, 4:25-7:25pm (on zoom) and will be scheduled either as lectures, tutorials, or data analysis help sessions, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the labs need to be scheduled with the TAs. Lab 1 is to be completed during day-time, independent of the weather.  For Lab 2, expect to schedule 3 night-time observing sessions - you need to be flexible for the weather!
 
 ***
 
