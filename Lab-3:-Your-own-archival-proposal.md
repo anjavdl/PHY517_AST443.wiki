@@ -10,6 +10,16 @@ The third lab is the full process for an observational astronomer:  you will wri
 * [Gemini](https://archive.gemini.edu/searchform)
 * [CFHT](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/search/?collection=CFHT&noexec=true)
 
+### An incomplete list of sky surveys
+
+* [SDSS](http://skyserver.sdss.org/dr16/en/home.aspx) - imaging and spectroscopy of the northern extragalactic sky
+* [PanSTARRS](https://panstarrs.stsci.edu/) - imaging of everything at <img src="https://render.githubusercontent.com/render/math?math=\delta > -30^{\circ}">
+* [Dark Energy Survey](https://des.ncsa.illinois.edu/home) - imaging of 5000 sq. deg. of southern extragalactic sky
+* [Gaia](https://gea.esac.esa.int/archive/) - astrometry and photometry for 1.8 billion stars, all-sky
+* [TESS](https://archive.stsci.edu/missions-and-data/tess) - lightcurves of 200,000 stars, all-sky
+* [OGLE](http://ogle.astrouw.edu.pl/ogle4/ews/ews.html) - lightcurves of stars in Galactic bulge and Magellanic Clouds
+* [LIGO](https://www.gw-openscience.org/GWTC-2/) - Gravitational Wave events
+
 ### Proposal Writing
 
 Come up with an idea for a project to take and analyze data from Mt. Stony Brook.  To fulfill the SBU Physics lab requirements, the lab has to be distinct from Labs 1 and 2.  Some ideas:
