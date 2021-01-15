@@ -15,6 +15,7 @@ The third lab is the full process for an observational astronomer:  you will wri
 * [SDSS](http://skyserver.sdss.org/dr16/en/home.aspx) - imaging and spectroscopy of the northern extragalactic sky
 * [PanSTARRS](https://panstarrs.stsci.edu/) - imaging of everything at <img src="https://render.githubusercontent.com/render/math?math=\delta > -30^{\circ}">
 * [Dark Energy Survey](https://des.ncsa.illinois.edu/home) - imaging of 5000 sq. deg. of southern extragalactic sky
+* [2MASS](https://irsa.ipac.caltech.edu/Missions/2mass.html) - infrared all-sky survey
 * [Gaia](https://gea.esac.esa.int/archive/) - astrometry and photometry for 1.8 billion stars, all-sky
 * [TESS](https://archive.stsci.edu/missions-and-data/tess) - lightcurves of 200,000 stars, all-sky
 * [OGLE](http://ogle.astrouw.edu.pl/ogle4/ews/ews.html) - lightcurves of stars in Galactic bulge and Magellanic Clouds
