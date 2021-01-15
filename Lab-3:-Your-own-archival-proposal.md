@@ -21,6 +21,11 @@ The third lab is the full process for an observational astronomer:  you will wri
 * [OGLE](http://ogle.astrouw.edu.pl/ogle4/ews/ews.html) - lightcurves of stars in Galactic bulge and Magellanic Clouds
 * [LIGO](https://www.gw-openscience.org/GWTC-2/) - Gravitational Wave events
 
+### General databases
+
+* [SIMBAD](http://simbad.u-strasbg.fr/simbad/) - mainly galactic
+* [NED](https://ned.ipac.caltech.edu/) - NASA/IPAC Extragalactic Database
+
 ### Proposal Writing
 
 Come up with an idea for a project.  Your aim needs to be to **measure** something, not just to make a pretty image or plot.  You can re-create "classic" measurements with updated data, or come up with your own ideas, or something in between.  Some possible examples:
