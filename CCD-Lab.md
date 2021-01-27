@@ -1,5 +1,5 @@
 ### Experiment Description:
-https://github.com/anjavdl/PHY517_AST443/blob/master/ccd_lab/lab0_intro.pdf
+https://github.com/anjavdl/PHY517_AST443/blob/master/ccd_lab/ccd_lab.pdf
 
 ### Equipment Quick-Start Instructions:
 [Telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
