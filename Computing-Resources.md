@@ -4,22 +4,30 @@ Data analysis sessions and tutorials will take place in the Astro Computing Lab 
 
 ### Your log-in
 
-You will receive a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  To change your password, you have to log into ``kirk`` and use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.  
+You will receive either an e-mail, or a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  With this account, you can log into any computer in the computing lab, directly or remotely. 
+Your first action should be to change your password.  To do so, log into ``kirk`` by typing the following into a terminal on Linux or Mac OS X (on Windows, use the putty program):
+```
+ssh username@kirk.astro.sunysb.edu
+```
+replacing _username_ with your personal username. Use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.  
+
+### Using the astro lab computers in person
+
 **Please make sure to log out when you are done!**  Do not just leave the computer with the screen locked.  
 **Do not restart the computer!**  
 Note that the fastest desktop manager on our systems is ``MATE``.  To select it, click on the settings wheel on the screen where you enter your password.
 
 ### Set-up, home and data directories
 
-The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` (visible from all machines), or ``/astrolab/Fall_19/<username>`` (see below).
+The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` (visible from all machines).
 
 ### Data computers
 
-The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulcan``, have been set up with all of the required software.  You can work on them by logging in remotely, e.g. from one of the other computers in the lab, or your own laptop. On Linux, or from a terminal in Mac OS X, type
+The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulcan``, have been set up with all of the required software.  You can work on them by logging in remotely, e.g. from one of the other computers in the lab, or your own laptop. To log in _with window formatting_, type:
 ```
 ssh username@uhura.astro.sunysb.edu -X
 ```
-replacing _username_ with your personal username.  The "-X" should allow window formatting.  To test this, open a ds9 window:
+The "-X" should allow window formatting.  To test this, open a ds9 window:
 ```
 ds9 &
 ```
@@ -30,13 +38,13 @@ If this does not work, try "-Y" instead of "-X".  For instructions on how to set
 We have a large disk to contain your data, which is separate from your ``home`` directory.  The disk space allocated to
 is mounted under
 ```
-/astrolab/Fall_19/username
+/astrolab/Spring_21/username
 ```
 where again you have to replace _username_ with your personal username.  The ``astrolab`` disk is visible from both ``uhura`` and ``vulcan``.
 
 **Also make sure to back-up your data, and your scripts(!), somewhere else, e.g. your google drive!**
 
-## Your own laptop
+<!--## Your own laptop
 
 You can use your own laptop to log into ``uhura`` and ``vulcan``, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
 
@@ -47,7 +55,7 @@ The Stony Brook Math Department maintains a lab with 45 Linux PCs:
 https://it.stonybrook.edu/services/sinc-sites/math-physics-sinc-site-cola  
 Your log-in to these computers is your NetID.  You can use these computers to log onto uhura remotely.  You could also develop your code etc. on these computers directly, but note that your work has to be saved under your "MySBFiles":  
 https://it.stonybrook.edu/services/mysbfiles  
-Be sure to check the opening of the Math SINC Lab before heading there.
+Be sure to check the opening of the Math SINC Lab before heading there.-->
 
 ## _Help! I'm on Windows..._
 
