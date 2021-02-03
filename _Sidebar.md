@@ -23,6 +23,7 @@ Computing
 * [Bash](https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops)
 * [awk and sed](https://github.com/anjavdl/PHY517_AST443/wiki/awk-and-sed)
 * [Python](https://github.com/anjavdl/PHY517_AST443/wiki/Python)
+* [jupyter](https://github.com/anjavdl/PHY517_AST443/wiki/jupyter)
 * [GitHub](https://github.com/anjavdl/PHY517_AST443/wiki/Basic-Github-usage)
 * [ds9](https://github.com/anjavdl/PHY517_AST443/wiki/ds9)
 * [pyraf](https://github.com/anjavdl/PHY517_AST443/wiki/pyraf)
