@@ -4,7 +4,7 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 
 Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453)  
 
-Office hours: TBD 
+Office hours: Fridays, 3-4pm, or on slack, or by appointment 
 
 TAs:  
 - Radhakrishnan Srinivasan (Radhakrishnan.Srinivasan 'at' stonybrook.edu), office hours TBD or by appointment
