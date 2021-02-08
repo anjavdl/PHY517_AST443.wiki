@@ -16,7 +16,7 @@
 | Mar 15 | _Data Analysis Help Session_ |  |  |  |
 | Mar 17 | _Data Analysis Help Session_ |  |  |  |
 | Mar 22 | _Data Analysis Help Session_ |  |  |  |
-| Mar 25 | **Time Allocation Committee**  |  |  |  |
+| Mar 24 | **Time Allocation Committee**  |  |  |  |
 | Mar 29 | _Data Analysis Help Session_ |  |  |  |
 | Mar 31 | _Data Analysis Help Session_ |  |  |  |
 | Apr 5  | _Data Analysis Help Session_ |  |  |  |
