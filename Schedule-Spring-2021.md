@@ -4,7 +4,7 @@
 | Feb 3       | Intro, Coordinate Systems, Time  |[Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf) | [HW1, due Feb 8](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
 | Feb 8       | Magnitudes, Atmosphere, Telescopes | [Lecture 2](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture2.pdf) | [Python1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb) | [HW2, due Feb 15](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
 | Feb 10       | CCDs, FITS files | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb), [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) ||
-| Feb 15      | Statistics 1 | [Lecture 4] | |  |
+| Feb 15      | Statistics 1 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | |  |
 | Feb 17      | Statistics 2 | [Lecture 4] | | [HW4, due Feb 24] |
 | Feb 22 | Spectroscopy; _Data Analysis Help Session_ | [Lecture 5] |  | [HW5, due Mar 1] |
 | Feb 24 | _Data Analysis Help Session_ |  |  |  |
