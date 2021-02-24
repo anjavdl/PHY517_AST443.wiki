@@ -6,8 +6,8 @@
 | Feb 10       | CCDs, FITS files | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb), [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) ||
 | Feb 15      | Statistics | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | |  |
 | Feb 17      | Statistics, Spectroscopy | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | | [HW3, due Feb 24](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
-| Feb 22 | _Data Analysis Help Session_ |  |  | [HW5, due Mar 1] |
-| Feb 24 | _Data Analysis Help Session_ |  |  |  |
+| Feb 22 | _Data Analysis Help Session_ |  |  |  |
+| Feb 24 | _Data Analysis Help Session_ |  | [Tu5](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf) | [HW4, due Mar 8](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf) |
 | Mar 1  | Instructions: Proposal Writing | [Lecture 6] |
 | Mar 3  | _Data Analysis Help Session_ |  |  |  |
 | Mar 8  | _Data Analysis Help Session_ |  |  |  |
