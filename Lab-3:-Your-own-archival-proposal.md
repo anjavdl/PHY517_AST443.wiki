@@ -29,8 +29,7 @@ The third lab is the full process for an observational astronomer:  you will wri
 ### Proposal Writing
 
 Come up with an idea for a project.  Your aim needs to be to **measure** something, not just to make a pretty image or plot.  You can re-create "classic" measurements with updated data, or come up with your own ideas, or something in between.  Some possible examples:
-* Use TESS and Gaia data to construct a period-luminosity relation for RR Lyrae stars. 
-* Make a Hubble diagram by measuring both distances and redshifts of a set of galaxies, and determine the Hubble constant.
+* Determine the Hubble constant by identifying galaxies with direct distance measurements, downloading spectroscopic data for them to measure their redshifts.
 * Measure the rotation curve of a spiral galaxy, estimate its stellar mass, and compare the two.
 
 To fulfill the SBU Physics lab requirements, the project has to be distinct from Labs 1 and 2.  Your proposal has to be distinct from your lab-mates, so be sure to check with them.  They will automatically be Co-Investigators on your proposal.
