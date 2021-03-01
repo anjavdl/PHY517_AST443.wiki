@@ -47,11 +47,11 @@ The two main parts of the proposal are:
 
 You have to use the following LaTeX template, which is adapted from the NOAO proposal template.  Pay attention to the comments in the tex file, too! 
  
-[LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.tex)  
+[LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template_archival.tex)  
 [LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
 [Reference file for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_refs.bib)  
 [Figure for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/figure1a.eps)  
-[PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.pdf)
+[PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template_archival.pdf)
 
 Note that at most 1 page can be used for the scientific justification. The other pages may be used for figures, tables, and object list. You have to use an 11-pt font, 1-inch margins, and single spacing, otherwise your proposal will be disqualified!  Make sure to submit your proposal by the deadline - late submissions cannot be accepted!
 
