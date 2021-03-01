@@ -9,6 +9,7 @@ The third lab is the full process for an observational astronomer:  you will wri
 * [KOA](https://www2.keck.hawaii.edu/koa/public/koa.php) - some data taken with Keck telescopes
 * [Gemini](https://archive.gemini.edu/searchform)
 * [CFHT](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/search/?collection=CFHT&noexec=true)
+* [telarchive](https://pypi.org/project/telarchive/) - python tool to query a number of these archives at one
 
 ### An incomplete list of sky surveys
 
@@ -40,15 +41,23 @@ The two main parts of the proposal are:
 
 <!--Figure out the technical aspects of your project.  When is your target observable? What filter or grating do you need?  What should the exposure times be?  Use your experience from Labs 1 and 2, and the manuals of the instruments as guides.-->
 
-Use the latex template provided below to write your proposal. Note that at most 1 page can be used for the scientific justification. The other pages may be used for figures, tables, and object list. You have to use an 11-pt font, 1-inch margins, and single spacing, otherwise your proposal will be disqualified!  Make sure to submit your proposal by the deadline - late submissions cannot be accepted!
+% Use the latex template provided below to write your proposal. 
 
-The proposal review will be blinded - for the PI and CoIs, list only your SBU IDs, no names!
+### LaTeX template
+
+You have to use the following LaTeX template, which is adapted from the NOAO proposal template.  Pay attention to the comments in the tex file, too! 
  
 [LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.tex)  
 [LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
 [Reference file for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_refs.bib)  
 [Figure for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/figure1a.eps)  
 [PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.pdf)
+
+Note that at most 1 page can be used for the scientific justification. The other pages may be used for figures, tables, and object list. You have to use an 11-pt font, 1-inch margins, and single spacing, otherwise your proposal will be disqualified!  Make sure to submit your proposal by the deadline - late submissions cannot be accepted!
+
+### Blind review
+
+The proposal review will be blinded - for the PI and CoIs, list only your SBU IDs, no names!
 
 ### Time Allocation Committee
 
@@ -57,3 +66,11 @@ For the Time Allocation Committee (TAC), you will be asked to read and evaluate 
 ### Lab 3
 
 From the final ranking of proposals, your group will conduct the proposal that was ranked highest.  E.g. if your proposal ranked 5th, and your lab-mates ranked 2nd and 7th, you all will do the project that was ranked 2nd.
+
+### Example proposals
+
+Here are four successful example proposals:
+* [Hobby Eberly Telescope, spectroscopy](https://drive.google.com/file/d/1PdCJC7Gk7JcBA8djpQuMwzNUrvGK-gYS/view?usp=sharing)
+* [Lick Observatory, imaging](https://drive.google.com/file/d/1P0lDsrAL_GuWGQRu8-XOs4uWBAimzpfz/view?usp=sharing)
+* [ESO, spectroscopy](https://drive.google.com/file/d/1WA0ezrxZcQ8EoT_ZfUAZWJsealOk8MT-/view?usp=sharing)
+* [NOAO, imaging](https://drive.google.com/file/d/1hpquzuGVHe-546wfbmKld1j4tR3DGJ2r/view?usp=sharing)
