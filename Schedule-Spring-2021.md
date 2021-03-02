@@ -8,7 +8,7 @@
 | Feb 17      | Statistics, Spectroscopy | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | | [HW3, due Feb 24](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
 | Feb 22 | _Data Analysis Help Session_ |  |  |  |
 | Feb 24 | _Data Analysis Help Session_ |  | [Tu5](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf) | [HW4, due Mar 8](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf) |
-| Mar 1  | Instructions: Proposal Writing | [Lecture 6] |
+| Mar 1  | Instructions: Proposal Writing | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf) |
 | Mar 3  | _Data Analysis Help Session_ |  |  |  |
 | Mar 8  | _Data Analysis Help Session_ |  |  |  |
 | Mar 10 | _Data Analysis Help Session_ |  |  |  |
