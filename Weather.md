@@ -1,5 +1,7 @@
 ### Current conditions:
 
+GOES-East loop:  https://www.star.nesdis.noaa.gov/goes/sector_band.php?sat=G16&sector=ne&band=GEOCOLOR&length=24
+
 Radar + clouds animation from weather.com:  https://weather.com/weather/radar/interactive/l/USNY1412:1:US?layer=radarclouds&animation=true&zoom=7
 
 Webcam: http://wx.somassbu.org/DATA/HSC/WX-HSC.php
