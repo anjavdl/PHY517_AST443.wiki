@@ -23,7 +23,7 @@
 | Apr 7  | _Data Analysis Help Session_ |  |  |  |
 | Apr 12 | _Data Analysis Help Session_ |  |  |  |
 | Apr 14 | _Data Analysis Help Session_ |  |  |  |
-| Apr 19 | Instructions: Final Presentations | [Lecture 7] |  |  |
+| Apr 19 | Instructions: Final Presentations | [Lecture 7](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |  |  |
 | Apr 21 | _Data Analysis Help Session_ |  |  |  |
 | Apr 26 | _Data Analysis Help Session_ |  |  |  |
 | Apr 28 | _Data Analysis Help Session_ |  |  |  |
