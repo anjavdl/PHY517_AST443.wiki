@@ -17,8 +17,8 @@
 | Oct 6       | Data Analysis Help Session   |  |  |  |
 | Oct 11      | _Fall Break - no class_        |  |  |  |
 | Oct 13      | Data Analysis Help Session   |  |  |  |
-| Oct 18      | **Time Allocation Committee**  |  |  |  |
-| Oct 20      | Data Analysis Help Session |  |  |  |
+| Oct 18      | Data Analysis Help Session  |  |  |  |
+| Oct 20      | **Time Allocation Committee** |  |  |  |
 | Oct 25      | Data Analysis Help Session |  |  |  |
 | Oct 27      | Data Analysis Help Session |  |  |  |
 | Nov 1       | Data Analysis Help Session |  |  |  |
