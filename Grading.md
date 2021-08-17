@@ -6,10 +6,11 @@ Lab reports, homeworks, proposals and final presentations contribute to the fina
 | --- | --- |
 | Lab 1 Analysis + Report      | 15% |
 | Lab 2 Analysis + Report      | 20% |
-| Lab 3 Analysis + Report      | 20% |
-| Homeworks + Participation in discussions      | 15% |
-| Project proposal + evaluation of peer proposal     | 15% |
-| Final presentation     | 15% |
+| Lab 3 Analysis + Report      | 15% |
+| Lab 4 Analysis + Report      | 20% |
+| Homeworks + Participation in discussions      | 10% |
+| Project proposal + evaluation of peer proposal     | 10% |
+| Final presentation     | 10% |
 
 ### Late penalties
 
@@ -29,9 +30,9 @@ Class attendance is mandatory.
 
 For every lecture or data analysis class missed, one point (on a scale of 100) will be subtracted from your final score.  An exception is if you have completed all your data analysis check-ins and tutorials for that week; in this case, you do not have to come to data analysis sessions.  In addition, you can miss 2 non-consecutive data analysis sessions without penalty.  
 
-Missing the time allocation or presentation classes will result in 0 points for the participation score (up to 5 points on a scale of 100).
+Missing the time allocation or presentation classes will result in 0 points for the participation score of that assignment.
 
-In observational astronomy, the most valuable resource is telescope time.  If you miss (or are exceedingly late to) an observing session that you scheduled, you will be given a 50% penalty on your lab report.
+In observational astronomy, the most valuable resource is telescope time.  If you miss (or are exceedingly late to) an observing session that you scheduled without a proper excuse and/or without notifying the instructors, you will be given a 50% penalty on your lab report.
 
 ### Plagiarism
 Any incidence of plagiarism will automatically result in a grade "Q" (academic dishonesty).  Examples of plagiarism specific to this class are:
