@@ -6,30 +6,30 @@
 | Sep 1       | Statistics 1 | [Lecture 4]() |||
 | Sep 6       | _Labor Day - no class_ |
 | Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5]() | [Tu4]() | [HW3, due ?]() |
-| Sep 13      | _Data Analysis Help Session_   | 
-| Sep 15      | _Data Analysis Help Session_   | 
+| Sep 13      | Data Analysis Help Session   | 
+| Sep 15      | Data Analysis Help Session   | 
 | Sep 20      | Instructions: Proposal Writing | [Lecture 6](), [wiki link]() |
-| Sep 22      | _Data Analysis Help Session_   |  |  |  |
-| Sep 27      | _Data Analysis Help Session_   |  |  |  |
-| Sep 29      | _Data Analysis Help Session_   |  |  |  |
-| Oct 4       | **Proposal deadline, 3pm**     |  |  |  |
-| Oct 4       | _Data Analysis Help Session_   |  |  |  |
-| Oct 6       | _Data Analysis Help Session_   |  |  |  |
+| Sep 22      | Data Analysis Help Session   |  |  |  |
+| Sep 27      | Data Analysis Help Session   |  |  |  |
+| Sep 29      | Data Analysis Help Session   |  |  |  |
+| Oct 4       | **Proposal deadline, 3pm**  <br> Data Analysis Help Session  |  |  |  |
+| Oct 4       | Data Analysis Help Session   |  |  |  |
+| Oct 6       | Data Analysis Help Session   |  |  |  |
 | Oct 11      | _Fall Break - no class_        |  |  |  |
-| Oct 13      | _Data Analysis Help Session_   |  |  |  |
+| Oct 13      | Data Analysis Help Session   |  |  |  |
 | Oct 18      | **Time Allocation Committee**  |  |  |  |
-| Oct 20      | _Data Analysis Help Session_ |  |  |  |
-| Oct 25      | _Data Analysis Help Session_ |  |  |  |
-| Oct 27      | _Data Analysis Help Session_ |  |  |  |
-| Nov 1       | _Data Analysis Help Session_ |  |  |  |
-| Nov 3       | _Data Analysis Help Session_ |  |  |  |
-| Nov 8       | _Data Analysis Help Session_ |  |  |
+| Oct 20      | Data Analysis Help Session |  |  |  |
+| Oct 25      | Data Analysis Help Session |  |  |  |
+| Oct 27      | Data Analysis Help Session |  |  |  |
+| Nov 1       | Data Analysis Help Session |  |  |  |
+| Nov 3       | Data Analysis Help Session |  |  |  |
+| Nov 8       | Data Analysis Help Session |  |  |
 | Nov 10      | Instructions: Final Presentations | [Lecture 7]() |  |  |  |
-| Nov 15      | _Data Analysis Help Session_ |  |  |  |
-| Nov 17      | _Data Analysis Help Session_ |  |  |  |
-| Nov 22      | _Data Analysis Help Session_ |  |  |  |
-| Nov 24      | Thanksgiving Break |  |  |  |
-| Nov 29      | _Data Analysis Help Session_ |  |  |  |
-| Dec 1       | _Data Analysis Help Session_ |  |  |  |
+| Nov 15      | Data Analysis Help Session |  |  |  |
+| Nov 17      | Data Analysis Help Session |  |  |  |
+| Nov 22      | Data Analysis Help Session |  |  |  |
+| Nov 24      | _Thanksgiving Break - no class_ |  |  |  |
+| Nov 29      | Data Analysis Help Session |  |  |  |
+| Dec 1       | Data Analysis Help Session |  |  |  |
 | Dec 6       | **Final presentations** ||||
 | Dec 8       | **Last day to hand in lab reports** ||||
