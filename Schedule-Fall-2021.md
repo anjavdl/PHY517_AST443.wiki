@@ -13,21 +13,23 @@
 | Sep 27      | _Data Analysis Help Session_   |  |  |  |
 | Sep 29      | _Data Analysis Help Session_   |  |  |  |
 | Oct 4       | **Proposal deadline, 3pm**     |  |  |  |
-| Oct 4       | _Data Analysis Help Session_ |  |  |  |
-| Oct 6       | _Data Analysis Help Session_ |  |  |  |
-| Oct 11      | _Fall Break - no class_ |  |  |  |
-| Oct 13      | **Time Allocation Committee**  |  |  |  |
-
-
-
-
-| Sep 25 | Proposals, TAC | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf) |
-| ... | Data Analysis Help Sessions | unless | announced | otherwise |
-| Oct 15       | Proposal deadline, 5pm ||||
-| Oct 21      | Time Allocation Committee ||||
-| ... | Data Analysis Help Sessions | unless | announced | otherwise |
-| Nov 13 | Presentation instructions | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |
-| ... | Data Analysis Help Sessions | unless | announced | otherwise |
-| Dec 4 | Final presentations ||||
-| Dec 9 | Final presentations ||||
-| Dec 13 | Last day to hand in lab reports ||||
+| Oct 4       | _Data Analysis Help Session_   |  |  |  |
+| Oct 6       | _Data Analysis Help Session_   |  |  |  |
+| Oct 11      | _Fall Break - no class_        |  |  |  |
+| Oct 13      | _Data Analysis Help Session_   |  |  |  |
+| Oct 18      | **Time Allocation Committee**  |  |  |  |
+| Oct 20      | _Data Analysis Help Session_ |  |  |  |
+| Oct 25      | _Data Analysis Help Session_ |  |  |  |
+| Oct 27      | _Data Analysis Help Session_ |  |  |  |
+| Nov 1       | _Data Analysis Help Session_ |  |  |  |
+| Nov 3       | _Data Analysis Help Session_ |  |  |  |
+| Nov 8       | _Data Analysis Help Session_ |  |  |
+| Nov 10      | Instructions: Final Presentations | [Lecture 7]() |  |  |  |
+| Nov 15      | _Data Analysis Help Session_ |  |  |  |
+| Nov 17      | _Data Analysis Help Session_ |  |  |  |
+| Nov 22      | _Data Analysis Help Session_ |  |  |  |
+| Nov 24      | Thanksgiving Break |  |  |  |
+| Nov 29      | _Data Analysis Help Session_ |  |  |  |
+| Dec 1       | _Data Analysis Help Session_ |  |  |  |
+| Dec 6       | **Final presentations** ||||
+| Dec 8       | **Last day to hand in lab reports** ||||
