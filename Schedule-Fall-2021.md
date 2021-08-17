@@ -1,7 +1,7 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
-| Aug 23      | Intro, Coordinate Systems, Time  |[Lecture 0](), [Lecture 1]() | | [HW1, due ?]()
-| Aug 25      | Magnitudes, Atmosphere, Telescopes | [Lecture 2]() | [Tu1]()| [HW2, due ?]()
+| Aug 23      | Intro, Coordinate Systems, Time  |[Lecture 0](), [Lecture 1]() | | [HW1, due Aug 25]()
+| Aug 25      | Magnitudes, Atmosphere, Telescopes | [Lecture 2]() | [Tu1]()| [HW2, due Sep 1]()
 | Aug 30      | CCDs, FITS files | [Lecture 3]() | [Python1](), [Python2]() ||
 | Sep 1       | Statistics 1 | [Lecture 4]() |||
 | Sep 6       | _Labor Day - no class_ |
