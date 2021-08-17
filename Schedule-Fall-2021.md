@@ -1,14 +1,14 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
-| Aug 23      | Intro, Coordinate Systems, Time  |[Lecture 0](), [Lecture 1]() | | [HW1, due Aug 25]()
-| Aug 25      | Magnitudes, Atmosphere, Telescopes | [Lecture 2]() | [Tu1]()| [HW2, due Sep 1]()
-| Aug 30      | CCDs, FITS files | [Lecture 3]() | [Python1](), [Python2]() ||
-| Sep 1       | Statistics 1 | [Lecture 4]() |||
+| Aug 23      | Intro, Coordinate Systems, Time  |[Lecture 0], [Lecture 1] | | [HW1, due Aug 25]
+| Aug 25      | Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Tu1]| [HW2, due Sep 1]
+| Aug 30      | CCDs, FITS files | [Lecture 3] | [Python 1], [Python 2] ||
+| Sep 1       | Statistics 1 | [Lecture 4] |||
 | Sep 6       | _Labor Day - no class_ |
-| Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5]() | [Tu4]() | [HW3, due ?]() |
+| Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5] | [Tu4] | [HW3, due ?] |
 | Sep 13      | Data Analysis Help Session   | 
 | Sep 15      | Data Analysis Help Session   | 
-| Sep 20      | Instructions: Proposal Writing | [Lecture 6](), [wiki link]() |
+| Sep 20      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |
 | Sep 22      | Data Analysis Help Session   |  |  |  |
 | Sep 27      | Data Analysis Help Session   |  |  |  |
 | Sep 29      | Data Analysis Help Session   |  |  |  |
@@ -24,7 +24,7 @@
 | Nov 1       | Data Analysis Help Session |  |  |  |
 | Nov 3       | Data Analysis Help Session |  |  |  |
 | Nov 8       | Data Analysis Help Session |  |  |
-| Nov 10      | Instructions: Final Presentations | [Lecture 7]() |  |  |  |
+| Nov 10      | Instructions: Final Presentations | [Lecture 7] |  |  |  |
 | Nov 15      | Data Analysis Help Session |  |  |  |
 | Nov 17      | Data Analysis Help Session |  |  |  |
 | Nov 22      | Data Analysis Help Session |  |  |  |
