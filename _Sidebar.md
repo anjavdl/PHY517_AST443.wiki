@@ -1,6 +1,6 @@
 [General Information](https://github.com/anjavdl/PHY517_AST443/wiki)
 * [Syllabus](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/syllabus.pdf)
-* [**Schedule w/ links to slides, HW, etc.**](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule-Spring-2021)
+* [**Schedule w/ links to slides, HW, etc.**](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule-Fall-2021)
 * [Grading](https://github.com/anjavdl/PHY517_AST443/wiki/Grading)
 * [Academic Policies](https://github.com/anjavdl/PHY517_AST443/wiki/Academic-Policies)
 
@@ -10,8 +10,9 @@ Labs and Write-Ups
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)
 * [Observing Calendar](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Calendar)
 * [Lab 1: CCDs](https://github.com/anjavdl/PHY517_AST443/wiki/CCD-Lab)
-* [Lab 2: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443/wiki/Exoplanet-Transit-Lab)<!--* [Lab 2: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-2:-Diffuse-Nebula-Spectroscopy)-->
-* [Lab 3: Your own proposal](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-3:-Your-own-archival-proposal)
+* [Lab 2: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443/wiki/Exoplanet-Transit-Lab)
+* [Lab 3: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443/wiki/Diffuse-Nebula-Spectroscopy)
+* [Lab 4: Your own proposal](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-3:-Your-own-archival-proposal)
 * [_Discontinued:_ Radio Interferometry](https://github.com/anjavdl/PHY517_AST443/wiki/%5BDiscontinued%5D-Radio-Interferometry)
 * [Weather](https://github.com/anjavdl/PHY517_AST443/wiki/Weather)
 * [End-of-night report](https://github.com/anjavdl/PHY517_AST443/wiki/End-of-night-report)
