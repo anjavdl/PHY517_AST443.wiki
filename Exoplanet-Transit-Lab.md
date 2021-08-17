@@ -22,9 +22,9 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 
 7) Select transits that occur at night-time, and when the star is well observable (ideally >40&deg;) for the entire duration of your observations.  You can use the script [``rdj2aau.py``](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/rdj2aau.py) to convert (R.A., Dec., MJD) to (azimuth, altitude, UTC). To use the script, prepare a text file with all your candidate events (each row should be one event, i.e. one set of RA, Dec, JD, separated by a whitespace). Run it as ``python rdj2aau.py in.txt out.txt``.
 
-8) Choose 3 transits, staggering them out in the timeframe Sept. 4 - Oct. 5. The later two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems. Note that the transits can be for different stars / planets.  Also note that you need to avoid days ±3 days around Full Moon.  If the Moon is bright, make sure your target is 40&deg; away from it ([StarAlt](http://catserver.ing.iac.es/staralt/index.php) will tell you the distance in degrees).
+8) Choose 3 transits, staggering them out within the next month. The later two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems. Note that the transits can be for different stars / planets.  Also note that you need to avoid days ±3 days around Full Moon.  If the Moon is bright, make sure your target is 40&deg; away from it ([StarAlt](http://catserver.ing.iac.es/staralt/index.php) will tell you the distance in degrees).
 
-9) Send me your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip, as well as the [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit. When should you arrive at the telescope?
+9) **Send me your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip, as well as the [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit. When should you arrive at the telescope?**
 
 ## Preparing your observations
 
