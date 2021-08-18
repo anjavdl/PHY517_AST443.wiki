@@ -6,7 +6,7 @@
 1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).  Filter the catalog to include only exoplanets detected as "primary transits" and download it.  
 Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.
 
-2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in September.
+2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in the next month.
 
 3) The catalog does not tell you the transit depth, but you can calculate it from the data given in the table.  Figure out how, and make a new column with transit depths.
 
