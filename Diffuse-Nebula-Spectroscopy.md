@@ -1,3 +1,5 @@
+_Fall 2021: This lab will NOT be observational, because of equipment issues.  We will conduct a shortened version of this lab using archival data.  Stay tuned for further instructions._
+
 ### Lab description:
 
 https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf
