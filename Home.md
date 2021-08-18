@@ -7,7 +7,8 @@ Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453
 Office hours: TBD 
 
 TAs:  
-- Kedarsh Kaushik (Kedarsh.Kaushik 'at' stonybrook.edu), office hours TBD or by appointment
+- Kedarsh Kaushik (kedarsh.kaushik 'at' stonybrook.edu), office hours TBD or by appointment
+- Huangfei Xiao (huangfei.xiao 'at' stonybrook.edu), office hours TBD or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
@@ -31,6 +32,6 @@ The students will be responsible for setting up and calibrating the telescope eq
 
 The lecture component is intimately intertwined with the experimental aspects of the course. The students will learn the basics of practical observational astronomy, such as determining the observability of select targets, telescope and detector technology, the use of photometric and spectroscopic techniques, and methods of error, statistical, and time-series analysis. A limited number of homework sets will be assigned to facilitate comprehension of the lecture material.
 
-Data analysis will be performed using a general-purpose programming language such as python. In addition, students will need to familiarize themselves with standard Linux tools (such as bash scripting).Tutorials will be provided during class-time and/or as homework.
+Data analysis will be performed using standard astronomy software packages, as well as one general-purpose programming language such as python. In addition, students will need to familiarize themselves with standard Linux tools (such as bash scripting). Tutorials will be provided during class-time and/or as homework.
 
 Towards the end of the course, the students will prepare a final oral or poster presentation on one of the projects.
