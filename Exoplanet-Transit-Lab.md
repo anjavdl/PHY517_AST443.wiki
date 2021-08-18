@@ -14,7 +14,7 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 
 5) Figure out how to calculate the expected mid-points of transits, given the data in the table.  For the stars that you have selected, calculate the transit times in September.  You will have to write a small program (in the language of your choice) for this step.
 
-6) The catalog also does not tell you the duration of the transit, but again, you can calculate it. To do so, derive an estimate of the transit duration under the assumption that the planet crosses directly across the center of the star. Explain why this is an upper limit to the real duration, but should not be too far off.  To keep the duration of the data taking to a reasonable time, try to select stars with transit durations shorter than about 4 hours.
+6) The catalog also does not tell you the duration of the transit, but again, you can calculate it. To do so, derive an estimate of the transit duration under the assumption that the planet crosses directly across the center of the star. Explain why this is an upper limit to the real duration, but should not be too far off.  To keep the duration of the data taking to a reasonable time, try to select stars with transit durations shorter than about 3 hours.
 
 7) To detect a transit, we need to compare the flux of the host star before, during, and after the transit. That means that you need to take (enough) data for each of these, i.e. your observations should start ~1 hour before the beginning of the transit, and last until ~1h after the end of the transit.  
 
