@@ -8,14 +8,15 @@ compiled program. Interpreted languages are read line by line by the interpreter
 order in the code.
 
 ### Calling python
-There are 3 main ways of working with python:
+There are a number of ways of working with python, in particular:
 1. interactively on the command line (shell mode)
 2. with python programs / scripts
 3. through jupyter notebooks
+4. through [Google Colab](https://research.google.com/colaboratory/) notebooks
 
 #### Shell mode
-In shell mode, you simply type the command ``python`` into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal
-will show ``>>>``, which means you can now type in python commands and the interpreter will execute those commands.
+In shell mode, you simply type the command ``python`` or ``python3`` into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal
+will show ``>>>``, which means you can now type in python commands and the interpreter will execute those commands.  Note that on the Computing Lab machines, ``python`` invokes python2.7, so you need to call ``python3`` to get python3.
 
 #### Python programs / script
 The second way to use python is in script mode. You write a text file containing all of the python
@@ -26,7 +27,10 @@ and the python interpreter reads the script and executes it line by line.  An ex
 python rdj2aau.py in.txt out.txt
 ```
 #### Jupyter notebooks
-[Jupyter notebooks](https://jupyter.org/) are a great way to keep code organized and documented.  Jupyter can be used with several kernels, in cluding python.  Please see [here](https://github.com/anjavdl/PHY517_AST443/wiki/jupyter) for further instructions specific to this class.
+[Jupyter notebooks](https://jupyter.org/) are a great way to keep code organized and documented.  Jupyter can be used with several kernels, including python.  Please see [here](https://github.com/anjavdl/PHY517_AST443/wiki/jupyter) for further instructions specific to this class.
+
+#### Google Colab
+[Google Colab](https://research.google.com/colaboratory/) lets you run python code (in notebook format) on Google's computers.  This means that there is no need for you to install python on your own computer.  It also makes it easy to share your notebook with others through Google Drive and/or github, and thus to work collaboratively on code.  Our experience shows that if you need a particular python package for your project, it is much easier to ``install'' it on Google Colab than your own computer or the Computing Lab.
 
 ### Python tutorials for this class
 [General python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
