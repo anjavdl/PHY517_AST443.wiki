@@ -23,13 +23,7 @@ http://www.grymoire.com/Unix/Sed.html
 
 Python is becoming ubiquitous in astronomy (and many other fields!).  Many astro packages have been written for, or ported to, python.  The easiest way to install python is via the anaconda platform:  
 https://www.continuum.io/downloads  
-After anaconda installation, you can install some of the astro packages via  
-
-    conda install numpy
-    conda install astropy
-    conda install -c pkgw pyraf=2.1.10
-
-(Note that pyraf requires a working iraf installation, see below.)  
+The python package [astropy](https://www.astropy.org/) contains many functions useful for astronomy, and is included in anaconda by default.  If you are using a different platform, make sure to install astropy.  
 A helpful feature of python is that a lot of documentation is available on the web.
 
 ### github
