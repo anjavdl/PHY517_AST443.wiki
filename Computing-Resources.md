@@ -1,6 +1,6 @@
 ## The Astro Student Computing Lab
 
-~~Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.~~ _Things are different in Covid-times, so you will mostly be using the lab computers by logging in remotely._  
+Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.
 
 The computers in the Astro Computing Lab all run Linux, with which you should be familiar from PHY 277.  If you are a bit rusty on your Linux command line shells, you may find a "cheat sheet" such as [this one](https://image.isu.pub/090512182655-0429aa8f37f546af9770298480657ef3/jpg/page_1.jpg) useful.
 
@@ -16,7 +16,7 @@ The fastest (and recommended) desktop manager on our systems is ``MATE``.  To se
 
 #### Set-up, home and data directories
 
-The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Spring_21/<username>``  (both of these are visible from all machines).
+The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Fall_21/<username>``  (both of these are visible from all machines).
 
 #### Changing your password
 
@@ -35,7 +35,7 @@ The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulca
 We have a large disk to contain your data, which is separate from your ``home`` directory.  The disk space allocated to
 is mounted under
 ```
-/astrolab/Spring_21/username
+/astrolab/Fall_21/username
 ```
 where again you have to replace _username_ with your personal username.  The ``astrolab`` disk is visible from both ``uhura`` and ``vulcan``.
 
