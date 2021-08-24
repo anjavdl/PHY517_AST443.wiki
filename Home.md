@@ -8,7 +8,7 @@ Office hours: TBD
 
 TAs:  
 - Kedarsh Kaushik (kedarsh.kaushik 'at' stonybrook.edu), office hours TBD or by appointment
-- Huangfei Xiao (huangfei.xiao 'at' stonybrook.edu), office hours TBD or by appointment
+- TBD, office hours TBD or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
