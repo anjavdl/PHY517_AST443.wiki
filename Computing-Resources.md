@@ -70,14 +70,6 @@ See below.
 You can use your own laptop to log into ``uhura`` and ``vulcan``, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
 
 
-## The Math SINC site
-
-The Stony Brook Math Department maintains a lab with 45 Linux PCs:  
-https://it.stonybrook.edu/services/sinc-sites/math-physics-sinc-site-cola  
-Your log-in to these computers is your NetID.  You can use these computers to log onto uhura remotely.  You could also develop your code etc. on these computers directly, but note that your work has to be saved under your "MySBFiles":  
-https://it.stonybrook.edu/services/mysbfiles  
-Be sure to check the opening of the Math SINC Lab before heading there.-->
-
 ## _Help! I'm on Windows..._
 
 ### Remote login to astro computers from Windows
@@ -99,28 +91,11 @@ Once your session information is saved in PuTTY, you can login using the followi
 
 The cleanest solution is to partition your hard drive and install Linux in parallel with Windows.  Alternatively, you can try an emulator:
 
+#### VirtualBox
+
+Lately, we have had most success with [VirtualBox](https://www.virtualbox.org/).
+
 #### CosmoBox
 
-Trying to install most astronomy software on a Windows machine can be a huge pain. Luckily, there is a relatively simple workaround: install a Linux emulator. [CosmoBox](http://cosmologist.info/CosmoBox/) is a user friendly choice because it comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
+[CosmoBox](http://cosmologist.info/CosmoBox/) comes with python and LaTeX pre-installed and allows you to work data files without loading them into the virtual environment; they get stored on your local machine.  To install, follow the bullet points under "CosmoBox Desktop."  Once you get CosmoBox running, you can refer to the Linux guidelines above!
 
-#### Downloading VMware via Stony Brook onthehub  
-_(instructions courtesy Logan Becker)_
-
-1. Go to: [https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0](https://stonybrook.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=df783b53-081b-de11-9c12-0030485a8df0)
-2. Click on option VMware on the top
-3. Click on first image (blue box)
-4. Add item to cart (it is free, you may have to sign in using SB info)
-5. Go to cart and purchase (again it is free)
-6. Download it, you will also need the product key which is found by
-  * Being signed in to onthehub (place you just downloaded it from)
-  * go to Your Accounts
-  * Click on VMware
-  * View Details and boom
-7. Now go to http://www.ubuntu.com/download/desktop
-8. Download ubuntu and save it somewhere you can get easily remember
-9. Go to downloaded VMware and follow installation instructions 
-10. On VMware, hit Create New Virtual Machine
-11. Follow instructions and when it asks for what you want to boot it on, select the downloaded ubuntu file
-12. Then just follow rest of instruction and you should be good! 
-
-13. IF you get an error about not being able to start a Virtual machine, then go to BIOS and find something that talks about Virtual Machine and enable it. 
