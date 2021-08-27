@@ -7,16 +7,16 @@ http://www.tldp.org/LDP/abs/html/
 
 You need to tell your bash environment where the various executables (and other files) are located.  To do so, copy the following into your ``.bashrc`` file:
 ```
-export PATH=/usr/local/conda27/conda27/bin:$PATH
-export PATH=$PATH:/usr/local/iraf/bin
+#export PATH=/usr/local/conda27/conda27/bin:$PATH
+#export PATH=$PATH:/usr/local/iraf/bin
 export PATH=$PATH:/usr/local/ds9/saods9/bin
 export PATH=$PATH:/usr/local/topcat/bin
 export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/sextractor/bin
 export PATH=$PATH:/usr/local/dfits/bin
 
-export PYTHONPATH=/usr/local/conda27/conda27/lib/python2.7/sitepackages:${PYTHONPATH}
-export PYTHONPATH=/usr/local/conda27/conda27/envs/iraf27/lib/python2.7/site-packages:${PYTHONPATH}
+#export PYTHONPATH=/usr/local/conda27/conda27/lib/python2.7/sitepackages:${PYTHONPATH}
+#export PYTHONPATH=/usr/local/conda27/conda27/envs/iraf27/lib/python2.7/site-packages:${PYTHONPATH}
 
 export iraf=/usr/local/iraf
 export IRAFARCH=linux64
