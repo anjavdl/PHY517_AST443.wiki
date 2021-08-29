@@ -33,23 +33,24 @@ python rdj2aau.py in.txt out.txt
 [Google Colab](https://research.google.com/colaboratory/) lets you run python code (in notebook format) on Google's computers.  This means that there is no need for you to install python on your own computer.  It also makes it easy to share your notebook with others through Google Drive and/or github, and thus to work collaboratively on code.  Our experience shows that if you need a particular python package for your project, it is much easier to ``install'' it on Google Colab than your own computer or the Computing Lab.
 
 ### Python tutorials for this class
-[General python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)  
-Data for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/test_data.txt) , 
-[spec-4561-55614-0126.fits](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/spec-4561-55614-0126.fits)
+[General python tutorial](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Python%20Primer%20notebook.ipynb)  
+Data file for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/test_data.txt)
+<!--[spec-4561-55614-0126.fits](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/spec-4561-55614-0126.fits)-->
 
 [Python notebook](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) on reading FITS files, numpy, plotting histograms.   
-Images: [00000025.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000026.BIAS.FIT)
+Fits files: [00000025.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000026.BIAS.FIT)
 
-[Python primer](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf)
+Older tutorials in python 2.7:
+[Python primer](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf), [notebook](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)
 
 ### Installing python on your laptop
 
 Python is available for all common operating systems.  The easiest way to install it is through [anaconda](https://docs.continuum.io/anaconda/).  Anaconda includes all the packages needed for this lab, in particular numpy and astropy.  Anaconda does take up significant disk space, so instead you could install miniconda along with the packages you need.
 
-### Python on uhura
+<!-- ### Python on uhura
 By default, ``python`` on uhura starts ``python2.7``.  To get a ``python3.5`` shell, first issue
 ```scl enable rh-python35 bash```
-Once this is done the command ``python`` will bring up python 3.5.   Kill the shell with ``ctrl-d`` to get back to python 2.7.5 .
+Once this is done the command ``python`` will bring up python 3.5.   Kill the shell with ``ctrl-d`` to get back to python 2.7.5 . -->
 
 ### Other python resources
 Excellent tutorials and resources are available on the webpage for [Prof. Zingale's python class](http://bender.astro.sunysb.edu/classes/python-science/).
