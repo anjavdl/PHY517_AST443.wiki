@@ -2,7 +2,7 @@
 | ----------- | --------------------------- | ------ | --------- | -------- |
 | Aug 23      | Intro, Coordinate Systems  |[Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Aug 25](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
 | Aug 25      | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture2.pdf) | [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf) | [HW2, due Sep 1](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
-| Aug 30      | CCDs, FITS files | [Lecture 3] | [Python 1], [Python 2] ||
+| Aug 30      | CCDs, FITS files | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python 1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Python%20Primer%20notebook.ipynb), [Python 2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) ||
 | Sep 1       | Statistics 1 | [Lecture 4] |||
 | Sep 6       | _Labor Day - no class_ |
 | Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5] | [Tu4] | [HW3, due ?] |
