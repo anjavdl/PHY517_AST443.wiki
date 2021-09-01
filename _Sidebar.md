@@ -12,7 +12,7 @@ Labs and Write-Ups
 * [Lab 1: CCDs](https://github.com/anjavdl/PHY517_AST443/wiki/CCD-Lab)
 * [Lab 2: Exoplanet transit](https://github.com/anjavdl/PHY517_AST443/wiki/Exoplanet-Transit-Lab)
 * [Lab 3: Diffuse Nebula Spectroscopy](https://github.com/anjavdl/PHY517_AST443/wiki/Diffuse-Nebula-Spectroscopy)
-* [Lab 4: Your own proposal](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-3:-Your-own-archival-proposal)
+* [Lab 4: Your own proposal](https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal)
 * [_Discontinued:_ Radio Interferometry](https://github.com/anjavdl/PHY517_AST443/wiki/%5BDiscontinued%5D-Radio-Interferometry)
 * [Weather](https://github.com/anjavdl/PHY517_AST443/wiki/Weather)
 * [End-of-night report](https://github.com/anjavdl/PHY517_AST443/wiki/End-of-night-report)
