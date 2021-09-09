@@ -5,7 +5,7 @@
 | Aug 30      | CCDs, FITS files | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python 1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Python%20Primer%20notebook.ipynb), [Python 2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) ||
 | Sep 1       | Statistics 1 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW3, due Sep. 13](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
 | Sep 6       | _Labor Day - no class_ |
-| Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5] | | |
+| Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | | |
 | Sep 13      | Data Analysis Help Session   | 
 | Sep 15      | Data Analysis Help Session   | 
 | Sep 20      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |
