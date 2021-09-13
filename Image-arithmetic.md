@@ -6,10 +6,6 @@ Many software packages exist for these kind of tasks.  We introduce three method
 
 See the [FITS files in python](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) tutorial.
 
-### Pyraf
-
-See the [pyraf](https://github.com/anjavdl/PHY517_AST443/wiki/pyraf) page.
-
 ### FTOOLS
 
 HEASARC provides a lot of utilities for manipulating FITS images and tables:  
@@ -27,7 +23,10 @@ An easy way to take the average of a number of images is through a line like thi
 ```
 ftpixcalc out.fits "(a+b+c+d)/4" a=img1.fits b=img2.fits c=img3.fits d=img4.fits
 ```
-Unfortunately, it is not straightforward to do non-linear image combinations (such as median coaddition) in ftools.  Pyraf has similarly simple syntax, and this capability, though,
+It's also possible to take the median:
+```
+ftpixcalc out.fits bitpix=-32 "MEDIAN({a,b,c})" a=img1.fits b=img2.fits c=img3.fits
+```
 
 ``ftstat`` prints out statistics about an object:
 ```
