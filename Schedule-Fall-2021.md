@@ -6,7 +6,7 @@
 | Sep 1       | Statistics 1 | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW3, due Sep. 13](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
 | Sep 6       | _Labor Day - no class_ |
 | Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | | |
-| Sep 13      | Data Analysis Help Session   | 
+| Sep 13      | Data Analysis Help Session   | | | [HW4, due Sep. 20](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf)
 | Sep 15      | Data Analysis Help Session   | 
 | Sep 20      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |
 | Sep 22      | Data Analysis Help Session   |  |  |  |
