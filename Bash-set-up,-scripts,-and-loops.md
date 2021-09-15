@@ -77,7 +77,7 @@ done
 
 ### Nohup
 
-(This is technically not bash, but POSIX).  Nohup stands for "no hand-up" and lets you disconnect a process from your current shell.  Thus, you can use it to start a script that will take a long time to run e.g. on uhura, and then log out of uhura without the script stopping.  This is useful e.g. for running astrometry.net .  To use it, you simply add nohup in front of the name of the script/program, and follow it with an ampersand:
+(This is technically not bash, but POSIX).  Nohup stands for "no hang-up" and lets you disconnect a process from your current shell.  Thus, you can use it to start a script/program that will take a long time to run e.g. on uhura, and then log out of uhura without the script stopping.  This is useful e.g. for running astrometry.net on many files.  To use it, you simply add nohup in front of the name of the script/program, and follow it with an ampersand:
 ```
 nohup ./script.sh &
 ```
