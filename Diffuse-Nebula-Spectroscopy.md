@@ -1,17 +1,19 @@
-_Fall 2021: This lab will NOT be observational, because of equipment issues.  We will conduct a shortened version of this lab using archival data.  Stay tuned for further instructions._
+This lab is currently NOT observational, because of equipment issues.  In the lab, we will work through the full spectroscopy data analysis from archival images.  The report is to be submitted as a pdf from an annotated jupyter notebook.
 
-### Lab description:
+## Data analysis instructions:
 
+https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectroscopy_lab_short.pdf
+
+## Full lab description:
+Read this for reference on the physics behind the lab.  You do not need to read the observational details.
 https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf
+
+## Additional Resources for the observational lab
 
 ### Equipment quick-start instructions:
 [Telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
 [Spectrograph](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
 [CCDSoft](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
-
-### Guide for spectroscopic data reduction:
-
-https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/spectra_reduction.pdf
 
 ### Reference arc lamp spectra:
 
