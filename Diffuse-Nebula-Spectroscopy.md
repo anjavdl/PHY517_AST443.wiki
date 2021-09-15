@@ -4,6 +4,8 @@ This lab is currently NOT observational, because of equipment issues.  In the la
 
 https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectroscopy_lab_short.pdf
 
+[Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file.](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits)
+
 ## Full lab description:
 Read this for reference on the physics behind the lab.  You do not need to read the observational details.
 https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf
