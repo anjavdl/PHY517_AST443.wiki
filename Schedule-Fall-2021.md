@@ -8,8 +8,8 @@
 | Sep 8       | Statistics 2, Spectroscopy     | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | | |
 | Sep 13      | Data Analysis Help Session   | | | [HW4, due Sep. 20](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf)
 | Sep 15      | Data Analysis Help Session   | 
-| Sep 20      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |
-| Sep 22      | Data Analysis Help Session   |  |  |  |
+| Sep 20      | Data Analysis Help Session | | [Tu5](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf) |
+| Sep 22      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |  |  |
 | Sep 27      | Data Analysis Help Session   |  |  |  |
 | Sep 29      | Data Analysis Help Session   |  |  |  |
 | Oct 4       | **Proposal deadline, 3pm**  <br> Data Analysis Help Session  |  |  |  |
