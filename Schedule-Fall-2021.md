@@ -9,7 +9,7 @@
 | Sep 13      | Data Analysis Help Session   | | | [HW4, due Sep. 20](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf)
 | Sep 15      | Data Analysis Help Session   | 
 | Sep 20      | Data Analysis Help Session | | [Tu5](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf) |
-| Sep 22      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |  |  |
+| Sep 22      | Instructions: Proposal Writing | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf), [wiki link](https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal) |  |  |
 | Sep 27      | Data Analysis Help Session   |  |  |  |
 | Sep 29      | Data Analysis Help Session   |  |  |  |
 | Oct 4       | **Proposal deadline, 3pm**  <br> Data Analysis Help Session  |  |  |  |
