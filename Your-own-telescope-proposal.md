@@ -4,6 +4,7 @@ The final lab is the full process for an observational astronomer:  you will wri
 
 Come up with an idea for a project to take and analyze data from Mt. Stony Brook.  To fulfill the SBU Physics lab requirements, the lab has to be distinct from the previous labs.  Some ideas:
 * Check the [AAVSO alert notices and observing campaigns](https://www.aavso.org/aavso-alert-notices-for-observing-campaigns-and-discoveries).  Transient events make great, scientific targets for small telescopes such as ours.  Your data might even contribute to a journal paper!
+* Other resources for transient events include [ZTF](https://www.ztf.caltech.edu/), the [Transient Name Server](https://www.wis-tns.org/), and [this list of recent supernovae](https://www.rochesterastronomy.org/supernova.html). 
 <!-- * For ideas specifically for spectroscopy, check [this forum](http://www.spectro-aras.com/forum/). -->
 * Think back of the concepts taught in your basic astronomy course.  There are "standard" labs such as constructing color-magnitude diagrams.  Make sure you have a quantitative science goal!
 * Browse the current astronomy news.  Is there something unique happening in the sky where you can measure something interesting?  (Again, make sure you have a quantitative science goal.)
@@ -16,11 +17,11 @@ Use the latex template provided below to write your proposal. Note that at most 
 
 The proposal review will be blinded - for the PI and CoIs, list only your SBU IDs, no names!
  
-[LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.tex)  
+[LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template_phy517ast443.tex)  
 [LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
 [Reference file for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_refs.bib)  
 [Figure for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/figure1a.eps)  
-[PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template.pdf)
+[PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template_phy517ast443.pdf)
 
 ### Time Allocation Committee
 
