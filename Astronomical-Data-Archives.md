@@ -14,11 +14,12 @@
 * [OGLE](http://ogle.astrouw.edu.pl/ogle4/ews/ews.html) - lightcurves of stars in Galactic bulge and Magellanic Clouds
 * [LIGO](https://www.gw-openscience.org/GWTC-2/) - Gravitational Wave events
 
-### Transient alerts
+### Transient alerts and data
 
 * [Zwicky Transient Facility](https://www.ztf.caltech.edu/) - time domain survey, mainly northern hemisphere
 * [List of current supernovae](https://www.rochesterastronomy.org/supernova.html) - from multiple sources
 * [Transient Name Server](https://www.wis-tns.org/astronotes) - keeps track of all transient alerts
+* [AAVSO](https://www.aavso.org/databases) - database of the American Association of Variable Star Observers
 
 ### An incomplete list of telescope archives
 
