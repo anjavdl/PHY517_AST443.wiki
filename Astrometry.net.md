@@ -10,7 +10,7 @@ You should first set up your own _temporary_ directory for the temporary files t
 
 To solve the astrometry of a field with approximate knowledge of the center coordinates, run
 ```
-solve-field --ra [raguess] --dec [decguess] --radius [searchrad] [filename] -t /astrolab/<semester>/<username>
+solve-field --ra [raguess] --dec [decguess] --radius [searchrad] [filename] -m /astrolab/<semester>/<username>
 ```
 and replacing ``[raguess]`` etc. with your estimates of the center position (in decimal degrees).  The search radius is specified in degrees.
 
