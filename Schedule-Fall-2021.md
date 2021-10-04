@@ -12,13 +12,13 @@
 | Sep 22      | Instructions: Proposal Writing | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf), [wiki link](https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal) |  |  |
 | Sep 27      | Data Analysis Help Session   |  |  |  |
 | Sep 29      | Data Analysis Help Session   |  |  |  |
-| Oct 4       | **Proposal deadline, 3pm**  <br> Data Analysis Help Session  |  |  |  |
 | Oct 4       | Data Analysis Help Session   |  |  |  |
 | Oct 6       | Data Analysis Help Session   |  |  |  |
 | Oct 11      | _Fall Break - no class_        |  |  |  |
+| Oct 12       | **Proposal deadline, 3pm**  <br> Data Analysis Help Session  |  |  |  |
 | Oct 13      | Data Analysis Help Session   |  |  |  |
-| Oct 18      | **Time Allocation Committee** |  |  |  |
-| Oct 20      | Data Analysis Help Session  |  |  |  |
+| Oct 18      | Data Analysis Help Session  |  |  |  |
+| Oct 20      | **Time Allocation Committee** |  |  |  |
 | Oct 25      | Data Analysis Help Session |  |  |  |
 | Oct 27      | Data Analysis Help Session |  |  |  |
 | Nov 1       | Data Analysis Help Session |  |  |  |
