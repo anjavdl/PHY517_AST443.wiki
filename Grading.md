@@ -28,7 +28,7 @@ The deadlines for proposals and final presentations are strict; no credit will b
 
 Class attendance is mandatory.  
 
-For every lecture or data analysis class missed, one point (on a scale of 100) will be subtracted from your final score.  An exception is if you have completed all your data analysis check-ins and tutorials for that week; in this case, you do not have to come to data analysis sessions.  In addition, you can miss 2 non-consecutive data analysis sessions without penalty.  
+For every lecture or data analysis class missed, one point (on a scale of 100) will be subtracted from your final score.  An exception is if you have completed all your data analysis check-ins and tutorials for that week; in this case, you do not have to come to data analysis sessions.  In addition, you can miss 2 non-consecutive data analysis sessions without penalty, as long as you let the instructor know beforehand.  
 
 Missing the time allocation or presentation classes will result in 0 points for the participation score of that assignment.
 
