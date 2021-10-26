@@ -12,10 +12,11 @@ https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf
 
 ## Additional Resources for the observational lab
 
-### Equipment quick-start instructions:
-[Telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
-[Spectrograph](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
-[CCDSoft](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
+### Equipment quick-start instructions and manuals (also see [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)):
+[Telescope Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
+[Spectrograph Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
+[Spectrograph Manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/dados_spectrograph_manual.pdf)  
+[CCDSoft Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
 
 ### Reference arc lamp spectra:
 
