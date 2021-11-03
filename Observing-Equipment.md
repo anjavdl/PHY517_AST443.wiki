@@ -37,7 +37,7 @@ For long observing sessions with little change in the set-up, you can remote-obs
 ### TeamViewer
 We use TeamViewer to remotely control the laptop.  TeamViewer is an online remote window sharing application. In other words, through the use of this application, it is possible (and easy!) to share the screen of two different laptops. This application can be downloaded at the following address:
 
-[Application_download](https://www.teamviewer.com/en-us/download/linux/)
+[Teamviewer](https://www.teamviewer.com/)
 
 or used on the secondary computer that is supplied. Once set up on that computer (the secondary computer already has the application downloaded), set up the telescope normally with the addition of connecting the Ethernet cable to the computer. For reference, the Ethernet cable is currently coming out of the telescope mount and is white.   
 
