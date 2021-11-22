@@ -27,7 +27,7 @@
 | Nov 10      | Data Analysis Help Session |  |  |  |  |
 | Nov 15      | Data Analysis Help Session |  |  |  |
 | Nov 17      | Data Analysis Help Session |  |  |  |
-| Nov 22      | Instructions: Final Presentations | [Lecture 7]  |  |  |
+| Nov 22      | Instructions: Final Presentations | [Lecture 7](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf)  |  |  |
 | Nov 24      | _Thanksgiving Break - no class_ |  |  |  |
 | Nov 29      | Data Analysis Help Session |  |  |  |
 | Dec 1       | Data Analysis Help Session |  |  |  |
