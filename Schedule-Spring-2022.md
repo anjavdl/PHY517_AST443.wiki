@@ -22,10 +22,10 @@
 | Mar 30 | _Data Analysis Help Session_ |  |  |  |
 | Apr 4 | _Data Analysis Help Session_ |  |  |  |
 | Apr 6  | _Data Analysis Help Session_ |  |  |  |
-| Apr 11  | _Data Analysis Help Session_ |  |  |  |
+| Apr 11  | Instructions: Final Presentations | [Lecture 7] |  |  |  |
 | Apr 13 | _Data Analysis Help Session_ |  |  |  |
 | Apr 18 | _Data Analysis Help Session_ |  |  |  |
-| Apr 20 | Instructions: Final Presentations | [Lecture 7] |  |  |
+| Apr 20 | _Data Analysis Help Session_ |  |  |
 | Apr 25 | _Data Analysis Help Session_ |  |  |  |
 | Apr 27 | _Data Analysis Help Session_ |  |  |  |
 | May 2  | **Final presentations** ||||
