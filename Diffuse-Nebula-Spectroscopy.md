@@ -1,16 +1,16 @@
-This lab is currently NOT observational, because of equipment issues.  In the lab, we will work through the full spectroscopy data analysis from archival images.  The report is to be submitted as a pdf from an annotated jupyter notebook.  Your "observing date" (for determining the weekly deadlines) will generally be the date on which your Lab 1 report is due.
+<!-- This lab is currently NOT observational, because of equipment issues.  In the lab, we will work through the full spectroscopy data analysis from archival images.  The report is to be submitted as a pdf from an annotated jupyter notebook.  Your "observing date" (for determining the weekly deadlines) will generally be the date on which your Lab 1 report is due.
 
 ## Data analysis instructions:
 
-https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectroscopy_lab_short.pdf
-
-[Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file.](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits)
+https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectroscopy_lab_short.pdf  -->
 
 ## Full lab description:
-Read this for reference on the physics behind the lab.  You do not need to read the observational details.
 https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf
 
-## Additional Resources for the observational lab
+## Resources for the data analysis:
+[Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file.](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits)
+
+## Resources for the observations:
 
 ### Equipment quick-start instructions and manuals (also see [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)):
 [Telescope Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
