@@ -11,14 +11,14 @@
 | Feb 21  | _Data Analysis Help Session_ |  |  |  |
 | Feb 23  | _Data Analysis Help Session_ |  |  |  |
 | Feb 28 | _Data Analysis Help Session_ |  |  |  |
-| ??? | **Proposal deadline, 3pm**     |  |  |  |
 | Mar 2 | _Data Analysis Help Session_ |  |  |  |
+| Mar 7 | **Proposal deadline, noon**     |  |  |  |
 | Mar 7 | _Data Analysis Help Session_ |  |  |  |
 | Mar 9 | _Data Analysis Help Session_ |  |  |  |
 | Mar 14+16 | Spring Break |  |  |  |
-| Mar 21 | _Data Analysis Help Session_ |  |  |  |
+| Mar 21 | **Time Allocation Committee** |  |  |  |
 | Mar 23 | _Data Analysis Help Session_ |  |  |  |
-| Mar 28 | **Time Allocation Committee**  |  |  |  |
+| Mar 28 | _Data Analysis Help Session_  |  |  |  |
 | Mar 30 | _Data Analysis Help Session_ |  |  |  |
 | Apr 4 | _Data Analysis Help Session_ |  |  |  |
 | Apr 6  | _Data Analysis Help Session_ |  |  |  |
