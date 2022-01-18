@@ -1,5 +1,7 @@
 ## General Information
 
+Class time and place:  MoWe 2:40 - 5:30pm, ESS 450
+
 Credits: 3 (PHY 517) or 4 (AST 443)  
 
 Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453)  
@@ -19,7 +21,7 @@ Prerequisites: AST203 (Astronomy), PHY277 (Computation for Physics and Astronomy
 
 ***
 
-Class times are Mondays and Wednesdays, 2:40-5:30pm and will be scheduled either as lectures, tutorials, or data analysis help sessions, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the labs need to be scheduled with the TAs. Lab 1 is to be completed during day-time, independent of the weather.  For Labs 2 and 4, expect to schedule 3 night-time observing sessions each - you need to be flexible for the weather!
+Class times will be scheduled either as lectures, tutorials, or data analysis help sessions, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the labs need to be scheduled with the TAs. Lab 1 is to be completed during day-time, independent of the weather.  For Labs 2, 3, and 4, expect to schedule 3 night-time observing sessions each - you need to be flexible for the weather!
 
 ***
 
