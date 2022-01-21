@@ -1,12 +1,12 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
-| Jan 24       | Intro, Coordinate Systems  |[Lecture 0], [Lecture 1] | [Tu1] | [HW1, due ??]
-| Jan 26       | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Python1] | [HW2, due ??]
+| Jan 24       | Intro, Coordinate Systems  |[Lecture 0], [Lecture 1] | [Tu1] | [HW1, due Jan 26]
+| Jan 26       | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Python1] | [HW2, due 2]
 | Jan 31       | CCDs, FITS files | [Lecture 3] | [Python2], [Tu4] ||
 | Feb 2      | Statistics | [Lecture 4] | |  |
-| Feb 7      | Statistics, Spectroscopy | [Lecture 5] | | [HW3, due ??] |
+| Feb 7      | Statistics, Spectroscopy | [Lecture 5] | | [HW3, due 14] |
 | Feb 9 | _Data Analysis Help Session_ |  |  |  |
-| Feb 14 | _Data Analysis Help Session_ |  | [Tu5] | [HW4, due ??] |
+| Feb 14 | _Data Analysis Help Session_ |  | [Tu5] | [HW4, due 21] |
 | Feb 16  | Instructions: Proposal Writing | [Lecture 6], [wiki link] |
 | Feb 21  | _Data Analysis Help Session_ |  |  |  |
 | Feb 23  | _Data Analysis Help Session_ |  |  |  |
