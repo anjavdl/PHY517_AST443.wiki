@@ -1,7 +1,7 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
-| Jan 24       | Intro, Coordinate Systems  |[Lecture 0], [Lecture 1] | [Tu1] | [HW1, due Jan 26]
-| Jan 26       | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Python1] | [HW2, due Feb 2]
+| Jan 24       | Intro, Coordinate Systems  |[Lecture 0], [Lecture 1] | | [HW1, due Jan 26]
+| Jan 26       | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Tu1],[Python1] | [HW2, due Feb 2]
 | Jan 31       | CCDs, FITS files | [Lecture 3] | [Python2], [Tu4] ||
 | Feb 2      | Statistics | [Lecture 4] | |  |
 | Feb 7      | Statistics, Spectroscopy | [Lecture 5] | | [HW3, due Feb 14] |
