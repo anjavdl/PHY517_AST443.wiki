@@ -1,6 +1,6 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
-| Jan 24       | Intro, Coordinate Systems  |[Lecture 0], [Lecture 1] | | [HW1, due Jan 26]
+| Jan 24       | Intro, Coordinate Systems  |[Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Jan 26](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
 | Jan 26       | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Tu1],[Python1] | [HW2, due Feb 2]
 | Jan 31       | CCDs, FITS files | [Lecture 3] | [Python2], [Tu4] ||
 | Feb 2      | Statistics | [Lecture 4] | |  |
