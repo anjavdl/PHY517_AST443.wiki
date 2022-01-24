@@ -9,8 +9,8 @@ Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453
 Office hours: Wednesdays 10-11am
 
 TAs:  
-- Kedarsh Kaushik (kedarsh.kaushik 'at' stonybrook.edu), office hours Mondays 11am-12pm, Thursdays 12-1pm, ESS 457A or by appointment
-- Aaron Mueninghoff (aaron.mueninghoff 'at' stonybrook.edu), office hours Tuesdays 2-3pm, Fridays 11-12am, ESS 457A or by appointment
+- Kedarsh Kaushik (kedarsh.kaushik 'at' stonybrook.edu), office hours Mondays 12-1pm, Tuesdays 12-1pm, ESS 457A or by appointment
+- Aaron Mueninghoff (aaron.mueninghoff 'at' stonybrook.edu), office hours Thursdays 11:45-12:45pm, Fridays 11:45-12:45pm, ESS 457A or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
