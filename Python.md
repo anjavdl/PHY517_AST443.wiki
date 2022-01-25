@@ -70,5 +70,7 @@ By default, ``python`` on uhura starts ``python2.7``.  To get the latest ``pytho
   ```
 If these modules load without error you have completed the installation. These six steps will have successfully set up astropy and other required packages for you on uhura. If you wish to access these packages from other machines then copy your .bashrc file from uhura to the other Astronomy Computing Facility machines.  
 
+Note that it running ``jupyter`` remotely with window-formatting is prohibitively slow.  However, we have a work-around to use your laptop's browser to work with a ``jupyter`` notebook running on a lab machine (e.g. uhura); see [here](https://github.com/anjavdl/PHY517_AST443/wiki/jupyter). 
+
 ### Other python resources
 Excellent tutorials and resources are available on the webpage for [Prof. Zingale's python class](http://bender.astro.sunysb.edu/classes/python-science/).
