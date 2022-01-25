@@ -6,13 +6,13 @@
 1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).  Filter the catalog to include only exoplanets detected as "primary transits" and download it.  
 Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.
 
-2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in the next month.
-
 3) The catalog does not tell you the transit depth, but you can calculate it from the data given in the table.  Figure out how, and make a new column with transit depths.
 
 4) Use topcat to plot the transit depth vs. the brightness of the host star.  Select stars that are bright (V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008 mag).  Which are your best targets?
 
-5) Figure out how to calculate the expected mid-points of transits, given the data in the table.  For the stars that you have selected, calculate the transit times in the next 1-2 months.  You will have to write a small program (in the language of your choice) for this step.
+2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in the next month.
+
+5) Figure out how to calculate the expected mid-points of transits, given the data in the table (note: the time specified for the primary transit in the table is its mid-point).  For the stars that you have selected, calculate the transit times in the next 1-2 months.  You will have to write a small program (in the language of your choice) for this step.
 
 6) The catalog also does not tell you the duration of the transit, but again, you can calculate it. To do so, derive an estimate of the transit duration under the assumption that the planet crosses directly across the center of the star. This is an upper limit to the real duration (why?), but should not be too far off.  To keep the duration of the data taking to a reasonable time, try to select stars with transit durations shorter than about 3 hours.
 
@@ -24,7 +24,7 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 
 8) Choose 3 transits, staggering them out within the next month. The later two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems. Note that the transits can be for different stars / planets.  Also note that you need to avoid days ±3 days around Full Moon.  If the Moon is bright, make sure your target is 40&deg; away from it ([StarAlt](http://catserver.ing.iac.es/staralt/index.php) will tell you the distance in degrees). Refer to the [Mt. Stony Brook observing calendar](https://calendar.google.com/calendar/u/0/embed?src=57n4gvtda95480oabi8v2tb528@group.calendar.google.com&ctz=America/New_York) for scheduling constraints and available dates.
 
-9) **Send me your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip, as well as the [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit. When should you arrive at the telescope?**
+9) **Send me your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip.  Include a [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit, where you mark the beginning, mid-point, and end of the transit, as well as the planned beginning and end of the observations. When should you arrive at the telescope?**
 
 ## Preparing your observations
 
