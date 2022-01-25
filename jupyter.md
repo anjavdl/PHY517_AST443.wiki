@@ -24,14 +24,13 @@ Jupyter notebook installed in both the local_host and remote_host
 
 #### Procedure
 
-1. Login to your ssh account: (-L)
-```
-local_host$ ssh -L localhost:8888:localhost:8889 usernm@remote_host
-```
-2. ``cd`` to the Directory where you have want to create your .ipynb files and start Jupyter notebook at port 8889 on remote host without a browser:
-```
+1. Login to the remote host (e.g. uhura):  
+```local_host$ ssh -L localhost:8888:localhost:8889 usernm@remote_host```  
+   If you get a message such as ``cannot listen to port: 8888``, you can choose a different port number.  
+2. ``cd`` to the Directory where you have want to create your .ipynb files and start Jupyter notebook at port 8889 on remote host without a browser:  
+```  
 remote_host$ jupyter notebook --no-browser --port=8889
-```
+```  
 3. Go to a browser in the local machine and in the address bar type:
 ```
 localhost:8888/
