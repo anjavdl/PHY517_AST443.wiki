@@ -2,7 +2,7 @@
 
 Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.
 
-The computers in the Astro Computing Lab all run Linux, with which you should be familiar from PHY 277.  If you are a bit rusty on your Linux command line shells, you may find a "cheat sheet" such as [this one](https://image.isu.pub/090512182655-0429aa8f37f546af9770298480657ef3/jpg/page_1.jpg) useful.
+The computers in the Astro Computing Lab all run Linux, with which you should be familiar from PHY 277.  If you are a bit rusty on your Linux command line skills, you may find a "cheat sheet" such as [this one](https://image.isu.pub/090512182655-0429aa8f37f546af9770298480657ef3/jpg/page_1.jpg) useful.
 
 #### Your log-in
 
