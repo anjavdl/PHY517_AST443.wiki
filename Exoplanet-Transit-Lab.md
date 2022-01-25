@@ -3,14 +3,16 @@
 
 ## Selecting your targets
 
+Note: the following needs to be done as part of Homework 2.  For Homework 2 you should only submit the plot specified below (3.), as well as your requested observation dates (11.).  However, your lab report should include a section of how you selected your target. 
+
 1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).  Filter the catalog to include only exoplanets detected as "primary transits" and download it.  
 Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.
 
-3) The catalog does not tell you the transit depth, but you can calculate it from the data given in the table.  Figure out how, and make a new column with transit depths.
+2) The catalog does not tell you the transit depth, but you can calculate it from the data given in the table.  Figure out how, and make a new column with transit depths.
 
-4) Use topcat to plot the transit depth vs. the brightness of the host star.  Select stars that are bright (V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008).  Which are your best targets?
+3) Use topcat to plot the transit depth vs. the brightness of the host star.  Select stars that are bright (V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008).  Which are your best targets?
 
-2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in the next month.
+4) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in the next month.
 
 5) Figure out how to calculate the expected mid-points of transits, given the data in the table (note: the time specified for the primary transit in the table is its mid-point).  For the stars that you have selected, calculate the transit times in the next 1-2 months.  You will have to write a small program (in the language of your choice) for this step.
 
