@@ -8,7 +8,7 @@ Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki
 
 3) The catalog does not tell you the transit depth, but you can calculate it from the data given in the table.  Figure out how, and make a new column with transit depths.
 
-4) Use topcat to plot the transit depth vs. the brightness of the host star.  Select stars that are bright (V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008 mag).  Which are your best targets?
+4) Use topcat to plot the transit depth vs. the brightness of the host star.  Select stars that are bright (V~<12, but the brighter, the better!) with a relatively large transit signature (more than 0.008).  Which are your best targets?
 
 2) Use the R.A. and Dec. coordinates to select stars that are observable from Stony Brook in the next month.
 
