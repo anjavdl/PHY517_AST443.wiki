@@ -1,3 +1,5 @@
+_Spring 2022:  Due to ongoing equipment issues, the lab will target a handful of bright stars instead of a nebula.  Stay tuned for more details._
+
 <!-- This lab is currently NOT observational, because of equipment issues.  In the lab, we will work through the full spectroscopy data analysis from archival images.  The report is to be submitted as a pdf from an annotated jupyter notebook.  Your "observing date" (for determining the weekly deadlines) will generally be the date on which your Lab 1 report is due.
 
 ## Data analysis instructions:
