@@ -6,7 +6,8 @@
 Note: the following needs to be done as part of Homework 2.  For Homework 2 you should only submit the plot specified below (3.), as well as your requested observation dates (11.).  However, your lab report should include a section of how you selected your target. 
 
 1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).  Filter the catalog to include only exoplanets detected as "primary transits" and download it.  
-Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.
+Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.  
+Also note: if you are interested in observing exoplanet _candidates_, you could also include the catalog of [TESS Objects of Interest](https://tess.mit.edu/toi-releases/).
 
 2) The catalog does not tell you the transit depth, but you can calculate it from the data given in the table.  Figure out how, and make a new column with transit depths.
 
