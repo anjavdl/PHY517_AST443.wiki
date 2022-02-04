@@ -27,7 +27,7 @@ Also note: if you are interested in observing exoplanet _candidates_, you could 
 
 8) Choose 3 transits, staggering them out within the next month. The later two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems. Note that the transits can be for different stars / planets.  Also note that you need to avoid days ±3 days around Full Moon.  If the Moon is bright, make sure your target is 40&deg; away from it ([StarAlt](http://catserver.ing.iac.es/staralt/index.php) will tell you the distance in degrees). Refer to the [Mt. Stony Brook observing calendar](https://calendar.google.com/calendar/u/0/embed?src=57n4gvtda95480oabi8v2tb528@group.calendar.google.com&ctz=America/New_York) for scheduling constraints and available dates.
 
-9) **Send me your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip.  Include a [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit, where you mark the beginning, mid-point, and end of the transit, as well as the planned beginning and end of the observations. When should you arrive at the telescope?**
+9) **Send me (by e-mail) your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip.  Include a [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit, where you mark the beginning, mid-point, and end of the transit, as well as the planned beginning and end of the observations. When should you arrive at the telescope?**
 
 ## Preparing your observations
 
