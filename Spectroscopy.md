@@ -1,15 +1,16 @@
-_Spring 2022:  Due to ongoing equipment issues, the lab will target a handful of bright stars instead of a nebula.  Stay tuned for more details._
+# Option A: Spectroscopy of an Emission-Line Nebula
 
 <!-- This lab is currently NOT observational, because of equipment issues.  In the lab, we will work through the full spectroscopy data analysis from archival images.  The report is to be submitted as a pdf from an annotated jupyter notebook.  Your "observing date" (for determining the weekly deadlines) will generally be the date on which your Lab 1 report is due.
-
 ## Data analysis instructions:
-
 https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectroscopy_lab_short.pdf  -->
 
-## Full lab description:
+## Lab Manual:
 https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf
 
-## Resources for the data analysis:
+# Option B:  Spectroscopy of Bright Stars
+
+
+# Resources for the data analysis:
 [Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file.](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits)
 
 ## Resources for the observations:
