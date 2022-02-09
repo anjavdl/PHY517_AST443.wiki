@@ -4,10 +4,10 @@
 | Jan 26       | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture2.pdf) | [Tu1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial1.pdf) | [HW2, due Feb 2](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework2.pdf)
 | Jan 31       | CCDs, FITS files | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Python%20Primer%20notebook.ipynb),[Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) ||
 | Feb 2      | Statistics | [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | [Tu4](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW3, due Feb 14](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
-| Feb 7      | Statistics, Spectroscopy | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | |  |
-| Feb 9 | _Data Analysis Help Session_ |  | [Tu5] | [HW4, due Feb 16] |
+| Feb 7      | Statistics | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) | |  |
+| Feb 9 | Spectroscopy | [Lecture 6] | [Tu5] | [HW4, due Feb 16] |
 | Feb 14 | _Data Analysis Help Session_ |  |  |  |
-| Feb 16  | Instructions: Proposal Writing | [Lecture 6], [wiki link] |
+| Feb 16  | Instructions: Proposal Writing | [Lecture], [wiki link] |
 | Feb 21  | _Data Analysis Help Session_ |  |  |  |
 | Feb 23  | _Data Analysis Help Session_ |  |  |  |
 | Feb 28 | _Data Analysis Help Session_ |  |  |  |
@@ -22,7 +22,7 @@
 | Mar 30 | _Data Analysis Help Session_ |  |  |  |
 | Apr 4 | _Data Analysis Help Session_ |  |  |  |
 | Apr 6  | _Data Analysis Help Session_ |  |  |  |
-| Apr 11  | Instructions: Final Presentations | [Lecture 7] |  |  |  |
+| Apr 11  | Instructions: Final Presentations | [Lecture] |  |  |  |
 | Apr 13 | _Data Analysis Help Session_ |  |  |  |
 | Apr 18 | _Data Analysis Help Session_ |  |  |  |
 | Apr 20 | _Data Analysis Help Session_ |  |  |
