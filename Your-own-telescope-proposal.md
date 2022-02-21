@@ -20,7 +20,7 @@ Use the latex template provided below to write your proposal. Note that at most 
 The proposal review will be blinded - for the PI and CoIs, list only your SBU IDs, no names!
  
 [LaTeX template file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template_phy517ast443.tex)  
-[LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/nprop30.sty)  
+[LaTeX style file](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/phy517ast443.sty)  
 [Reference file for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_refs.bib)  
 [Figure for template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/figure1a.eps)  
 [PDF of template](https://github.com/anjavdl/PHY517_AST443/blob/master/proposals/proposal_template_phy517ast443.pdf)
