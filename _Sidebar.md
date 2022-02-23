@@ -33,3 +33,4 @@ Computing
 * [Astrometry.net](https://github.com/anjavdl/PHY517_AST443/wiki/Astrometry.net)
 * [dfits and fitsort](https://github.com/anjavdl/PHY517_AST443/wiki/dfits-and-fitsort)
 * [Image arithmetic (+ftools)](https://github.com/anjavdl/PHY517_AST443/wiki/Image-arithmetic)
+* [Stacking images](https://github.com/anjavdl/PHY517_AST443/wiki/Stacking-images)
