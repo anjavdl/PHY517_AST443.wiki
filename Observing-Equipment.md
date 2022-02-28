@@ -30,24 +30,12 @@ There is a separate AutoGuider camera, the Orion StarShoot, which can be used wi
 [Orion StarShoot manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/Orion_StarShoot_Autoguider.pdf)  
 The AutoGuider is used with the software [PHD2 Guiding](https://openphdguiding.org/).
 
-## Remote Observing using TeamViewer
+## Remote Observing using Google Chrome Remote desktop
 
-For long observing sessions with little change in the set-up, you can remote-observe from the Computing Lab.  The remote observing capabilities are currently limited to controlling the laptop (with the CCDSoft software) remotely.  That means that you have to go to the dome every ~10 minutes to rotate the dome.  You also **MUST** go to the dome to go to a new dome, or to do a GEM flip.
+For long observing sessions with little change in the set-up, you can remote-observe from the Computing Lab.  The remote observing capabilities are currently limited to controlling the laptop (with the CCDSoft software) remotely.  That means that you have to go to the dome every ~10 minutes to rotate the dome.  You also **MUST** go to the dome to go to a new target, or to do a GEM flip.
 
-### TeamViewer
-We use TeamViewer to remotely control the laptop.  TeamViewer is an online remote window sharing application. In other words, through the use of this application, it is possible (and easy!) to share the screen of two different laptops. This application can be downloaded at the following address:
+Google chrome has a remote desktop extension which can be easily used to remotely control computers or set up ssh connections. Connect the dome laptop to the ethernet, start Chrome and login with your Google account. Once logged in, install the remote desktop extension on your Chrome and click "share this screen". The dome laptop will ask for you to setup a PIN and admin rights. Ask the TA to fill in the password and you are good to go.  Now you can go downstairs and open the remote desktop page on your computer and the dome laptop should show up to connect.  Note that you have to login with the same google id on the dome as well as your computer. 
 
-[Teamviewer Download Selection](https://www.teamviewer.com/en-us/download)
-
-or used on the secondary computer that is supplied. Once set up on that computer (the secondary computer already has the application downloaded), set up the telescope normally with the addition of connecting the Ethernet cable to the computer. For reference, the Ethernet cable is currently coming out of the telescope mount and is white.   
-
-Once that connection is made, find the TeamViewer application and open it. An image similar to the following should appear. 
-![Application_Opening_Window](https://user-images.githubusercontent.com/51422433/67321778-fb258280-f4dd-11e9-9033-115937e886ab.png)
-
-The ID and password will be needed so take a picture, write them down, or memorize them. Continue setup and begin data collection. Go downstairs and start the same application on the secondary computer. The same window will appear. From here, type in the ID to where it says "Partner ID". Click "Connect" and then type in the password. Now, you are all set!
-
-### Important 
-In the case of lost connection, a dialog box will appear explaining that the connection is being attempted. One of the members of the group will have to go ensure the connection of the Ethernet cable until the connection is reestablished. 
 
 ## Radio telescope and interferometer
 
