@@ -12,7 +12,7 @@
 | Feb 23  | _Data Analysis Help Session_ |  |  |  |
 | Feb 28 | _Data Analysis Help Session_ |  |  |  |
 | Mar 2 | _Data Analysis Help Session_ |  |  |  |
-| Mar 7 | **Proposal deadline, 11:59am**     |  |  |  |
+| Mar 7 | **Proposal deadline, 2pm**     |  |  |  |
 | Mar 7 | _Data Analysis Help Session_ |  |  |  |
 | Mar 9 | _Data Analysis Help Session_ |  |  |  |
 | Mar 14+16 | Spring Break |  |  |  |
