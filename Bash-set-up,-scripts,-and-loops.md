@@ -76,3 +76,7 @@ done
 ```
 nohup ./script.sh &
 ```
+If you find that your process still terminates when you log out, enclose the whole command in parentheses:
+```
+(nohup ./script.sh &)
+```
