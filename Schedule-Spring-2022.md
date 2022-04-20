@@ -22,12 +22,12 @@
 | Mar 30 | _Data Analysis Help Session_ |  |  |  |
 | Apr 4 | _Data Analysis Help Session_ |  |  |  |
 | Apr 6  | _Data Analysis Help Session_ |  |  |  |
-| Apr 11  | Instructions: Final Presentations | [Lecture] |  |  |  |
+| Apr 11  | _Data Analysis Help Session_  |  |  |  |
 | Apr 13 | _Data Analysis Help Session_ |  |  |  |
 | Apr 18 | _Data Analysis Help Session_ |  |  |  |
-| Apr 20 | _Data Analysis Help Session_ |  |  |
+| Apr 20 | Instructions: Final Presentations | [Lecture](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |  |  |
 | Apr 25 | _Data Analysis Help Session_ |  |  |  |
 | Apr 27 | _Data Analysis Help Session_ |  |  |  |
-| May 2  | **Final presentations** ||||
+| May 2  | _Data Analysis Help Session_ ||||
 | May 4  | **Final presentations** ||||
 | May 6 | **Last day to hand in lab reports** ||||
