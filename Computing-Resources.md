@@ -16,7 +16,7 @@ The fastest (and recommended) desktop manager on our systems is ``MATE``.  To se
 
 #### Set-up, home and data directories
 
-The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Spring_22/<username>``  (both of these are visible from all machines).
+The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Fall_22/<username>``  (both of these are visible from all machines).
 
 #### Changing your password
 
@@ -35,7 +35,7 @@ The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulca
 We have a large disk to contain your data, which is separate from your ``home`` directory.  The disk space allocated to
 is mounted under
 ```
-/astrolab/Spring_22/username
+/astrolab/Fall_22/username
 ```
 where again you have to replace _username_ with your personal username.  The ``astrolab`` disk is visible from both ``uhura`` and ``vulcan``.
 
