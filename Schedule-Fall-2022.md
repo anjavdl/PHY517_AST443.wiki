@@ -5,8 +5,8 @@
 | Aug 29      | CCDs, FITS files | [Lecture 3] | [Python 1], [Python 2] ||
 | Aug 31       | Statistics 1 | [Lecture 4] | [Tu4] | [HW3, due Sep. 12] |
 | Sep 5       | _Labor Day - no class_ |
-| Sep 7       | Statistics 2, Spectroscopy     | [Lecture 5] | | |
-| Sep 12      | Data Analysis Help Session   | | | [HW4, due Sep. 19]
+| Sep 7       | Statistics 2   | [Lecture 5] | | |
+| Sep 12      | Spectroscopy   | [Lecture 6] | | [HW4, due Sep. 19]
 | Sep 14      | Data Analysis Help Session   | 
 | Sep 19      | Data Analysis Help Session | | [Tu5] |
 | Sep 21      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |  |  |
@@ -15,8 +15,7 @@
 | Oct 3       | Data Analysis Help Session   |  |  |  |
 | Oct 5       | Data Analysis Help Session   |  |  |  |
 | Oct 10      | _Fall Break - no class_        |  |  |  |
-| Oct 11       | **Proposal deadline, 3pm**  <br> Data Analysis Help Session  |  |  |  |
-| Oct 12      | Data Analysis Help Session   |  |  |  |
+| Oct 12       | **Proposal deadline, 2pm**  <br> Data Analysis Help Session  |  |  |  |
 | Oct 17      | Data Analysis Help Session  |  |  |  |
 | Oct 19      | **Time Allocation Committee** |  |  |  |
 | Oct 24      | Data Analysis Help Session |  |  |  |
