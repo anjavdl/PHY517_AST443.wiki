@@ -24,11 +24,11 @@
 | Nov 2       | Data Analysis Help Session |  |  |  |
 | Nov 7       | Data Analysis Help Session |  |  |
 | Nov 9      | Data Analysis Help Session |  |  |  |  |
-| Nov 14      | Data Analysis Help Session |  |  |  |
+| Nov 14      | Instructions: Final Presentations | [Lecture 7]   |  |  |
 | Nov 16      | Data Analysis Help Session |  |  |  |
-| Nov 21      | Instructions: Final Presentations | [Lecture 7]  |  |  |
+| Nov 21      | Data Analysis Help Session |  |  |  |
 | Nov 23      | _Thanksgiving Break - no class_ |  |  |  |
 | Nov 28      | Data Analysis Help Session |  |  |  |
 | Nov 30       | **Final presentations** |  |  |  |
 | Dec 5       | **Final presentations** ||||
-| Dec 7       | **Last day to hand in lab reports** ||||
+| Dec 9       | **Last day to hand in lab reports** ||||
