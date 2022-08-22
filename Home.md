@@ -10,7 +10,7 @@ Office hours: TBD
 
 TAs:  
 - Aaron Mueninghoff (aaron.mueninghoff 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
-- Ben Levine (ben.c.levine 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
+- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
