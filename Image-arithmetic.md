@@ -1,6 +1,6 @@
 Processing astronomical images requires a number of arithmetic steps such as subtracting one image from another, taking the mean (or the median) of a series of images, determining the mean pixel count value, etc.  In operations on more than one image, the operation is usually defined on a per-pixel basis, i.e. taking the difference between two images means to return the difference in counts for every pixel.
 
-Many software packages exist for these kind of tasks.  We introduce three methods in the course: python, pyraf, and ftools.  Python is the most versatile, since it relies on reading the image data into numpy arrays, but requires the most programming of the three.  Pyraf and ftools are conceptually simpler, but limited to certain operations.  However, they are much easier to call e.g. for moderate numbers of images.  In particular, ftools can be called directly from a Linux / Unix command line.
+Many software packages exist for these kind of tasks.  We introduce three methods in the course: python, ~~pyraf~~, and ftools.  Python is the most versatile, since it relies on reading the image data into numpy arrays, but requires the most programming of the three.  Pyraf and ftools are conceptually simpler, but limited to certain operations.  However, they are much easier to call e.g. for moderate numbers of images.  In particular, ftools can be called directly from a Linux / Unix command line.
 
 ### Python
 
@@ -8,7 +8,7 @@ With the ``astropy`` and ``numpy`` packages, ``python`` is extremely versatile f
 
 ### FTOOLS
 
-HEASARC provides a lot of utilities for manipulating FITS images and tables:  
+HEASARC provides a lot of basic utilities for manipulating FITS images and tables:  
 https://heasarc.gsfc.nasa.gov/ftools/ftools_menu.html  
 https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/heatools.html  
 Here we will mainly use [ftpixcalc](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftpixcalc.html) and [ftstat](https://heasarc.gsfc.nasa.gov/lheasoft/ftools/headas/ftstat.html).
