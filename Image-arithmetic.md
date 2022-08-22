@@ -4,7 +4,7 @@ Many software packages exist for these kind of tasks.  We introduce three method
 
 ### Python
 
-See the [FITS files in python](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) tutorial.
+With the ``astropy`` and ``numpy`` packages, ``python`` is extremely versatile for working with astronomical images. See the [FITS files in python](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) tutorial.
 
 ### FTOOLS
 
