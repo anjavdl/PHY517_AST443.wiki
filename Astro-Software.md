@@ -23,7 +23,7 @@ http://www.grymoire.com/Unix/Sed.html
 
 Python is becoming ubiquitous in astronomy (and many other fields!).  Many astro packages have been written for, or ported to, python.  The easiest way to install python is via the anaconda platform:  
 https://www.continuum.io/downloads  
-The python package [astropy](https://www.astropy.org/) contains many functions useful for astronomy, and is included in anaconda by default.  If you are using a different platform, make sure to install astropy.  
+The python package [astropy](https://www.astropy.org/) contains many functions useful for astronomy, including working with astronomical images in fits format, and is included in anaconda by default.  If you are using a different platform, make sure to install astropy.  
 A helpful feature of python is that a lot of documentation is available on the web.
 
 ### github
