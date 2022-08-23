@@ -1,6 +1,6 @@
 | Date        | Topics                      | Slides | Tutorials | Homework |
 | ----------- | --------------------------- | ------ | --------- | -------- |
-| Aug 22      | Intro, Coordinate Systems  |[Lecture 0], [Lecture 1] | | [HW1, due Aug 24]
+| Aug 22      | Intro, Coordinate Systems  |[Lecture 0](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture0.pdf), [Lecture 1](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture1.pdf) | | [HW1, due Aug 24](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework1.pdf)
 | Aug 24      | Time, Magnitudes, Atmosphere, Telescopes | [Lecture 2] | [Tu1] | [HW2, due Aug 31]
 | Aug 29      | CCDs, FITS files | [Lecture 3] | [Python 1], [Python 2] ||
 | Aug 31       | Statistics 1 | [Lecture 4] | [Tu4] | [HW3, due Sep. 12] |
