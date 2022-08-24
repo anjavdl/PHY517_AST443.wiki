@@ -6,11 +6,11 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 
 Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453)  
 
-Office hours: TBD
+Office hours: Wed 10-11am
 
 TAs:  
-- Aaron Mueninghoff (aaron.mueninghoff 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
-- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
+- Aaron Mueninghoff (aaron.mueninghoff 'at' stonybrook.edu), office hours Mo 12-1pm and Th 12-1pm, ESS 457A or by appointment
+- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours Tu 12-1pm and Fr 1-2pm, ESS 457A or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
