@@ -28,7 +28,7 @@ We use an SBIG ST402ME camera for the spectroscopic observations (it is much lig
 [ST402ME manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/operating_manual_for_st-402__1603__and_3200.pdf)  
 There is a separate AutoGuider camera, the Orion StarShoot, which can be used with the DADOS spectrograph:  
 [Orion StarShoot manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/Orion_StarShoot_Autoguider.pdf)  
-The AutoGuider is used with the software [PHD2 Guiding](https://openphdguiding.org/).
+The AutoGuider is used with the software [PHD2 Guiding](https://openphdguiding.org/).  [Here](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/PhDGuide_steps.pdf) is a quick-start guide for our set-up.
 
 ## Remote Observing using Google Chrome Remote desktop
 
