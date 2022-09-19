@@ -32,11 +32,15 @@ Describe how you acquired your data, and describe them.  You need to include the
 
 ### "Data Analysis" / "Data Reduction"
 
-Describe how you analyzed the original data, in detail.  E.g. state how you processed and applied the calibration data (note that "applying" the flat-field is too vague), your steps for astrometric calibration, running Source extractor and concatenating the lightcurve.  Make sure to include pertinent figures that support the description, e.g. an image with the target star and reference stars labeled (and including a compass and scale bar), an image that illustrates your choice of photometric aperture.
+Describe how you analyzed the original data, in detail.  E.g. state how you processed and applied the calibration data (note that "applying" the flat-field is too vague), your steps for astrometric calibration, running Source extractor, concatenating the lightcurve and correcting for atmospheric variability with the reference stars.  Make sure to include pertinent figures that support the description, e.g. an image with the target star and reference stars labeled (and including a compass and scale bar), an image that illustrates your choice of photometric aperture, the lightcurves of the reference stars, and the calibrated lightcurve of the target star.
 
 ### "Results" -- note that there can be several (sub-)sections, e.g. "Transit Depth", "Transit Duration and Timing"
 
-Describe your science measurements on the derived data, and the results.  Do **NOT** split up things unnecessarily into the analysis vs. results section, but rather make sure to keep a red thread.  Example:  when describing your measurement of the transit depth, the measurement process (starting from the measured lightcurve), the result, and the comparison to the literature should all be within the same (sub-)section.
+Describe your science measurements on the derived data (here, the lightcurve), and the results.  Where available, state how your results compare to the literature.  Do **NOT** split up things unnecessarily into the analysis vs. results section, but rather make sure to keep a red thread.  Example:  when describing your measurement of the transit depth, the measurement process (starting from the measured lightcurve), the result, and the comparison to the literature should all be within the same (sub-)section.
+
+### "Summary" / "Discussion" / "Conclusion"  (or mix & match!)
+
+
 
 
 
