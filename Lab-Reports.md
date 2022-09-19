@@ -25,3 +25,7 @@ The introduction is the place where you need to describe the background and the 
 ### Target selection
 
 Can be its own section, or part of the introduction.
+
+### Section:  "Data" / "Observation"
+
+Describe how you acquired your data, and describe them.  You need to include the observatory name, the date of the observations, general conditions (clouds, moon), and any issues that you encountered (e.g. a focus shift).  You also need to include a table that summarizes your data.
