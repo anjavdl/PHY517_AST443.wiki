@@ -40,7 +40,17 @@ Describe your science measurements on the derived data (here, the lightcurve), a
 
 ### "Summary" / "Discussion" / "Conclusion"  (or mix & match!)
 
+In the last paragraph, briefly summarize what you did, and your results (include the measured values and uncertainties).  (Re-)state how they compare to the literature.  Discuss any issues that you encountered, and how they might have affected your results.
 
+### References
+
+Make sure to use [BiBTeX](https://github.com/anjavdl/PHY517_AST443/wiki/LaTeX) to manage your citations; it will automatically produce the References section.
+
+### Appendix
+
+Extra stuff goes here.
+
+# Notebook-style lab reports
 
 
 
