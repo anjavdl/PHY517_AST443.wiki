@@ -67,5 +67,9 @@ The report will be composed of many small sub-sections. The structure should be 
 - A code box which does what you just described, and outputs (a) plot(s), number or other deliverable.
 - A markdown box which summarizes the result (remember to use the correct number of scientific digits!) and places it into context (e.g. comparison to literature).
 
+# General guidance
 
+- [How to write and develop your astronomy research paper](https://arxiv.org/abs/2110.05503)
+- [AAS Style Guide](https://journals.aas.org/aas-style-guide/)
+- [LSST DESC Style Guide](https://github.com/LSSTDESC/Style_Guide/raw/compiled/Style_Guide.pdf)
 
