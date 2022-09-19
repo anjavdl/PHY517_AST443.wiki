@@ -8,8 +8,12 @@ Paper-style lab reports have to be written in [Latex](https://github.com/anjavdl
 
 ### Title
 
-Titles need to be descriptive.  "Lab 2 report" is not descriptive, state what you actually did.  E.g. for Lab 2, the title should contain the words "exoplanet", "transit" and the name of the star / planet.
+Titles need to be descriptive.  "Lab 2 report" is not descriptive, state what you actually did.  E.g. for Lab 2, the title should contain the words "exoplanet", "transit" and the name of the target.
 
 ### Author List
 
-Remember to use SBU IDs only for anonymous reports.  List your ID first, then those of your co-author(s).  Make sure to add your affiliations; ours is:  Department of Physics and Astronomy, Stony Brook University, Stony Brook University, Stony Brook, NY 11794, USA
+Remember to use SBU IDs only for anonymous reports.  List your ID first, then those of your co-author(s).  Make sure to add your affiliations; ours is:    Department of Physics and Astronomy, Stony Brook University, Stony Brook University, Stony Brook, NY 11794, USA
+
+### Abstract
+
+The abstract is your "30 second elevator speech" to somebody with a similar physics/astronomy background as yourself.  It is *NOT* the introduction.  Make sure to include pertinent information about what you did (e.g. again "exoplanet", "transit" and the name of the target, as well as observatory name, date of observations, and the filter used), about the results (e.g. the results for the measured transit depth, with uncertainty, as well as results on the duration and timing), and a statement whether these agree with expectations / results in the literature.
