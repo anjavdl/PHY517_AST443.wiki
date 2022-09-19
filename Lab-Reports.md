@@ -26,8 +26,18 @@ The introduction is the place where you need to describe the background and the 
 
 Can be its own section, or part of the introduction.
 
-### Section:  "Data" / "Observation"
+### Section:  "Data" / "Observations"
 
 Describe how you acquired your data, and describe them.  You need to include the observatory name, the date of the observations, general conditions (clouds, moon), and any issues that you encountered (e.g. a focus shift).  You generally also should include a table of observations that summarizes the data that you acquired.  It should state e.g. the number of exposures, the exposure time, the filter, whether auto-dark was on or off.  It is a good idea to include the calibration data here, as well.  (Remember that table captions go on top of a table, not below.)
+
+### "Data Analysis" / "Data Reduction"
+
+Describe how you analyzed the original data, in detail.  E.g. state how you processed and applied the calibration data (note that "applying" the flat-field is too vague), your steps for astrometric calibration, running Source extractor and concatenating the lightcurve.  Make sure to include pertinent figures that support the description, e.g. an image with the target star and reference stars labeled (and including a compass and scale bar), an image that illustrates your choice of photometric aperture.
+
+### "Results" -- note that there can be several (sub-)sections, e.g. "Transit Depth", "Transit Duration and Timing"
+
+Describe your science measurements on the derived data, and the results.  Do **NOT** split up things unnecessarily into the analysis vs. results section, but rather make sure to keep a red thread.  Example:  when describing your measurement of the transit depth, the measurement process (starting from the measured lightcurve), the result, and the comparison to the literature should all be within the same (sub-)section.
+
+
 
 
