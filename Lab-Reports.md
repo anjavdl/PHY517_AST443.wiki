@@ -69,6 +69,12 @@ The report will be composed of many small sub-sections. The structure should be 
 
 # General guidance
 
+- Make sure to understand your analysis.  It’s obvious when you don’t, and we will take points off.
+- Your paper has to contain all of the information necessary to reproduce your analysis and your results.
+- Write your report like a scientific paper: every sentence has to be precise and meaningful. Be concise in your language, don't use too much fluff.  Write in proper English.
+
+# Resources
+
 - [How to write and develop your astronomy research paper](https://arxiv.org/abs/2110.05503)
 - [AAS Style Guide](https://journals.aas.org/aas-style-guide/)
 - [LSST DESC Style Guide](https://github.com/LSSTDESC/Style_Guide/raw/compiled/Style_Guide.pdf)
