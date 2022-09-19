@@ -2,7 +2,7 @@ Lab reports are to be written in the style of a scientific journal article (Labs
 
 For both types of reports, the aim it to provide a _complete_ description of your work.  I.e. somebody who reads the report should be able to understand exactly _what_ you did, and _why_ you dit it, and - if you handed them your data - implement the same analysis steps and arrive at the same results.
 
-Please send the report as pdf file *by e-mail* to the instructor (only).  Name the report as ``123456789_LabX_123456788_123456787.pdf``, replacing ``12345678?`` with your SBU ID, and your co-author's SBU ID, and the ``X`` with the Lab number.
+Please send the report as pdf file *by e-mail* to the instructor (only).  Name the report as ``123456789_LabX_123456788_123456787.pdf``, replacing ``12345678?`` with your SBU ID, resp. your co-author's SBU ID, and the ``X`` with the Lab number.
 
 # Paper-style lab reports
 
@@ -56,6 +56,13 @@ Note: you are encouraged to submit your code (e.g. in a notebook) along with you
 
 # Notebook-style lab reports
 
+Notebook-style reports should be written in the style of a tutorial, e.g. imagine you are instructing another student on how to work with the data in the lab.  Note that we do **NOT** want to read your code (though we might need to in case your description is unclear).
 
+Title and author list are as for a paper-style report.
+
+A notebook-style report does not need an abstract or introduction (though you're welcome to add them if you want).
+
+For each (sub)-section of the report, the structure should be as following:
+- A markdown box which discusses what the goal of this section is, and how you are going to achieve this.  
 
 
