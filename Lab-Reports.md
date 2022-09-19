@@ -2,6 +2,8 @@ Lab reports are to be written in the style of a scientific journal article (Labs
 
 For both types of reports, the aim it to provide a _complete_ description of your work.  I.e. somebody who reads the report should be able to understand exactly _what_ you did, and _why_ you dit it, and - if you handed them your data - implement the same analysis steps and arrive at the same results.
 
+Please send the report as pdf file *by e-mail* to the instructor (only).  Name the report as ``123456789_LabX_123456788_123456787.pdf``, replacing ``12345678?`` with your SBU ID, and your co-author's SBU ID, and the ``X`` with the Lab number.
+
 # Paper-style lab reports
 
 Paper-style lab reports have to be written in [Latex](https://github.com/anjavdl/PHY517_AST443/wiki/LaTeX) with the AASTeX template. The structure should be as follows (with examples referring to the Exoplanet Transit Lab):
@@ -49,6 +51,8 @@ Make sure to use [BiBTeX](https://github.com/anjavdl/PHY517_AST443/wiki/LaTeX) t
 ### Appendix
 
 Extra stuff goes here.
+
+Note: you are encouraged to submit your code (e.g. in a notebook) along with your lab report.
 
 # Notebook-style lab reports
 
