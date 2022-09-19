@@ -16,4 +16,12 @@ Remember to use SBU IDs only for anonymous reports.  List your ID first, then th
 
 ### Abstract
 
-The abstract is your "30 second elevator speech" to somebody with a similar physics/astronomy background as yourself.  It is *NOT* the introduction.  Make sure to include pertinent information about what you did (e.g. again "exoplanet", "transit" and the name of the target, as well as observatory name, date of observations, and the filter used), about the results (e.g. the results for the measured transit depth, with uncertainty, as well as results on the duration and timing), and a statement whether these agree with expectations / results in the literature.
+The abstract is your "30 second elevator speech" to somebody with a similar physics/astronomy background as yourself.  It is **NOT** the introduction.  Make sure to include pertinent information about what you did (e.g. again "exoplanet", "transit" and the name of the target, as well as observatory name, date of observations, and the filter used), about the results (e.g. the results for the measured transit depth, with uncertainty, as well as results on the duration and timing), and a statement whether these agree with expectations / results in the literature.
+
+### Introduction
+
+The introduction is the place where you need to describe the background and the motivation for you measurement, and a brief preview of your work.  Start with the big picture (e.g. what are exoplanets?  Why are they interesting?).  Briefly describe what is known about your target.  State what you are planning to do in the lab / report, e.g. confirm the predicted transit, measure the transit depth (+planet radius), as well as its timing.  The last paragraph of the introduction is a brief outline of the paper, e.g. "In Section 2, we ..."
+
+### Target selection
+
+Can be its own section, or part of the introduction.
