@@ -28,4 +28,6 @@ Can be its own section, or part of the introduction.
 
 ### Section:  "Data" / "Observation"
 
-Describe how you acquired your data, and describe them.  You need to include the observatory name, the date of the observations, general conditions (clouds, moon), and any issues that you encountered (e.g. a focus shift).  You also need to include a table that summarizes your data.
+Describe how you acquired your data, and describe them.  You need to include the observatory name, the date of the observations, general conditions (clouds, moon), and any issues that you encountered (e.g. a focus shift).  You generally also should include a table of observations that summarizes the data that you acquired.  It should state e.g. the number of exposures, the exposure time, the filter, whether auto-dark was on or off.  It is a good idea to include the calibration data here, as well.  (Remember that table captions go on top of a table, not below.)
+
+
