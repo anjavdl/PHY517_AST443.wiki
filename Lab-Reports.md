@@ -62,7 +62,10 @@ Title and author list are as for a paper-style report.
 
 A notebook-style report does not need an abstract or introduction (though you're welcome to add them if you want).
 
-For each (sub)-section of the report, the structure should be as following:
-- A markdown box which discusses what the goal of this section is, and how you are going to achieve this.  
+The report will be composed of many small sub-sections. The structure should be as following:
+- A markdown box which discusses what the goal of this subsection is, and how you are going to achieve this.  If the lab has subsection labels, please make sure to include the number (e.g. 4.1, part 1.).  Summarize the task at hand, and state _how_ you are going to do this. E.g. this is where you would state what the read noise is, and how you are going to measure read noise.
+- A code box which does what you just described, and outputs (a) plot(s), number or other deliverable.
+- A markdown box 
+
 
 
