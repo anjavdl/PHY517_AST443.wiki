@@ -7,7 +7,7 @@
 Labs and Write-Ups
 <!--* [Guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Guidelines:-Labs-and-Write-ups)
 * [How to write a decent lab report](https://docs.google.com/presentation/d/1mqEk5umyDLM_u7MXczpy8UNWoCAEtyeUzJ2n5KuENDY/edit?usp=sharing)-->
-* [Lab reports](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-Reports)
+* [Lab report guidelines](https://github.com/anjavdl/PHY517_AST443/wiki/Lab-Reports)
 * [Observing Equipment](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Equipment)
 * [Observing Calendar](https://github.com/anjavdl/PHY517_AST443/wiki/Observing-Calendar)
 * [Lab 1: CCDs](https://github.com/anjavdl/PHY517_AST443/wiki/CCD-Lab)
