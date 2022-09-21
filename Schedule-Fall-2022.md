@@ -9,8 +9,8 @@
 | Sep 12      | Data Analysis Help Session  | |
 | Sep 14      | Spectroscopy   | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture6.pdf) | [Tu5](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf)   | 
 | Sep 19      | Data Analysis Help Session | |  |
-| Sep 21      | Instructions: Proposal Writing | [Lecture 6], [wiki link] |  |  |
-| Sep 26      | Data Analysis Help Session   |  |  |  |
+| Sep 21      | Data Analysis Help Session |  |  |
+| Sep 26      | Instructions: Proposal Writing | [Lecture 6], [wiki link]   |  |  |  |
 | Sep 28      | Data Analysis Help Session   |  |  |  |
 | Oct 3       | Data Analysis Help Session   |  |  |  |
 | Oct 5       | Data Analysis Help Session   |  |  |  |
