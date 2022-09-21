@@ -67,6 +67,8 @@ The report will be composed of many small sub-sections. The structure should be 
 - A code box which does what you just described, and outputs (a) plot(s), number or other deliverable.
 - A markdown box which summarizes the result (remember to use the correct number of scientific digits!) and places it into context (e.g. comparison to literature).
 
+Note that notebook-style reports have to be submitted as pdfs.  One way of creating a pdf from the notebook is the "Print Preview" menu.  Make sure that the pdf is complete, and none of your boxes got cut off!
+
 # General guidance
 
 - Make sure to understand your analysis.  It’s obvious when you don’t, and we will take points off.
