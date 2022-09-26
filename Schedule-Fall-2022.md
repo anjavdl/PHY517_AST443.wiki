@@ -10,7 +10,7 @@
 | Sep 14      | Spectroscopy   | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture6.pdf) | [Tu5](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf)   | 
 | Sep 19      | Data Analysis Help Session | |  |
 | Sep 21      | Data Analysis Help Session |  |  |
-| Sep 26      | Instructions: Proposal Writing | [Lecture 6], [wiki link]   |  |  |  |
+| Sep 26      | Instructions: Proposal Writing | [Lecture 6](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf), [wiki link](https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal)   |  |  |  |
 | Sep 28      | Data Analysis Help Session   |  |  |  |
 | Oct 3       | Data Analysis Help Session   |  |  |  |
 | Oct 5       | Data Analysis Help Session   |  |  |  |
