@@ -21,7 +21,7 @@
 [Telescope Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
 [Spectrograph Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
 [Spectrograph Manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/dados_spectrograph_manual.pdf)  
-[CCDSoft Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)
+[CCDSoft Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)  
 [AutoGuider Quick-Start](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/PhDGuide_steps.pdf)
 
 ### Reference arc lamp spectra:
