@@ -1,16 +1,16 @@
 ## General Information
 
-Class time and place:  MoWe 2:40 - 5:30pm, ESS 450
+Class time and place:  MoWe 3:30 - 6:20pm, ESS 450
 
 Credits: 3 (PHY 517) or 4 (AST 443)  
 
 Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453)  
 
-Office hours: Wed 9:30-10:30am
+Office hours: TBD or by appointment
 
 TAs:  
-- Aaron Mueninghoff (aaron.mueninghoff 'at' stonybrook.edu), office hours Mo 12-1pm and Th 12-1pm, ESS 457A or by appointment
-- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours Tu 12-1pm and Fr 1-2pm, ESS 457A or by appointment
+- Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
+- Ivy Huang (ivy.m.huang 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
@@ -21,7 +21,7 @@ Prerequisites: AST203 (Astronomy), PHY277 (Computation for Physics and Astronomy
 
 ***
 
-Class times will be scheduled either as lectures, tutorials, or data analysis help sessions, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the labs need to be scheduled with the TAs. Lab 1 is to be completed during day-time, independent of the weather.  For Labs 2, 3, and 4, expect to schedule 3 night-time observing sessions each - you need to be flexible for the weather!
+Class times will be scheduled either as lectures, tutorials, or data analysis help sessions, i.e. the possibility to work on the data analysis in the presence of the instructor / the TAs.  **In addition**, the labs need to be scheduled with the TAs. Lab 1 is to be completed during day-time, independent of the weather.  For Labs 2 and 3, expect to schedule 3 night-time observing sessions each - you need to be flexible for the weather!
 
 ***
 
