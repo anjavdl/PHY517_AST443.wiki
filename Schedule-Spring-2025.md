@@ -29,4 +29,4 @@
 | Apr 28      | Data Analysis Help Session |  |  |  |
 | May 5      | Data Analysis Help Session |  |  |  |
 | May 7       | **Final presentations** |  |  |  |
-| Dec 9       | **Last day to hand in lab reports** ||||
+| May 9       | **Last day to hand in lab reports** ||||
