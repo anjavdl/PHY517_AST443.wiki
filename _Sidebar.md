@@ -1,6 +1,6 @@
 [General Information](https://github.com/anjavdl/PHY517_AST443/wiki)
 * [Syllabus](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/syllabus.pdf)
-* [**Schedule w/ links to slides, HW, etc.**](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule-Fall-2022)
+* [**Schedule w/ links to slides, HW, etc.**](https://github.com/anjavdl/PHY517_AST443/wiki/Schedule-Spring-2025)
 * [Grading](https://github.com/anjavdl/PHY517_AST443/wiki/Grading)
 * [Academic Policies](https://github.com/anjavdl/PHY517_AST443/wiki/Academic-Policies)
 
