@@ -1,6 +1,6 @@
 ## The Astro Student Computing Lab
 
-Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  Three of these computers have special roles:   ``uhura`` and ``vulcan`` are the two (relatively powerful) machines on which all the astronomy software is installed - these are the computers on which you are encouraged to run your data analysis scripts, especially those working on the raw image files.  ``kirk`` is the central server.   Note that none of these three is physically accessible.  All the other machines (``spock``, etc.) are mainly there to let you log onto  ``uhura`` / ``vulcan`` / ``kirk`` remotely; but you can choose to use your own laptop to do so instead (see instructions below).  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.
+Data analysis sessions and tutorials will take place in the Astro Computing Lab in ESS.  You will receive an envelope with your username and password to these computers at the beginning of the course.  The machines should have all needed astronomy software installed (except python, which for which you can find installation instructions [here](https://github.com/anjavdl/PHY517_AST443/wiki/Python)).  In addition, ``kirk`` is the central server. Note that this machine is not physically accessible. You can also choose to use your own laptop to do so instead (see instructions below).  There are enough computers so that every group can use one, but not enough for all students, so please bring your laptop if you have one.
 
 The computers in the Astro Computing Lab all run Linux, with which you should be familiar from PHY 277.  If you are a bit rusty on your Linux command line skills, you may find a "cheat sheet" such as [this one](https://image.isu.pub/090512182655-0429aa8f37f546af9770298480657ef3/jpg/page_1.jpg) useful.
 
@@ -16,7 +16,7 @@ The fastest (and recommended) desktop manager on our systems is ``MATE``.  To se
 
 #### Set-up, home and data directories
 
-The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Fall_22/<username>``  (both of these are visible from all machines).
+The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  
 
 #### Changing your password
 
@@ -26,24 +26,19 @@ ssh username@kirk.astro.sunysb.edu
 ```
 replacing _username_ with your personal username. Use the ``passwd`` command.  **Make sure to select a complex password and to keep it password safe!**  Our computers are under constant attack from outside - please do not make the system vulnerable.  
 
-#### Data computers
-
-The two most powerful machines in the Astro Computing Lab, ``uhura`` and ``vulcan``, have been set up with all of the required software.  You can work on them by logging in remotely, e.g. from one of the other computers in the lab, or your own laptop (see below). 
-
 #### Where to put your data
 
-We have a large disk to contain your data, which is separate from your ``home`` directory.  The disk space allocated to
-is mounted under
+Each computer has a large disk to contain your data, mounted under
 ```
-/astrolab/Fall_22/username
+/astrolab/Spring_25/username
 ```
-where again you have to replace _username_ with your personal username.  
+where again you have to replace _username_ with your personal username.  Note that these disks are not cross-mounted, i.e. they are not visible from the other machines.
 
 **Also make sure to back-up your data, and your scripts(!), somewhere else, e.g. your google drive!**
 
 ### Remote log-ins
 
-You can use your own laptop to remotely access (via ``ssh``) the computers in the lab (you will want to log into ``uhura`` or ``vulcan`` directly), or one of the computers in the lab to log onto ``uhura`` / ``vulcan`` / ``kirk``, etc.  The instructions depend somewhat on your operating system (the computers in the lab all run Linux):
+You can use your own laptop to remotely access (via ``ssh``) the computers in the lab, or one of the computers in the lab to log onto another machine.  The instructions depend somewhat on your operating system (the computers in the lab all run Linux):
 
 #### Linux
 
@@ -67,7 +62,7 @@ See below.
 
 ## Your own laptop
 
-You can use your own laptop to log into ``uhura`` and ``vulcan``, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
+You can use your own laptop to log into a machine in the lab, see above.  In addition, all of the software required for class is freely available.  If you are running Linux or Mac OS X, you should be able to install it on your own laptop / computer.   For Windows, see below.
 
 
 ## _Help! I'm on Windows..._
