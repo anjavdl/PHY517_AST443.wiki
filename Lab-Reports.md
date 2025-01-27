@@ -1,4 +1,4 @@
-Lab reports are to be written in the style of a scientific journal article (Labs 2 and 4), or as a jupyter notebook (Labs 1 and 3).  Each student has to hand in their own lab report.  Code and plots can be the same within a lab group; however, the description has to be entirely your own.
+Lab reports are to be written in the style of a scientific journal article (Labs 2 and 3), or as a jupyter notebook (Lab 1).  Each student has to hand in their own lab report.  Code and plots can be the same within a lab group; however, the description has to be entirely your own.
 
 For both types of reports, the aim it to provide a _complete_ description of your work.  I.e. somebody who reads the report should be able to understand exactly _what_ you did, and _why_ you dit it, and - if you handed them your data - implement the same analysis steps and arrive at the same results.
 
@@ -43,6 +43,12 @@ Describe your science measurements on the derived data (here, the lightcurve), a
 ### "Summary" / "Discussion" / "Conclusion"  (or mix & match!)
 
 In the last paragraph, briefly summarize what you did, and your results (include the measured values and uncertainties).  (Re-)state how they compare to the literature.  Discuss any issues that you encountered, and how they might have affected your results.
+
+### Acknowledgements
+
+Briefly acknowledge the people, and tools, that helped with this project, e.g. the TAs. :-)  This section needs to include:
+* A paragraph on the use of AI tools (e.g. ChatGPT) - which tools, what they were used for, how the answers / output were validated and whether they were correct, and an overall assessment of the usefulness of the tool.
+* A list of the software packages used, including journal references and/or links.
 
 ### References
 
