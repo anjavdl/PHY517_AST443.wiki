@@ -15,13 +15,13 @@ There are a number of ways of working with python, in particular:
 4. through [Google Colab](https://research.google.com/colaboratory/) notebooks
 
 #### Shell mode
-In shell mode, you simply type the command ``python`` or ``python3`` into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal
-will show ``>>>``, which means you can now type in python commands and the interpreter will execute those commands.  Note that on the Computing Lab machines, ``python`` invokes python2.7, so you need to call ``python3`` to get python3.
+In shell mode, you simply type the command ``python``into a terminal, which will print some details about the version of python you have installed, the date, and the commands for how to get help, credits, and licensing information. The terminal
+will show ``>>>``, which means you can now type in python commands and the interpreter will execute those commands.
 
 #### Python programs / script
-The second way to use python is in script mode. You write a text file containing all of the python
-commands you want python to execute, in the order that you want them done. After you save this file,
-which is called a script, you type python into a terminal with your script filename as the first argument,
+The second way to use python is in script mode. You write a text file containing all of the python
+commands you want python to execute, in the order that you want them done. After you save this file,
+which is called a script, you type python into a terminal with your script filename as the first argument,
 and the python interpreter reads the script and executes it line by line.  An example is the [rdj2aau.py](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/rdj2aau.py) script that you can use to convert a list of RA, Dec, JD to azimuth, altitude, and UT date.  In this case it takes two additional filenames for the input and output files:
 ```
 python rdj2aau.py in.txt out.txt
@@ -40,14 +40,34 @@ Data file for python tutorial: [test_data.txt](https://github.com/anjavdl/PHY517
 [Python notebook](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb) on reading FITS files, numpy, plotting histograms.   
 Fits files: [00000025.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000025.BIAS.FIT) , [00000026.BIAS.FIT](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/00000026.BIAS.FIT)
 
-Older tutorials in python 2.7:
-[Python primer](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf), [notebook](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)
+<!--Older tutorials in python 2.7:
+[Python primer](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/python_primer.pdf), [notebook](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/python_tutorial/Astro_Lab_Python_Tutorial.ipynb)-->
 
 ### Installing python on your laptop
 
 Python is available for all common operating systems.  The easiest way to install it is through [anaconda](https://docs.continuum.io/anaconda/).  Anaconda includes all the packages needed for this lab, in particular numpy and astropy.  Anaconda does take up significant disk space, so instead you could install miniconda along with the packages you need.
 
 ### Python on the Astro Computing Cluster
+Python runs on the machines in the cluster, but you need to add a few packages.  You can do this with pip install:
+  ```
+  pip install matplotlib
+  pip install scipy
+  pip install astropy
+  ```
+Alternatively, you can install your own python version via miniconda (or anaconda), see e.g. [these instructions](https://www.youtube.com/watch?v=3RFLMLoNeLM)).
+
+To test your installation start python with the command
+   ``python``
+  on a bash shell. Once in the python interpreter execute the following commands to test the installation:
+  ```
+  import numpy as np
+  import scipy as sp
+  import matplotlib.pyplot as plt
+  import astropy as ap
+  ```
+If these modules load without (major) errors you have completed the installation.
+
+<!--
 By default, ``python`` on uhura starts ``python2.7``.  To get the latest ``python3``, along with the latest versions of ``astropy``, ``numpy``, ``scipy`` and ``matplotlib``, you should install in your own copy of ``python3`` through ``miniconda`` as follows ([video version of these instructions](https://www.youtube.com/watch?v=3RFLMLoNeLM)):
 
 1. Download Miniconda Linux 64 bit installer for linux from  [https://docs.conda.io/en/latest/miniconda.html#linux-installers](https://docs.conda.io/en/latest/miniconda.html#linux-installers).   
@@ -69,8 +89,9 @@ By default, ``python`` on uhura starts ``python2.7``.  To get the latest ``pytho
   import astropy as ap
   ```
 If these modules load without error you have completed the installation. These six steps will have successfully set up astropy and other required packages for you on uhura. If you wish to access these packages from other machines then copy your .bashrc file from uhura to the other Astronomy Computing Facility machines.  
+-->
 
-Note that it running ``jupyter`` remotely with window-formatting is prohibitively slow.  However, we have a work-around to use your laptop's browser to work with a ``jupyter`` notebook running on a lab machine (e.g. uhura); see [here](https://github.com/anjavdl/PHY517_AST443/wiki/jupyter). 
+Note that running ``jupyter`` remotely on the lab computers with window-formatting is prohibitively slow.  However, we have a work-around to use your laptop's browser to work with a ``jupyter`` notebook running on a lab machine; see [here](https://github.com/anjavdl/PHY517_AST443/wiki/jupyter). 
 
 ### Other python resources
 Excellent tutorials and resources are available on the webpage for [Prof. Zingale's python class](http://bender.astro.sunysb.edu/classes/python-science/).
