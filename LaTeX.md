@@ -12,7 +12,7 @@ These are installed on the computers in the Astro Computing Lab.
 
 ### An example
 
-An example LaTeX document is [example.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/example.tex) in this repository, along with [references.bib](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/references.bib) as example references file.  You will also need [sofi_composite_2_crop.jpg](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sofi_composite_2_crop.jpg) and [aastex631.cls](https://github.com/anjavdl/PHY517_AST443/blob/main/documents/aastex631.cls) to compile without errors.  
+An example LaTeX document is [example.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/example.tex) in this repository, along with [references.bib](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/references.bib) as example references file.  You will also need [sofi_composite_2_crop.jpg](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sofi_composite_2_crop.jpg) and [aastex631.cls](https://journals.aas.org/wp-content/uploads/2021/02/aastex631.cls) to compile without errors.  
 
 ### Running locally
 
