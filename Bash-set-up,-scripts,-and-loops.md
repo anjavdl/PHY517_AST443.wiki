@@ -9,7 +9,7 @@ You need to tell your bash environment where the various executables (and other 
 ```
 export PATH=$PATH:~/.local/bin
 export PATH=$PATH:/usr/local/astrometry/bin
-export PATH=$PATH:/usr/local/topcat/bin
+export PATH=$PATH:/usr/local/topcat
 ```
 <!-- export PATH=/usr/local/conda27/conda27/bin:$PATH
 export PATH=$PATH:/usr/local/ds9/saods9/bin
