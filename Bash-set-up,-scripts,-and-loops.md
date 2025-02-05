@@ -10,17 +10,18 @@ You need to tell your bash environment where the various executables (and other 
 export PATH=$PATH:~/.local/bin
 export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/topcat
+export PATH=$PATH:/usr/local/ftools/heasoft-6.34/heatools/x86_64-pc-linux-gnu-libc2.34/bin
+
+export HEADAS=/usr/local/ftools/heasoft-6.34/ftools/x86_64-pc-linux-gnu-libc2.34
+. $HEADAS/BUILD_DIR/headas-init.sh
 ```
 <!-- export PATH=/usr/local/conda27/conda27/bin:$PATH
 export PATH=$PATH:/usr/local/ds9/saods9/bin
 export PATH=$PATH:/usr/local/topcat/bin
 export PATH=$PATH:/usr/local/sextractor/bin
-export PATH=$PATH:/usr/local/dfits/bin
+export PATH=$PATH:/usr/local/dfits/bin-->
 
-export HEADAS=/usr/local/heasarc/heasoft-6.22/x86_64-unknown-linux-gnu-libc2.17
-. $HEADAS/headas-init.sh
-
-export TEXINPUTS=.:/usr/local/latex/aastex_611/:$TEXINPUTS -->
+<!--export TEXINPUTS=.:/usr/local/latex/aastex_611/:$TEXINPUTS -->
 
 After you have done this, type ``. ${HOME}/.bashrc`` (on the command line) for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
 
