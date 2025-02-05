@@ -24,6 +24,11 @@ Exceptions to the late penalties are "delay days". Everybody starts out with 7 "
 
 The deadlines for proposals and final presentations are strict; no credit will be given for work handed in after the deadline.
 
+### Blind grading
+
+Lab reports, homeworks, and the proposal will be graded blindly.  Therefore, label your submissions *only with your SBU ID, not your name*.  The homeworks should be submitted as a single (pdf) file, named `123456789_HWX.pdf`, replacing `123456789` with your SBU ID and `X` with the homework number.  
+Lab reports should be named `123456789_LabX_123456788_123456787.pdf`, replacing `12345678?` with your SBU ID, resp. your co-author's SBU ID, and the `X` with the Lab number.
+
 ### Absences
 
 Class attendance is mandatory.  
