@@ -1,4 +1,4 @@
-dfits and fitsort are command-line programs to read the headers of FITS files.  They are installed on the analysis machine(s) in the Astro Computing Lab.  For a local installation, they can be downloaded [here](http://astro.vigan.fr/tools.html).
+dfits and fitsort are command-line programs to read the headers of FITS files.  They are installed on the analysis machine(s) in the Astro Computing Lab.  For a local installation, they can be downloaded [here](https://github.com/granttremblay/eso_fits_tools).
 
 To view the header of a single FITS file:
 ```
