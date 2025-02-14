@@ -8,6 +8,7 @@ http://www.tldp.org/LDP/abs/html/
 You need to tell your bash environment where the various executables (and other files) are located.  To do so, copy the following into your ``.bashrc`` file:
 ```
 export PATH=$PATH:~/.local/bin
+export PATH=$PATH:/usr/local/sextractor/bin
 export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/topcat
 export PATH=$PATH:/usr/local/eso_fits_tools/bin
