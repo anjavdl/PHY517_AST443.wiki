@@ -11,7 +11,7 @@
 
 <!-- 1. [Spectroscopy of an Emission-Line Nebula](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/nebula.pdf) -->
 
-[Spectroscopy of Bright Stars](https://docs.google.com/document/d/1GAPU_6AFP_RwJjjBn9qRai_CO8z9bnfXtR8iWuMhMPY/edit)
+[Spectroscopy of Bright Stars](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/bright_star_spectroscopy.pdf)
 
 ## Resources for the data analysis:
 [Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file.](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits)
