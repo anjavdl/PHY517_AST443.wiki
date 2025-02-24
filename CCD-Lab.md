@@ -7,6 +7,7 @@ https://github.com/anjavdl/PHY517_AST443/blob/master/ccd_lab/ccd_lab.pdf
 [Spectrograph](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
 
 ### Reference materials:
+[STL-1001E spec sheet](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/STL1001E_specs_7.11.11.pdf)
 [Neon arc lamp spectrum](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/neon_spectrum_5800-7500A.gif)
 
 ### Preparation:
