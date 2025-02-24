@@ -6,6 +6,9 @@ https://github.com/anjavdl/PHY517_AST443/blob/master/ccd_lab/ccd_lab.pdf
 [CCDSoft](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)  
 [Spectrograph](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/spectrograph_instructions.pdf)  
 
+### Reference materials:
+[Neon arc lamp spectrum](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/neon_spectrum_5800-7500A.gif)
+
 ### Preparation:
 
 1. Schedule your daytime data acquisition with the TAs. This part of the lab takes about 3-4h; if necessary, this can be split into two parts (imaging and spectroscopy).  
