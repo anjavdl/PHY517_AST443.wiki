@@ -3,7 +3,7 @@
 
 ## Selecting your targets
 
-Note: the following needs to be done as part of Homework 2.  For Homework 2 you should only submit the plot specified below (3.), as well as your requested observation dates (11.).  However, your lab report should include a section of how you selected your target. 
+Note: the following needs to be completed in order to request your Lab 2 observing nights.  To request observing nights, you only need to submit step 11.  However, your lab report should include a section of how you selected your target. 
 
 1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).  Filter the catalog to include only exoplanets detected as "primary transits" and download it.  
 Note: topcat (see [Astro Software](https://github.com/anjavdl/PHY517_AST443/wiki/Astro-Software) page) is a great tool for viewing the table, especially in ``VOTable`` format.  
@@ -27,7 +27,17 @@ Also note: if you are interested in observing exoplanet _candidates_, you could 
 
 8) Choose 3 transits, staggering them out within the next month. The later two dates are your back-up dates in case the observations on the first night fail due to weather or technical problems. Note that the transits can be for different stars / planets.  Also note that you need to avoid days ±3 days around Full Moon.  If the Moon is bright, make sure your target is 40&deg; away from it ([StarAlt](http://catserver.ing.iac.es/staralt/index.php) will tell you the distance in degrees). Refer to the [Mt. Stony Brook observing calendar](https://calendar.google.com/calendar/u/0/embed?src=57n4gvtda95480oabi8v2tb528@group.calendar.google.com&ctz=America/New_York) for scheduling constraints and available dates.
 
-9) **Send me (by e-mail) your choice of dates - first come, first serve. Include the results of your calculation for the mid-transit time, the transit duration, and the magnitude dip.  Include a [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot for each transit, where you mark the beginning, mid-point, and end of the transit, as well as the planned beginning and end of the observations. When should you arrive at the telescope?**
+9) **Prepare a google doc to document your 3 transits, and share it with the instructor and the TAs.  For each transit, list the following:** 
+- star name / identifier
+- magnitude of the star
+- depth of the transit dip (check the lab description on how this should be specified)
+- mid-transit time in both UTC and local time
+- transit duration
+- the time when you should arrive at the telescope
+- a [StarAlt](https://astro.ing.iac.es/staralt/) plot, where you have marked 5 times: the beginning, mid-point, and end of the transit, as well as the planned beginning and end of the observations
+- a finding chart of the field, with a FOV slightly larger than the FOV of the camera
+
+Observing nights are first-come, first-serve, so the first group submit all materials for an observable transit is scheduled for that night.
 
 ## Preparing your observations
 
@@ -38,7 +48,7 @@ and the [telescope](https://github.com/anjavdl/PHY517_AST443/blob/master/documen
 
 Look up the spectral type of your star, e.g. on [simbad](http://simbad.u-strasbg.fr/simbad/).  Also consider how much moonlight and/or twilight there will be.  What filter should you choose for your observations?
 
-You need to bring:
-* The [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot of your target, with the ingress, mid-point, and egress marked.  Also mark when you should start observing, and until you need to be observing.
+Print, and bring, the following:
+* The [StarAlt](http://catserver.ing.iac.es/staralt/index.php) plot of your target, with the ingress, mid-point, and egress marked.  Also mark when you should start observing, and until when you need to be observing.
 * A [finder chart](https://www.aavso.org/apps/vsp/) (N up, E left) of your target field, matched to the FOV of the camera (you can calculate the latter from the focal length of the telescope and the physical size of the pixels).
 * A finder chart (N up, W left) of your target field, matched to the FOV of the finderscope (~5&deg;).
