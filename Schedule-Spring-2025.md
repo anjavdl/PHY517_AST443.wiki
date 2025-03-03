@@ -18,8 +18,8 @@
 | Mar 19      | _Spring Break - no class_        |  |  |  |
 | Mar 24      | **Proposal deadline, 2pm**  <br> Data Analysis Help Session  |  |  |  |
 | Mar 26      | Data Analysis Help Session |  |  |  |
-| Mar 31      | Data Analysis Help Session |  |  |  |
-| Apr 2      | **Time Allocation Committee** |  |  |  |
+| Mar 31      | **Time Allocation Committee**  |  |  |  |
+| Apr 2      | Data Analysis Help Session |  |  |  |
 | Apr 7       | Data Analysis Help Session |  |  |  |
 | Apr 9       | Data Analysis Help Session |  |  |  |
 | Apr 14       | Data Analysis Help Session |  |  |
