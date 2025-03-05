@@ -11,7 +11,7 @@
 | Feb 24      | Data Analysis Help Session | |  |
 | Feb 26      | Data Analysis Help Session |  |  |
 | Mar 3      | Data Analysis Help Session   |  |  |  |
-| Mar 5      | Instructions: Proposal Writing | [Lecture 7](__https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf), [wiki link](https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal)   |  |  |  |
+| Mar 5      | Instructions: Proposal Writing | [Lecture 7](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf), [wiki link](https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal)   |  |  |  |
 | Mar 10       | Data Analysis Help Session   |  |  |  |
 | Mar 12       | Data Analysis Help Session   |  |  |  |
 | Mar 17      | _Spring Break - no class_        |  |  |  |
