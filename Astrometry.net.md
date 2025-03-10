@@ -4,6 +4,8 @@
 
 Make sure the relevant python packages are installed.  Follow [these instructions](https://github.com/anjavdl/PHY517_AST443/wiki/Python) to do so for the computing cluster. 
 
+*Note:*  if you still get python errors after `pip install`-ing astropy, try to install your own python environment via Miniconda and astropy (see python wiki page).
+
 ### Path
 
 Make sure your path variable is correctly set:
