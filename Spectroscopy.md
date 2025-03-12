@@ -14,7 +14,8 @@
 [Spectroscopy of Bright Stars](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/bright_star_spectroscopy.pdf)
 
 ## Resources for the data analysis:
-[Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits) and [this file](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/star_bkgsub.fits).
+[Some helpful python commands](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/spec_example.fits) and [this file](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/star_bkgsub.fits).  
+Tutorial on [Spectrophotometric flux calibration](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Spectrophotometric_flux_calibration_Pickles.ipynb).
 
 ## Resources for the observations:
 
