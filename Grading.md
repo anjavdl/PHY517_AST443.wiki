@@ -4,10 +4,9 @@ Lab reports, homeworks, proposals and final presentations contribute to the fina
 
 | Assignment | Weight |
 | --- | --- |
-| Lab 1 Analysis + Report      | 15% |
-| Lab 2 Analysis + Report      | 20% |
-| Lab 3 Analysis + Report      | 15% |
-| Lab 4 Analysis + Report      | 20% |
+| Lab 1 Analysis + Report      | 20% |
+| Lab 2 Analysis + Report      | 25% |
+| Lab 3 Analysis + Report      | 25% |
 | Homeworks + Participation in discussions      | 10% |
 | Project proposal + evaluation of peer proposal     | 10% |
 | Final presentation     | 10% |
