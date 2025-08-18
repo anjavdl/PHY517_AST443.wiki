@@ -5,9 +5,9 @@ Lab reports, homeworks, proposals and final presentations contribute to the fina
 | Assignment | Weight |
 | --- | --- |
 | Lab 1 Analysis + Report      | 20% |
-| Lab 2 Analysis + Report      | 25% |
-| Lab 3 Analysis + Report      | 25% |
-| Homeworks + Participation in discussions      | 10% |
+| Lab 2 Analysis + Report      | 20% |
+| Lab 3 Analysis + Report      | 20% |
+| Homeworks       | 20% |
 | Project proposal + evaluation of peer proposal     | 10% |
 | Final presentation     | 10% |
 
@@ -26,7 +26,7 @@ The deadlines for proposals and final presentations are strict; no credit will b
 ### Blind grading
 
 Lab reports, homeworks, and the proposal will be graded blindly.  Therefore, label your submissions *only with your SBU ID, not your name*.  The homeworks should be submitted as a single (pdf) file, named `123456789_HWX.pdf`, replacing `123456789` with your SBU ID and `X` with the homework number.  
-Lab reports should be named `123456789_LabX_123456788_123456787.pdf`, replacing `12345678?` with your SBU ID, resp. your co-author's SBU ID, and the `X` with the Lab number.
+Lab reports should also be submitted as pdf files, named `123456789_LabX_123456788_123456787.pdf`, replacing `12345678?` with your SBU ID, resp. the SBU IDs of your co-authors, and the `X` with the Lab number.  For Labs 2 and 3, if a jupyter notebook is submitted in addition to the main report, it should also be in pdf format, and follow the same naming convention, e.g. `123456789_LabX_123456788_123456787_code.pdf`.
 
 ### Absences
 
