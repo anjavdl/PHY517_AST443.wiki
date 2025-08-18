@@ -15,20 +15,20 @@
 | Oct 6      | Instructions: Proposal Writing | [Lecture 7](_https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_proposals.pdf), [wiki link](_https://github.com/anjavdl/PHY517_AST443/wiki/Your-own-telescope-proposal)   |  |  |  |
 | Oct 8       | Data Analysis Help Session   |  |  |  |
 | Oct 13       |  _Fall Break - no class_  |  |  |  |
-| Oct 15      |  Data Analysis Help Session       |  |  |  |
+| Oct 15      |  **Proposal deadline, 2pm**  <br> Data Analysis Help Session  |  |  |  |
 | Oct 20      |  Data Analysis Help Session      |  |  |  |
-| Oct 22      | **Proposal deadline, 2pm**  <br> Data Analysis Help Session  |  |  |  |
+| Oct 22      | **Time Allocation Committee**  |  |  |  |
 | Oct 27      | Data Analysis Help Session |  |  |  |
-| Oct 29      | **Time Allocation Committee**  |  |  |  |
+| Oct 29      | Data Analysis Help Session  |  |  |  |
 | Nov 3      | Data Analysis Help Session |  |  |  |
 | Nov 5       | Data Analysis Help Session |  |  |  |
 | Nov 10       | Data Analysis Help Session |  |  |  |
-| Nov 12       | Data Analysis Help Session |  |  |
+| Nov 12       | Instructions: Final Presentations | [Lecture 8](_https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |  |  |
 | Nov 17      | Data Analysis Help Session |  |  |  |  |
-| Nov 19      | Instructions: Final Presentations | [Lecture 8](_https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf)   |  |  |
+| Nov 19      | Data Analysis Help Session  |  |  |
 | Nov 24      | Data Analysis Help Session |  |  |  |
 | Nov 26      | _Thanksgiving Break - no class_ |  |  |  |
 | Dec 1      | Data Analysis Help Session |  |  |  |
 | Dec 3       | **Final presentations** |  |  |  |
-| Dec 9       | **Final presentations** |  |  |  |
+| Dec 8       | **Final presentations** |  |  |  |
 <!-- | May 9       | **Last day to hand in lab reports** |||| -->
