@@ -49,4 +49,4 @@ The consequences of the "Q" grade are discussed [here](https://www.stonybrook.ed
 
 #### ChatGPT and other AI tools
 
-Generative artificial intelligence (AI) is becoming a widely used tool, and students in this class are encouraged to learn to use this tool.  Example use cases include programming help, proof-reading lab reports, etc.  However, as with any tool or reference, proper credit needs to be given.  Each lab report therefore needs to state the specific use AND a short reflection about the usefulness and correctness of the application.  **The use of AI tools without such a statement is considered plagiarism (see above).**
+Generative artificial intelligence (AI) is becoming a widely used tool, and students in this class are encouraged to learn to use this tool.  Example use cases include programming help, proof-reading lab reports, etc.  However, as with any tool or reference, proper credit needs to be given.  _Each lab report therefore needs to state the specific use AND a short reflection about the usefulness and correctness of the application._  **The use of AI tools without such a statement is considered plagiarism (see above).**
