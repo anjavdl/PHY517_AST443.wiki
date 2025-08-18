@@ -6,11 +6,11 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 
 Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453)  
 
-Office hours: Fridays 3-4pm or by appointment
+Office hours: TBD or by appointment
 
 TAs:  
-- Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Thursdays 1-2pm, ESS 451 or by appointment
-- Ivy Huang (ivy.m.huang 'at' stonybrook.edu), office hours Tuesdays 5-6pm, ESS 451 or by appointment
+- Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours TBD, ESS 451 or by appointment
+- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours TBD, ESS 451 or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
