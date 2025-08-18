@@ -25,7 +25,7 @@ The deadlines for proposals and final presentations are strict; no credit will b
 
 ### Blind grading and submission format
 
-Lab reports, homeworks, and the proposal will be graded blindly.  Therefore, label your submissions *only with your SBU ID, not your name*.  The homeworks should be submitted as a **single pdf file**, named `123456789_HWX.pdf`, replacing `123456789` with your SBU ID and `X` with the homework number.  
+Lab reports, homeworks, and the proposal will be graded blindly.  Therefore, label your submissions *only with your SBU ID, not your name*.  The homeworks should be submitted as a **single pdf file**, named `123456789_HWX.pdf`, replacing `123456789` with your SBU ID and `X` with the homework number.  _If more than one pdf file are submitted, only the most recently submitted will be graded._  
 Lab reports should also be submitted as pdf files, named `123456789_LabX_123456788_123456787.pdf`, replacing `12345678?` with your SBU ID, resp. the SBU IDs of your co-authors, and the `X` with the Lab number.  For Labs 2 and 3, if a jupyter notebook is submitted in addition to the main report, it should also be in pdf format, and follow the same naming convention, e.g. `123456789_LabX_123456788_123456787_code.pdf`.
 
 ### Absences
