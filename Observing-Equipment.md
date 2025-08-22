@@ -7,13 +7,21 @@ Our Department operates the Mt. Stony Brook observatory, housing a 14-inch Meade
 [SiTech Controller Manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/SiTech_OperationsManual1-1.pdf)  
 The mount has GoTo functionality through the software [Cartes du Ciel](https://www.ap-i.net/skychart/en/start). 
 
-## CCD camera for imaging
+## ZWO DUO CMOS camera for imaging
 
-Imaging observations with the 14-inch telescope will be taken with the SBIG STL-1001E CCD camera. The CCD camera is mounted on the back end of the telescope and is controlled through a laptop computer. A set of standard broad-band BVRI and a narrow-band H-alpha filters are available.  
+Imaging observations with the 14-inch telescope will be taken with the ZWO ASI2600MM DUO camera. The camera is mounted on the back end of the telescope and is controlled through a laptop computer. A set of standard broad-band BVRI and a narrow-band H-alpha filters are available.  The camera has a second, smaller sensor that can be used for auto-guiding.  
+[Quick-Start Guide]()  
+[ZWO ASI2600MM DUO manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/ZWO_ASI2600MM_DUO.pdf)  
+[CCDCiel Manual](https://www.ap-i.net/ccdciel/en/documentation/start)  
+[PhD2 Guiding](https://openphdguiding.org/PHD2_User_Guide.pdf)  
+
+## SBIG STL-1001E CCD camera for imaging (broken!)
+
+~~Imaging observations with the 14-inch telescope will be taken with the SBIG STL-1001E CCD camera. The CCD camera is mounted on the back end of the telescope and is controlled through a laptop computer. A set of standard broad-band BVRI and a narrow-band H-alpha filters are available.  
 [STL-1001E spec sheet](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/STL1001E_specs_7.11.11.pdf)  
 [CCDSoft step-by-step instructions](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/quick-start_guide_to_CCDSoft.pdf)  
 [Operations manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/Operating_Manual_for_STL-1001E_1301E_4020M_6303E_11000M.pdf)   
-[CCDSoft manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/CCDSoft_v5_manual.pdf)
+[CCDSoft manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/CCDSoft_v5_manual.pdf)~~
 
 ## Spectrographs
 
