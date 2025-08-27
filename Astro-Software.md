@@ -48,7 +48,8 @@ http://ds9.si.edu/site/Home.html
 
 Source Extractor is used to extract object catalogs from astronomical images.  
 http://www.astromatic.net/software/sextractor  
-http://astroa.physics.metu.edu.tr/MANUALS/sextractor/Guide2source_extractor.pdf  
+https://sextractor.readthedocs.io/en/latest/  
+https://astro.dur.ac.uk/~pdraper/extractor/Guide2source_extractor.pdf  
 The website http://www.astromatic.net/ also hosts many other useful astronomy software packages.
 
 ### topcat
