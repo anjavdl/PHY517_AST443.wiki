@@ -59,7 +59,7 @@ http://www.star.bris.ac.uk/~mbt/topcat/
 ### IRAF
 
 Iraf used to be THE software package for astronomy.  It has lots of features, but is quite cumbersome to work with.  
-http://iraf.noao.edu/  
+https://iraf.noirlab.edu/  
 Most (all?) iraf packages have been ported to python via ```pyraf```.  Pyraf has now also been deprecated.
 
 ### HEASoft and FTOOLS
