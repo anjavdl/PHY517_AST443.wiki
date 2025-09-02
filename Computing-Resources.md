@@ -30,7 +30,7 @@ replacing _username_ with your personal username. Use the ``passwd`` command.  *
 
 Each computer has a large disk to contain your data, mounted under
 ```
-/astrolab/Spring_25/username
+/astrolab/Fall_25/username
 ```
 where again you have to replace _username_ with your personal username.  Note that these disks are not cross-mounted, i.e. they are not visible from the other machines.
 
