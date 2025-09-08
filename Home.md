@@ -9,8 +9,8 @@ Instructor: Anja von der Linden (anja.vonderlinden 'at' stony brook.edu, ESS 453
 Office hours: Fridays 2:30-3:30pm or by appointment
 
 TAs:  
-- Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Tuesdays 2-3pm, ESS 437 or by appointment
-- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Thursdays TBD, ESS 437 or by appointment
+- Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Tuesdays 5-6pm, ESS 352 or by appointment
+- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Thursdays 5-6pm, ESS 352 or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
