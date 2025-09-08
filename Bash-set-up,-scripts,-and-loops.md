@@ -12,7 +12,7 @@ export PATH=$PATH:/usr/local/sextractor/bin
 export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/topcat
 export PATH=$PATH:/usr/local/eso_fits_tools/bin
-export PATH=$PATH:/usr/local/ftools/heasoft-6.34/heatools/x86_64-pc-linux-gnu-libc2.34/bin
+export PATH=$PATH:/usr/local/ftools/heasoft-6.34/heatools/x86_64-pc-linux-gnu-libc2.34
 
 export HEADAS=/usr/local/ftools/heasoft-6.34/ftools/x86_64-pc-linux-gnu-libc2.34
 . $HEADAS/BUILD_DIR/headas-init.sh
