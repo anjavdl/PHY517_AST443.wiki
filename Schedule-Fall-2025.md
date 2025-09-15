@@ -5,7 +5,7 @@
 | Sep 1      | _Labor Day - no class_ |
 | Sep 3      | CCDs, FITS files | [Lecture 3](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture3.pdf) | [Python1](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Python%20Primer%20notebook.ipynb),[Python2](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/FITS%20images%20in%20python.ipynb), [Tu4: Astro Software](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial4.pdf) | [HW3, due Sep 10](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework3.pdf) |
 | Sep 8       | Spectroscopy   |  [Lecture 4](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture4.pdf) | [Spectroscopy](https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/Some%20spectroscopy%20tools.ipynb) | [HW4, due Sept. 17](https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework4.pdf) |
-| Sep 10       | Statistics 1 | [Lecture 5](_https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) |   |  |
+| Sep 10       | Statistics 1 | [Lecture 5](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture5.pdf) |   |  |
 | Sep 15       | Statistics 2   | [Lecture 6](_https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture6.pdf) | [Tu5: Source Extractor](_https://github.com/anjavdl/PHY517_AST443/blob/master/tutorials/tutorial5.pdf) | [HW5, due TBD](_https://github.com/anjavdl/PHY517_AST443/blob/master/homeworks/homework5.pdf) |
 | Sep 17       |  Data Analysis Help Session  |  |  | 
 | Sep 22      |  Data Analysis Help Session  | 
