@@ -1,7 +1,7 @@
 ## Experiment description
 [https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf](https://github.com/anjavdl/PHY517_AST443/blob/master/exoplanet/transit_planet_lab.pdf)  
 
-## Selecting your targets
+## Selecting your targets - old description
 
 Note: the following needs to be completed in order to request your Lab 2 observing nights.  To request observing nights, you only need to submit step 11.  However, your lab report should include a section of how you selected your target. 
 
@@ -38,6 +38,10 @@ Also note: if you are interested in observing exoplanet _candidates_, you could 
 - a finding chart of the field, with a FOV slightly larger than the FOV of the camera
 
 Observing nights are first-come, first-serve, so the first group submit all materials for an observable transit is scheduled for that night.
+
+## Selecting your targets - new description
+
+You can use the [Swarthmore Transit Prediction Tool](https://astro.swarthmore.edu/transits/) to do steps 1-9 for you.  You still need to prepare the google doc described in step 11.
 
 ## Preparing your observations
 
