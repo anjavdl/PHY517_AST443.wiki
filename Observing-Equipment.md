@@ -10,7 +10,7 @@ The mount has GoTo functionality through the software [Cartes du Ciel](https://w
 ## ZWO DUO CMOS camera for imaging
 
 Imaging observations with the 14-inch telescope will be taken with the ZWO ASI2600MM DUO camera. The camera is mounted on the back end of the telescope and is controlled through a laptop computer. A set of standard broad-band BVRI and a narrow-band H-alpha filters are available.  The camera has a second, smaller sensor that can be used for auto-guiding.  
-[Quick-Start Guide]()  
+[ZWO Quick-Start Guide]()  
 [ZWO ASI2600MM DUO manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/ZWO_ASI2600MM_DUO.pdf)  
 [CCDCiel Manual](https://www.ap-i.net/ccdciel/en/documentation/start)  
 [PhD2 Guiding](https://openphdguiding.org/PHD2_User_Guide.pdf)  
