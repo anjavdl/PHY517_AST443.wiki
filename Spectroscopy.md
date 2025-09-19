@@ -29,6 +29,7 @@ Tutorial on [Spectrophotometric flux calibration](https://github.com/anjavdl/PHY
 
 [Neon](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/neon_spectrum_5800-7500A.gif)  
 [Mercury](https://github.com/anjavdl/PHY517_AST443/blob/master/spectroscopy_lab/Hg_arc_lines.jpg)  
+[Atom Trace Database](https://www.atomtrace.com/elements-database/)  
 [NIST Atomic Database](https://www.nist.gov/pml/atomic-spectra-database)
 <!--Neon: http://astrosurf.com/buil/us/spe2/hresol4.htm-->
 
