@@ -1,7 +1,7 @@
 ## Mt. Stony Brook 14-inch telescope
 
 Our Department operates the Mt. Stony Brook observatory, housing a 14-inch Meade LX200-ACF telescope on a Mesu-200 German Equatorial Mount. This will be the workhorse telescope for the imaging and spectroscopic components of the course.  
-[Step-by-step instructions](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
+[Telescope instructions](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/telescope_instructions.pdf)  
 [Telescope manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/LX200-ACF_manual.pdf)  
 [Mesu mount Set-Up Instructions](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/mesu_quick_guide.pdf)   
 [SiTech Controller Manual](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/SiTech_OperationsManual1-1.pdf)  
