@@ -9,6 +9,7 @@ You need to tell your bash environment where the various executables (and other 
 ```
 export PATH=$PATH:~/.local/bin
 export PATH=$PATH:/usr/local/sextractor/bin
+export PATH=$PATH:/usr/local/swarp/bin
 export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/topcat
 export PATH=$PATH:/usr/local/eso_fits_tools/bin
@@ -16,7 +17,12 @@ export PATH=$PATH:/usr/local/ftools/heasoft-6.34/heatools/x86_64-pc-linux-gnu-li
 
 export HEADAS=/usr/local/ftools/heasoft-6.34/ftools/x86_64-pc-linux-gnu-libc2.34
 . $HEADAS/BUILD_DIR/headas-init.sh
+export HEADAS=/usr/local/ftools/heasoft-6.34/x86_64-pc-linux-gnu-libc2.34
+export LHEA_DATA=$HEADAS/refdata
+export PFILES="$HOME/pfiles;$HEADAS/syspfiles"
+export PATH=$PATH:$HEADAS/bin
 ```
+
 <!-- export PATH=/usr/local/conda27/conda27/bin:$PATH
 export PATH=$PATH:/usr/local/ds9/saods9/bin
 export PATH=$PATH:/usr/local/topcat/bin
