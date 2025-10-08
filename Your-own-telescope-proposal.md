@@ -3,7 +3,7 @@ The final lab is the full process for an observational astronomer:  you will wri
 ### Proposal Writing
 
 Come up with an idea for a project to take and analyze data from Mt. Stony Brook.  To fulfill the SBU Physics lab requirements, the lab has to be distinct from the previous labs.  Some ideas:
-* Check the [AAVSO alert notices and observing campaigns](https://www.aavso.org/aavso-alert-notices-for-observing-campaigns-and-discoveries).  Transient events make great, scientific targets for small telescopes such as ours.  Your data might even contribute to a journal paper!  However, make sure that there is a measurement aspect to your project (i.e. not just plotting a lightcurve).  You can choose to add archival data (e.g. lightcurve data from AAVSO) to your own data to facilitate this.
+* Check the [AAVSO alert notices and observing campaigns](https://apps.aavso.org/v2/campaigns/).  Transient events make great, scientific targets for small telescopes such as ours.  Your data might even contribute to a journal paper!  However, make sure that there is a measurement aspect to your project (i.e. not just plotting a lightcurve).  You can choose to add archival data (e.g. lightcurve data from AAVSO) to your own data to facilitate this.
 * Other resources for transient events include [ZTF](https://www.ztf.caltech.edu/), the [Transient Name Server](https://www.wis-tns.org/), and [this list of recent supernovae](https://www.rochesterastronomy.org/supernova.html). 
 * For ideas specifically for spectroscopy, check [this forum](http://www.spectro-aras.com/forum/).
 * Think back of the concepts taught in your basic astronomy course.  There are "standard" labs such as constructing color-magnitude diagrams.  Make sure you have a quantitative science goal!
