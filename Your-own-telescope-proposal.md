@@ -7,9 +7,9 @@ Come up with an idea for a project to take and analyze data from Mt. Stony Brook
 * Other resources for transient events include [ZTF](https://www.ztf.caltech.edu/), the [Transient Name Server](https://www.wis-tns.org/), and [this list of recent supernovae](https://www.rochesterastronomy.org/supernova.html). 
 * For ideas specifically for spectroscopy, check [this forum](http://www.spectro-aras.com/forum/).
 * Think back of the concepts taught in your basic astronomy course.  There are "standard" labs such as constructing color-magnitude diagrams.  Make sure you have a quantitative science goal!
-* Imaging analyses often acquire deep exposures of targets.  It is straightforward to combine a set of exposures with the {\tt scamp} program.
+* Imaging analyses often acquire deep exposures of targets.  It is straightforward to combine a set of exposures with the [`SWarp` program](https://github.com/anjavdl/PHY517_AST443/wiki/Aligning-and-stacking-images).
 * For the data analysis, you can combine your data with external data.  A list of resources can be found [here](https://github.com/anjavdl/PHY517_AST443/wiki/Astronomical-Data-Archives).
-* Browse the current astronomy news.  Is there something unique happening in the sky where you can measure something interesting?  (Again, make sure you have a quantitative science goal.)
+* Browse the current astronomy news.  Is there something unique happening in the sky where you can measure something interesting? Is there a [comet](https://cobs.si/comet/) that is bright enough? (Again, make sure you have a quantitative science goal.)
 
 Your proposal has to be distinct from your lab-mates, so be sure to check with them.  They will automatically be Co-Investigators on your proposal.
 
