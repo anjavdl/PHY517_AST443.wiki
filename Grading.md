@@ -15,7 +15,7 @@ Lab reports, homeworks, proposals and final presentations contribute to the fina
 
 Each lab comes with weekly deadlines following the date of the observations. The report has to be handed in by four weeks after the observations. For each day that the work / report is late, the grade will be multiplied by a factor of 0.95.  
 
-_Example: Observations are taken on the night of Friday, Sept 7. The analysis deadlines are Sept 14, 21, and 28; the report is due Oct. 5 before midnight.  If the first analysis check-in is Sept. 17 (three days late), and the report is sent in on Oct. 8 (also three days late), the final grade will be multiplied by (0.95)^6=0.86._  
+_Example: Observations are taken on the night of Friday, Sept 7. The analysis deadlines are Sept 14, 21, and 28; the report is due Oct. 5 before midnight.  If the first analysis check-in is Sept. 17 (three days late), and the report is sent in on Oct. 8 (also three days late), the final grade will be multiplied by (0.95)^6=0.74._  
 
 If you take observations on a day where your lab report is due, the lab report will be due on the day after without penalty.  (This applies only for actual observations, if we have to cancel because of weather, the report is due on the original day.)
 
