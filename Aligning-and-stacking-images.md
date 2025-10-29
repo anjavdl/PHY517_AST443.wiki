@@ -25,6 +25,7 @@ You will probably want to run `Source Extractor` on the combined image.  For bes
 ```
 sex coadd.fits -WEIGHT_IMAGE coadd.weight.fits -WEIGHT_TYPE MAP_WEIGHT
 ```
+You can then filter the resulting catalog by the Source Extractor extraction [`FLAGS`](https://sextractor.readthedocs.io/en/latest/Flagging.html).
 
 ## Aligning images (multiple-bands case)
 
