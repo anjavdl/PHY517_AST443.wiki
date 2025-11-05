@@ -66,8 +66,8 @@ In the output catalog, FLUX_APER and FLUXERR_APER then have 3 columns (each).
 
 ## More information
 
-SExtractor on readthedocs:  
-https://sextractor.readthedocs.io/en/latest/  
+SExtractor manual:  
+https://sextractor.readthedocs.io/_/downloads/en/stable/pdf/  
 SExtractor on github:  
 https://github.com/astromatic/sextractor  
 SExtractor's webpage at Astromatic:  
@@ -75,4 +75,4 @@ http://www.astromatic.net/software/sextractor
 SExtractor forum:  
 http://www.astromatic.net/forum/forumdisplay.php?fid=4  
 "SExtractor for Dummies":  
-http://star-www.dur.ac.uk/~pdraper/extractor/Guide2source_extractor.pdf
+https://arxiv.org/abs/astro-ph/0512139  
