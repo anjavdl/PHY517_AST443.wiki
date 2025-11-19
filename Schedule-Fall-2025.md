@@ -25,10 +25,10 @@
 | Nov 10       | Data Analysis Help Session |  |  |  |
 | Nov 12       | Data Analysis Help Session  |  |  |
 | Nov 17      | Data Analysis Help Session |  |  |  |  |
-| Nov 19      | Instructions: Final Presentations | [Lecture 8](_https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |  |  |
+| Nov 19      | Instructions: Final Presentations | [Lecture 8](https://github.com/anjavdl/PHY517_AST443/blob/master/lectures/lecture_presentations.pdf) |  |  |
 | Nov 24      | Data Analysis Help Session |  |  |  |
 | Nov 26      | _Thanksgiving Break - no class_ |  |  |  |
 | Dec 1      | Data Analysis Help Session |  |  |  |
-| Dec 3       | **Final presentations** |  |  |  |
+| Dec 3       | Data Analysis Help Session |  |  |  |
 | Dec 8       | **Final presentations** |  |  |  |
 | Dec 12       | **Last day to hand in lab reports** ||||
